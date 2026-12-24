@@ -1,12 +1,14 @@
 import { cp, mkdir, rm, readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import Explore from '../site/explore.js';
+import {checkLeg} from './walking.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist');
 const site = path.join(root, 'site');
 const data = path.join(root, 'data');
-const names = ['index.html', 'styles.css', 'app.js', 'user-state.js', 'runtime-config.js', 'logo.png', 'vendor'];
+const names = ['index.html', 'styles.css', 'explore.js', 'walking.js', 'outings.js', 'app.js', 'westlake.svg', 'scenery.svg', 'user-state.js', 'runtime-config.js', 'logo.png', 'vendor'];
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 for (const name of names) await cp(path.join(site, name), path.join(out, name), { recursive: true });
@@ -24,20 +26,40 @@ await rm(path.join(out, 'data/xhs-candidates.json'), { force: true });
 const routes = JSON.parse(await readFile(path.join(data, 'routes.json'), 'utf8'));
 const places = JSON.parse(await readFile(path.join(data, 'places.json'), 'utf8'));
 const food = JSON.parse(await readFile(path.join(data, 'food.json'), 'utf8'));
+const walking = JSON.parse(await readFile(path.join(data, 'walking.json'), 'utf8'));
+const byId = new Map([...places,...food].map(p=>[p.id,p]));
+for (const [pair,leg] of Object.entries(walking.legs)) {
+  const [from,to] = pair.split('|');
+  if (!checkLeg(byId.get(from),byId.get(to),leg)) throw new Error('步行路径数据或端点异常 '+pair);
+}
 if (routes.length < 10 || places.length < 50) throw new Error('地图数据量低于预期');
 if (routes.filter((r) => r.type === '徒步').length < 5 || routes.filter((r) => r.type === '逛玩').length < 3) throw new Error('路线类型数量不足');
 if (routes.some((r) => !['徒步', '逛玩'].includes(r.type))) throw new Error('存在未知路线类型');
 const ids = [...routes, ...places, ...food].map((item) => item.id);
 if (new Set(ids).size !== ids.length) throw new Error('地点或路线 ID 重复');
+const poiIds = [...places.map(p => p.amapId), ...food.map(p => p.poiId)].filter(Boolean);
+if (new Set(poiIds).size !== poiIds.length) throw new Error('存在重复的高德 POI 编号，请合并同一地点的来源');
+for (const [id] of Explore.scenes) {
+  if (!routes.some(r => r.id === id)) throw new Error(`地图主题缺少路线: ${id}`);
+}
+function validCoord(coord) {
+  return Array.isArray(coord) && coord.length === 2 && coord.every(Number.isFinite) &&
+    coord[0] > 118 && coord[0] < 122 && coord[1] > 28 && coord[1] < 32;
+}
+const foodSubtypes = new Set(['杭帮与江浙菜', '家常与土菜', '异地与融合菜', '鱼鲜与海鲜', '火锅与锅煲', '烧烤与烤肉', '面食与米粉', '早点与小吃', '饭食与快餐', '素食', '烘焙与甜品', '待核实']);
 for (const item of food) {
   if (!/^[A-Z0-9]{10}$/.test(item.poiId || '') || !Array.isArray(item.coord) || item.coord.length !== 2 || !item.coord.every(Number.isFinite) || item.coord[0] <= 118 || item.coord[0] >= 122 || item.coord[1] <= 28 || item.coord[1] >= 32 || item.coordinateSystem !== 'GCJ-02' || item.coordinatePrecision !== 'poi' || !/^\d{4}-\d{2}-\d{2}$/.test(item.coordinateCheckedAt || '')) throw new Error(`美食坐标异常: ${item.id}`);
   if (!item.id.startsWith('food-') || !item.name || !item.district || !['正餐', '小吃'].includes(item.category) || !item.description || !item.listLabel || !/^\d{4}-\d{2}-\d{2}$/.test(item.checkedAt) || (item.poiId && !/^[A-Z0-9]{10}$/.test(item.poiId)) || (item.recommendationKind && !['summary', 'quote'].includes(item.recommendationKind)) || !item.sources?.length || !item.sources.every((source) => source.label && /^https:\/\//.test(source.url))) throw new Error(`美食数据异常: ${item.id}`);
+  if (!foodSubtypes.has(item.foodSubtype) || !/^\d{4}-\d{2}-\d{2}$/.test(item.foodSubtypeCheckedAt || '')) throw new Error(`美食品类异常: ${item.id}`);
 }
 for (const item of [...routes, ...places]) {
   if (!item.sources?.length || !item.sources.every((source) => /^https:\/\//.test(source.url))) throw new Error(`缺少来源: ${item.id}`);
+  if (item.category === '景区' && item.recommendIndex == null) continue;
   if (!Number.isInteger(item.recommendIndex) || item.recommendIndex < 1 || item.recommendIndex > 5) throw new Error(`推荐指数异常: ${item.id}`);
 }
 for (const place of places) {
+  if (!validCoord(place.coord) || !place.coordinateSystem || !place.coordinatePrecision) throw new Error(`游玩地点坐标异常: ${place.id}`);
+  if (place.coordinatePrecision === 'poi' && (!/^[A-Z0-9]{10}$/.test(place.amapId) || place.coordinateSystem !== 'GCJ-02')) throw new Error(`游玩地点 POI 信息异常: ${place.id}`);
   if (!place.tags?.length || !place.district || !place.description || !place.why) throw new Error(`地点说明、区域或标签缺失: ${place.id}`);
   const score = place.amapRating?.score;
   if (score != null && (!Number.isFinite(score) || score <= 0 || score > 5 || place.amapRating.poiId !== place.amapId)) throw new Error(`高德评分异常: ${place.id}`);
@@ -59,7 +81,12 @@ function pointToLineMeters(point, path) {
   return nearest;
 }
 for (const route of routes) {
-  if (route.path.length < 2) throw new Error(`路线缺少线形: ${route.id}`);
+  if (route.path.length < 2 || !route.path.every(validCoord)) throw new Error(`路线缺少有效线形: ${route.id}`);
+  if (route.distanceLabel === '站间直线合计') {
+    const coords = route.stops.map(id => placeById.get(id).coord);
+    const meters = coords.slice(1).reduce((sum, coord, i) => sum + Explore.meters(coords[i], coord), 0);
+    if (route.distance !== `${(meters / 1000).toFixed(1)} 公里`) throw new Error(`站间距离未更新: ${route.id}`);
+  }
   if (!route.experience || !route.reason) throw new Error(`路线说明缺失: ${route.id}`);
   const scoredStops = route.stops.map((id) => placeById.get(id).amapRating).filter((rating) => Number.isFinite(rating?.score));
   const expectedAverage = scoredStops.length ? Math.round(scoredStops.reduce((sum, rating) => sum + rating.score, 0) / scoredStops.length * 10) / 10 : null;

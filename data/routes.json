@@ -8735,5 +8735,1523 @@
       "count": 0,
       "checkedAt": "2026-10-01"
     }
+  },
+  {
+    "order": 43,
+    "id": "south-lake",
+    "name": "西湖南岸·从钱王祠到雷峰夕照",
+    "type": "逛玩",
+    "region": "西湖南山路",
+    "duration": "约 3–5 小时",
+    "distance": "2.2 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "从吴越旧事走到湖边，穿过柳荫，把最后一段光线留给长桥和雷峰塔。",
+    "reason": "不登塔也能看见塔影。只有两小时就省去看展和登塔，把长桥当终点。",
+    "tip": "想拍日落可把美术馆提前，出馆再到长桥。提前确认闭馆和登塔时间。",
+    "stops": [
+      "hz-b0fffesc91",
+      "scenic-b023b0247c",
+      "hz-b023b01eaa",
+      "hz-b023b0bmj6",
+      "scenic-b023b09lkr"
+    ],
+    "path": [
+      [
+        120.157932,
+        30.242848
+      ],
+      [
+        120.156326,
+        30.240389
+      ],
+      [
+        120.155111,
+        30.232963
+      ],
+      [
+        120.156894,
+        30.231049
+      ],
+      [
+        120.148849,
+        30.230934
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "本站按游览顺序连接地点，实际步行请分段导航",
+    "status": "用时含参观，为行程建议",
+    "sources": [
+      {
+        "label": "湖滨南山路街区管委会｜南山路沿线",
+        "url": "https://ywhz.hangzhou.com.cn/czjq/content/content_6220201.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州宣传网｜钱王祠与吴越史迹",
+        "url": "https://www.hzxcw.gov.cn/content_46559.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "浙江美术馆｜美术馆简介",
+        "url": "https://www.zjam.org.cn/Site/news/intro/amintro.shtml",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜西湖周边游览点与交通",
+        "url": "https://z.hangzhou.com.cn/2024/202409zqj/content/content_8786784.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "先逛钱王祠，再沿柳浪闻莺向南。想看展就从长桥绕去浙江美术馆，再回湖岸向西。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    }
+  },
+  {
+    "order": 44,
+    "id": "west-tea",
+    "name": "湖西·从曲院荷塘到龙井茶园",
+    "type": "逛玩",
+    "region": "杨公堤",
+    "duration": "约 4–6 小时",
+    "distance": "2.7 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "从大湖转进小园，经过湖湾，最后在龙井路上喝懂一杯茶。",
+    "reason": "夏季把时间留给荷塘，阴雨天多留给茶博，郭庄和花圃可二选一。",
+    "tip": "水岸与道路之间有绕行，过杨公堤请走人行过街处。茶博终点选双峰馆区。",
+    "stops": [
+      "scenic-b023b0253e",
+      "hz-b023b0a6hw",
+      "hz-b023b09ory",
+      "hz-b023b0a6i2",
+      "hz-b023b13pft"
+    ],
+    "path": [
+      [
+        120.133333,
+        30.249287
+      ],
+      [
+        120.132267,
+        30.243918
+      ],
+      [
+        120.127654,
+        30.245663
+      ],
+      [
+        120.125404,
+        30.238325
+      ],
+      [
+        120.120532,
+        30.232381
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "本站按游览顺序连接地点，实际步行请分段导航",
+    "status": "用时含参观，为行程建议",
+    "sources": [
+      {
+        "label": "杭州网｜西湖周边游览点与交通",
+        "url": "https://z.hangzhou.com.cn/2024/202409zqj/content/content_8786784.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "西湖风景名胜区花港管理处｜郭庄园林",
+        "url": "https://hznews.hangzhou.com.cn/wghz/content/2025-02/24/content_8867213.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "中国茶叶博物馆｜一馆两区",
+        "url": "https://www.teamuseum.cn/mobile/basicIntroduction.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "曲院看曲桥，郭庄看框景。过杨公堤进花圃，沿茅家埠一带往茶博双峰馆区走。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    }
+  },
+  {
+    "order": 45,
+    "id": "canal-north",
+    "name": "运河·粮仓、古寺与小河人家",
+    "type": "逛玩",
+    "region": "拱墅运河",
+    "duration": "约 2–4 小时",
+    "distance": "2.2 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "从一座老粮仓出发，循着运河往北找寺院、老街和旧油罐。",
+    "reason": "前半段看漕运和街市，后半段看民居与工业遗存。只走半程就停在大兜路。",
+    "tip": "水系交错，换岸请按实际桥位导航。小河直街仍有居民生活，请勿擅入民宅。",
+    "stops": [
+      "hz-b023b1dvv1",
+      "hz-b023b09ypp",
+      "hz-b023b0bdgd",
+      "xiaohe-street",
+      "xiaohe-park"
+    ],
+    "path": [
+      [
+        120.150105,
+        30.295243
+      ],
+      [
+        120.146556,
+        30.298666
+      ],
+      [
+        120.144891,
+        30.300095
+      ],
+      [
+        120.135337,
+        30.308302
+      ],
+      [
+        120.136978,
+        30.309091
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "本站按游览顺序连接地点，实际步行请分段导航",
+    "status": "用时含参观，为行程建议",
+    "sources": [
+      {
+        "label": "杭州网｜大运河水陆游",
+        "url": "https://hwyst.hangzhou.com.cn/jzcj/content/2024-04/19/content_8720338.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜富义仓与周边街区",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-08/21/content_5412264_2.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "先看富义仓的仓房，往北到香积寺。大兜路可停下来吃饭，再去小河直街和小河公园。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": 4.7,
+      "count": 2,
+      "checkedAt": "2026-09-29"
+    }
+  },
+  {
+    "order": 46,
+    "id": "liangzhu-art",
+    "name": "良渚·玉器、大屋顶和玉鸟集",
+    "type": "逛玩",
+    "region": "良渚文化村",
+    "duration": "约 3–5 小时",
+    "distance": "1.7 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "上午留给良渚玉器，午后去大屋顶看水面倒影，最后到玉鸟集坐坐。",
+    "reason": "一趟看史前文明和当代建筑。只有午后空闲时，直接从大屋顶开始。",
+    "tip": "博物院与大屋顶相隔一段路，转场可骑行或乘车。看展与进书馆分别核对预约。",
+    "stops": [
+      "liangzhu-museum",
+      "hz-b0fff0dy8d",
+      "hz-b0i0hrrtkg"
+    ],
+    "path": [
+      [
+        120.028083,
+        30.377474
+      ],
+      [
+        120.032341,
+        30.365111
+      ],
+      [
+        120.029146,
+        30.3655
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "本站按游览顺序连接地点，实际步行请分段导航",
+    "status": "用时含参观，为行程建议",
+    "sources": [
+      {
+        "label": "都市快报｜良渚大屋顶与玉鸟集",
+        "url": "https://hzdaily.hangzhou.com.cn/dskb/2025/04/02/article_detail_2_20250402A151.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜良渚文化村",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-07/07/content_9033173_2.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "博物院看完展后转场到文化村，先在艺术中心外围走一圈，再去玉鸟集逛店。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": 4.7,
+      "count": 1,
+      "checkedAt": "2026-09-29"
+    }
+  },
+  {
+    "order": 47,
+    "id": "tangqi-bridge",
+    "name": "塘栖·过广济桥逛水北街",
+    "type": "逛玩",
+    "region": "临平塘栖",
+    "duration": "约 1–2 小时",
+    "distance": "0.6 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "从南岸看七孔石桥，过桥沿水北街慢走，回望运河上的船。",
+    "reason": "不赶超山，单留一两个小时看塘栖镇里的水陆街市。",
+    "tip": "石桥有台阶。推婴儿车或轮椅出行，先核对两岸无障碍通行方式。",
+    "stops": [
+      "tangqi-town",
+      "scenic-b0fffzwocm",
+      "scenic-b0ffgq92nk"
+    ],
+    "path": [
+      [
+        120.183536,
+        30.477368
+      ],
+      [
+        120.183362,
+        30.478008
+      ],
+      [
+        120.187075,
+        30.481072
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "本站按游览顺序连接地点，实际步行请分段导航",
+    "status": "用时含参观，为行程建议",
+    "sources": [
+      {
+        "label": "韵味杭州｜塘栖古镇与水北街",
+        "url": "https://ywhz.hangzhou.com.cn/czjq/content/content_6219815.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "先在南岸找桥的侧影，再上桥看两岸屋顶。到北岸后沿街向东走，找一处临水的位置歇脚。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": 4.7,
+      "count": 1,
+      "checkedAt": "2026-09-29"
+    }
+  },
+  {
+    "order": 48,
+    "id": "qianjiang-evening",
+    "name": "钱江新城·从商圈走到江畔",
+    "type": "逛玩",
+    "region": "钱塘江北岸",
+    "duration": "约 2–3 小时",
+    "distance": "1.3 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "先逛两座商场，傍晚走到钱塘江边，回望城市的天际线。",
+    "reason": "全程留在江北，适合不想爬山、傍晚才有空的周末。",
+    "tip": "江边有风，带件薄外套。看灯光秀需另查当日公告。",
+    "stops": [
+      "mixc-qianjiang",
+      "raffles-hangzhou",
+      "hz-b023b1fb36"
+    ],
+    "path": [
+      [
+        120.215513,
+        30.251753
+      ],
+      [
+        120.213032,
+        30.248772
+      ],
+      [
+        120.216803,
+        30.241827
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "本站按游览顺序连接地点，实际步行请分段导航",
+    "status": "用时含参观，为行程建议",
+    "sources": [
+      {
+        "label": "韵味杭州｜钱江新城中轴线",
+        "url": "https://ywhz.hangzhou.com.cn/shfw/content/content_6247246.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "购物、晚餐和看江可以自由调换。想拍蓝调时刻就先去城市阳台，再折返吃饭。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": 4.9,
+      "count": 2,
+      "checkedAt": "2026-09-29"
+    }
+  },
+  {
+    "order": 49,
+    "id": "meicheng-academy",
+    "name": "梅城·从澄清门走到龙山书院",
+    "type": "逛玩",
+    "region": "建德梅城",
+    "duration": "约 2–3 小时",
+    "distance": "1.2 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "从江边城门进入严州古城，逛过正大街，再沿水巷找书院。",
+    "reason": "选取建德精品线路的古城段，把时间留给街巷和小店。",
+    "tip": "书院如未开放，在门前看过门额即可。",
+    "stops": [
+      "hz-b0fflol5o1",
+      "scenic-b023b19xyf",
+      "hz-b0hgyuybpx"
+    ],
+    "path": [
+      [
+        119.502169,
+        29.536605
+      ],
+      [
+        119.504137,
+        29.540773
+      ],
+      [
+        119.510681,
+        29.537838
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "杭州网｜建德精品线路·严州古城",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-06/17/content_8559213.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "都市快报｜澄清门与严州老街",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2021-04/02/content_7939679_0.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "先在城门外看江，再穿过老城。喜欢清静可以绕到三星街、玉带河一带。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "古村老街",
+      "metro": false,
+      "access": "到梅城镇澄清门外集合，从江堤一侧进城。",
+      "back": "书院附近沿总府街出街区，或穿老街走回南门。",
+      "label": "梅城访古"
+    }
+  },
+  {
+    "order": 50,
+    "id": "xinan-bridges",
+    "name": "新安江·沿北岸走两座桥",
+    "type": "逛玩",
+    "region": "建德新安江",
+    "duration": "约 1–2 小时",
+    "distance": "1.3 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "沿江滨公园从新安江大桥走到白沙大桥，经过白沙奇雾和风月轩码头。",
+    "reason": "不用坐船，在城区也能近看新安江水。",
+    "tip": "江雾看天气。桥的定位在桥身，沿北岸走到桥头即可。",
+    "stops": [
+      "hz-b0fffai52g",
+      "hz-b0ffkosei3",
+      "hz-b0fffs6tij",
+      "hz-b023b01d2b",
+      "hz-b0gr9hp7zc"
+    ],
+    "path": [
+      [
+        119.271224,
+        29.46911
+      ],
+      [
+        119.274106,
+        29.469864
+      ],
+      [
+        119.275795,
+        29.470127
+      ],
+      [
+        119.278117,
+        29.469837
+      ],
+      [
+        119.283761,
+        29.468152
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "杭州网｜新安江畔桥梁与风月轩码头",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2020-08/23/content_7797885_3.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "建德新闻网｜新安绿道北岸段",
+        "url": "https://www.jdnews.com.cn/jdpd/shwx/content/2021-10/25/content_9291804.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "先在桥边拍沿江老城，再到码头听船声。体力有限可以只走公园段。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "江湖漫步",
+      "metro": false,
+      "access": "从新安江大桥北侧下到江滨步道。",
+      "back": "白沙大桥北端上岸后到路边乘车，开车来可沿江折返。",
+      "label": "新安江畔"
+    }
+  },
+  {
+    "order": 51,
+    "id": "jinsha-beach",
+    "name": "金沙湖·两站地铁之间看湖",
+    "type": "逛玩",
+    "region": "钱塘下沙",
+    "duration": "约 1–2 小时",
+    "distance": "1.3 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "从大剧院的弧形外墙走到沙滩，沿北岸一路向西。",
+    "reason": "两头都是地铁，下午临时出门也好安排。",
+    "tip": "图上只走北岸。若想环湖，按公园内的跑道标识另走一圈。",
+    "stops": [
+      "hz-bv10187406",
+      "hz-b0h0f7m9lr",
+      "hz-b0ffm4r386",
+      "hz-bv10187407"
+    ],
+    "path": [
+      [
+        120.32572,
+        30.309246
+      ],
+      [
+        120.32048,
+        30.308523
+      ],
+      [
+        120.315756,
+        30.308208
+      ],
+      [
+        120.312534,
+        30.309918
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "杭州网｜金沙湖公园环湖跑道和大剧院",
+        "url": "https://ori.hangzhou.com.cn/ornews/content/2023-03/07/content_8485560.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "在剧院外找倒影，再沿湖走到沙滩。带孩子可以把大部分时间留给玩沙。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "江湖漫步",
+      "metro": true,
+      "access": "地铁 1 号线金沙湖站，往大剧院方向出站。",
+      "back": "从湖西侧到下沙西站，乘 1 号线离开。",
+      "label": "金沙湖畔"
+    }
+  },
+  {
+    "order": 52,
+    "id": "dongsha-lake",
+    "name": "东沙湖·江东天街到湖边玩沙",
+    "type": "逛玩",
+    "region": "钱塘大江东",
+    "duration": "约 2–4 小时",
+    "distance": "1.3 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "春秋",
+    "summary": "从启成路站出发，经过江东天街，散步去东沙湖公园西侧沙滩。",
+    "reason": "把钱塘骑行推荐中的天街和湖岸两站改成步行，适合亲子半日游。",
+    "tip": "街道路段走人行道，沙滩遮阴有限。时长已留回程余量。",
+    "stops": [
+      "hz-bv11024551",
+      "hz-b0ffklegv3",
+      "hz-b0k3sukmj6",
+      "hz-b0l13u6cq4"
+    ],
+    "path": [
+      [
+        120.494397,
+        30.311968
+      ],
+      [
+        120.495908,
+        30.310666
+      ],
+      [
+        120.490479,
+        30.30864
+      ],
+      [
+        120.48559,
+        30.310622
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "杭州网｜钱塘区发布的五条骑行线",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-04/20/content_8977489.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜地铁直达东沙湖公园",
+        "url": "https://jrsh.hangzhou.com.cn/content/2025-05/17/content_8996931.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "先在商场补水，走过城区道路再进公园。回程再吃饭，少拎些东西。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "江湖漫步",
+      "metro": true,
+      "access": "地铁 7 号线启成路站，往江东天街出站。",
+      "back": "从沙滩原路走回天街和启成路站，或到园外道路叫车。",
+      "label": "东沙玩沙"
+    }
+  },
+  {
+    "order": 53,
+    "id": "tianzhong-valley",
+    "name": "天钟山·沿溪走古道到禅院",
+    "type": "徒步",
+    "region": "富阳春江",
+    "duration": "约 2–3 小时",
+    "distance": "1.3 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "中等",
+    "season": "春秋",
+    "summary": "从太平村山脚进山，过天钟门，沿溪谷石阶登南峰。",
+    "reason": "选取古道靠太平村的一侧，往返同一个山脚，方便自驾。",
+    "tip": "石阶遇雨易滑，溪水上涨时不要靠近潭边。",
+    "stops": [
+      "hz-b0mgbdt462",
+      "hz-b0kufcynqb",
+      "hz-b0ffkf4hob"
+    ],
+    "path": [
+      [
+        119.937802,
+        29.980953
+      ],
+      [
+        119.938208,
+        29.980421
+      ],
+      [
+        119.949766,
+        29.975181
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "搜狐转载｜天钟山古道沿线节点",
+        "url": "https://www.sohu.com/a/976065426_121106994",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州日报｜浙江省古道名录",
+        "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/01/15/article_detail_1_20260115A085.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "跟随古道标识慢慢上坡，留意溪水、潭石和亭子。到禅院外稍歇后下山。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "山林徒步",
+      "metro": false,
+      "access": "导航天钟山旅游驿站，先问清进山和最晚下山时间。",
+      "back": "从天钟禅院按来路下山回驿站，不继续穿越到诸佳坞。",
+      "label": "天钟古道"
+    }
+  },
+  {
+    "order": 54,
+    "id": "huang-gongwang-valley",
+    "name": "黄公望隐居地·从白鹤潭入画",
+    "type": "徒步",
+    "region": "富阳东洲",
+    "duration": "约 3–4 小时",
+    "distance": "2.4 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "入门",
+    "season": "春秋",
+    "summary": "先在白鹤潭看水，再进纪念馆读画，沿林间山谷走到小洞天。",
+    "reason": "用一段山谷步行串起富阳文旅推荐的三处看点。",
+    "tip": "往返比图上里程长一倍左右。展馆、门票和景区交通请行前确认。",
+    "stops": [
+      "hz-b0hklut0w2",
+      "hz-b023b1878a",
+      "hz-b0l06co977"
+    ],
+    "path": [
+      [
+        120.011378,
+        30.088816
+      ],
+      [
+        120.010942,
+        30.089765
+      ],
+      [
+        120.009294,
+        30.109994
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "潮新闻、富阳文旅｜富阳山野徒步线路",
+        "url": "https://tidenews.com.cn/news.html?id=3293168&source=weixin",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜黄公望纪念馆和小洞天",
+        "url": "https://travel.hangzhou.com.cn/lyzx/content/2025-06/04/content_9009596.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "把纪念馆放在途中，出馆后看看树影和山势，试着找出画中远近层次。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "山林徒步",
+      "metro": false,
+      "access": "先到黄公望隐居地入口，入园后从白鹤潭起步。",
+      "back": "小洞天原路返回。想少走一程，入园时先问景交停靠点。",
+      "label": "公望寻幽"
+    }
+  },
+  {
+    "order": 55,
+    "id": "fuchun-yu-dafu",
+    "name": "鹳山·从郁达夫故居读富春江",
+    "type": "逛玩",
+    "region": "富阳城区",
+    "duration": "约 1–2 小时",
+    "distance": "0.5 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "入门",
+    "season": "四季",
+    "summary": "从江边公园走进故居，再登鹳山，到春江第一楼外看江。",
+    "reason": "三站靠得近，适合在富阳午饭后留一两个小时。",
+    "tip": "最后有石阶，故居开放安排请提前核对。",
+    "stops": [
+      "hz-b023b0a7ss",
+      "hz-b0fff6ytt7",
+      "hz-b0kuohqmz0"
+    ],
+    "path": [
+      [
+        119.959032,
+        30.046237
+      ],
+      [
+        119.959991,
+        30.046185
+      ],
+      [
+        119.963392,
+        30.044839
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "杭州网｜郁达夫故居",
+        "url": "https://z.hangzhou.com.cn/2021/hsyj/content/content_7963499.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜鹳山和春江第一楼",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6218738.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "先看作家生活过的街巷，再从楼外望江。天雨或不想上坡可以在故居结束。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "江湖漫步",
+      "metro": false,
+      "access": "导航郁达夫公园，在富春路江边集合。",
+      "back": "从楼外沿开放步道下到鹳山路，再回城区乘车。",
+      "label": "鹳山读江"
+    }
+  },
+  {
+    "order": 56,
+    "id": "tonglu-four-villages",
+    "name": "桐庐·荻浦到环溪走四村",
+    "type": "徒步",
+    "region": "桐庐江南镇",
+    "duration": "约 4–6 小时",
+    "distance": "3.1 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "入门",
+    "season": "春秋",
+    "summary": "一条路看四个村，从荻浦老戏台、深澳水系走到徐畈祠堂和环溪水岸。",
+    "reason": "按古民居风情线的村序串联，村内探巷可以走得很随意。",
+    "tip": "村间有车行路，看好路口。图上只算村间步行，逛巷子还会多走。",
+    "stops": [
+      "scenic-b0i6bcu8kw",
+      "shenao-village",
+      "hz-b0krmr432j",
+      "hz-b0haouixri"
+    ],
+    "path": [
+      [
+        119.828489,
+        29.860967
+      ],
+      [
+        119.839215,
+        29.851168
+      ],
+      [
+        119.844559,
+        29.84464
+      ],
+      [
+        119.850199,
+        29.840205
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "浙江在线｜桐庐古民居风情线",
+        "url": "https://zjnews.zjol.com.cn/system/2012/06/15/018579595.shtml",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "在深澳留够时间找坎井和暗渠的痕迹。只有半天就走前两村，吃过午饭返程。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": 4.6,
+      "count": 1,
+      "checkedAt": "2026-09-29"
+    },
+    "outdoor": {
+      "theme": "古村老街",
+      "metro": false,
+      "access": "到江南镇荻浦村口起步，提前约好返程车。",
+      "back": "在环溪村口接车。自驾可提前约车回荻浦取车。",
+      "label": "桐庐四村"
+    }
+  },
+  {
+    "order": 57,
+    "id": "tongjun-river",
+    "name": "桐君山·老街过桥去看白塔",
+    "type": "徒步",
+    "region": "桐庐老城",
+    "duration": "约 2–3 小时",
+    "distance": "1.1 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "入门",
+    "season": "四季",
+    "summary": "从开元街走到东门码头，过人行桥上桐君山，在白塔旁看两江相汇。",
+    "reason": "既能逛老城，也能爬一小段山，适合想换角度看富春江的人。",
+    "tip": "行前确认悬索桥及山门开放情况。遇封闭留在老城江岸散步。",
+    "stops": [
+      "hz-bz9yqm00ak",
+      "hz-b0ffm65o1w",
+      "hz-b0mk9yxcks",
+      "hz-b0m0om18gb"
+    ],
+    "path": [
+      [
+        119.677097,
+        29.803749
+      ],
+      [
+        119.683209,
+        29.808335
+      ],
+      [
+        119.685525,
+        29.809525
+      ],
+      [
+        119.685125,
+        29.809275
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "桐庐新闻网｜开元街和东门头的江边记忆",
+        "url": "https://www.tlnews.com.cn/weny/content/2025-02/05/content_9768917.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州本地宝｜桐君山与悬索桥",
+        "url": "https://hz.bendibao.com/tour/2020520/86691_15.shtm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "先在老街吃点东西，沿江找上桥入口。过桥后先歇在桐君祠，再上白塔。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "江湖漫步",
+      "metro": false,
+      "access": "从桐庐开元街往东门头江边走。",
+      "back": "沿开放步道下山，过桥返回东门码头一侧乘车。",
+      "label": "桐君白塔"
+    }
+  },
+  {
+    "order": 58,
+    "id": "xianghu-yue",
+    "name": "湘湖·越王城山访古望湖",
+    "type": "徒步",
+    "region": "萧山湘湖",
+    "duration": "约 1–2 小时",
+    "distance": "0.6 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "入门",
+    "season": "四季",
+    "summary": "从城山广场沿石阶上行，经古越亭、越王祠，到望湖亭看湖。",
+    "reason": "截取萧山发布的城山登高段，想爬点山又不想绕整座湘湖时正合适。",
+    "tip": "距离短也有连续石阶，穿防滑鞋，推车建议留在湖边。",
+    "stops": [
+      "hz-b023b0i022",
+      "hz-b0ffftbppo",
+      "hz-b0ffft7y7l",
+      "hz-b0ffjmeqqm"
+    ],
+    "path": [
+      [
+        120.230135,
+        30.151224
+      ],
+      [
+        120.228415,
+        30.152068
+      ],
+      [
+        120.226438,
+        30.152933
+      ],
+      [
+        120.22882,
+        30.153476
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "萧山发布（澎湃号）｜湘湖越王城山徒步线",
+        "url": "https://m.thepaper.cn/newsDetail_forward_28946085",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "上山时找一找洗马池和越国史迹，最后把观景时间留给望湖亭。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "山林徒步",
+      "metro": false,
+      "access": "从湘湖城山广场的登山口起步。",
+      "back": "从望湖亭按城山广场停车场方向的路牌下山。",
+      "label": "城山望湖"
+    }
+  },
+  {
+    "order": 59,
+    "id": "linping-hill",
+    "name": "临平山·沿绿道去东来阁",
+    "type": "徒步",
+    "region": "临平城区",
+    "duration": "约 2–3 小时",
+    "distance": "1.4 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "入门",
+    "season": "四季",
+    "summary": "走一段林间绿道，到东来阁外休息，再去观景平台看城区。",
+    "reason": "选取临平山登高步道中段，方便按体力调整。",
+    "tip": "绿道标记在山上，进出公园及上下山路程另计。",
+    "stops": [
+      "hz-bza5qr00wp",
+      "hz-b0ffffak25",
+      "hz-b0hughqb42"
+    ],
+    "path": [
+      [
+        120.28325,
+        30.413904
+      ],
+      [
+        120.287506,
+        30.419464
+      ],
+      [
+        120.291175,
+        30.424733
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "杭州网旅游｜临平山登高步道",
+        "url": "https://travel.hangzhou.com.cn/lyzx/content/2026-11/25/content_9376657.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜临平山绿道",
+        "url": "https://hznews.hangzhou.com.cn/wghz/content/2025-09/15/content_9083360.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "先沿山路听林子里的声音，走到楼阁再看城市轮廓。时间少可在阁旁折返。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "山林徒步",
+      "metro": false,
+      "access": "先到临平公园开放入口，依指示上山接入绿道。",
+      "back": "平台按园内指引就近下山，需取车则原路返回。",
+      "label": "临平登阁"
+    }
+  },
+  {
+    "order": 60,
+    "id": "pingyao-kiln",
+    "name": "瓶窑·看制陶逛老街登窑山",
+    "type": "逛玩",
+    "region": "余杭瓶窑",
+    "duration": "约 2–3 小时",
+    "distance": "0.6 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "入门",
+    "season": "四季",
+    "summary": "从陶艺馆看起，边吃边逛瓶窑老街，最后上窑山回看小镇。",
+    "reason": "室内和户外两段可以拆开，适合天气不太确定的周末。",
+    "tip": "展馆开放和手作体验需先确认，雨天可省去上山段。",
+    "stops": [
+      "hz-b0ffmdodde",
+      "scenic-b0fflf0fh5",
+      "hz-b0ffkwlwn1"
+    ],
+    "path": [
+      [
+        119.966017,
+        30.392316
+      ],
+      [
+        119.967977,
+        30.394652
+      ],
+      [
+        119.969473,
+        30.396725
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "杭州网｜瓶窑老街非遗馆群",
+        "url": "https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2020-06/07/content_7750573_2.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "极目新闻｜东苕溪畔的瓶窑老街与窑山",
+        "url": "https://www.ctdsb.net/c1716_202212/1596253.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "喜欢手作可以多留一小时看非遗馆群。只想散步，就从老街直接去公园。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "古村老街",
+      "metro": false,
+      "access": "到瓶窑老街，从展遗街的陶艺馆起步。",
+      "back": "公园下山后回老街用餐，或到大桥北路一带乘车。",
+      "label": "瓶窑老街"
+    }
+  },
+  {
+    "order": 61,
+    "id": "dongming-bamboo",
+    "name": "东明山·穿竹林访古寺",
+    "type": "徒步",
+    "region": "余杭良渚",
+    "duration": "约 3–4 小时",
+    "distance": "1.3 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "中等",
+    "season": "春秋",
+    "summary": "从安溪一侧进东明山森林公园，沿山道走到东明寺。",
+    "reason": "起终点都在同一个园区，往返接车位置好约。",
+    "tip": "入园前确认开放范围，走标识清楚的园道，避开林间岔路。",
+    "stops": [
+      "hz-b023b07t0h",
+      "hz-b023b08pd5"
+    ],
+    "path": [
+      [
+        120.005816,
+        30.42817
+      ],
+      [
+        119.994608,
+        30.435384
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "都市快报｜东明山森林公园和东明寺",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2024-04/19/content_8717865.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "潮新闻｜良渚文明探索步道",
+        "url": "https://tidenews.com.cn/news.html?id=3476279",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "上坡放慢速度，看竹林里的光影。到寺边找古桂，休息过后再往山下走。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "山林徒步",
+      "metro": false,
+      "access": "到安溪东明山森林公园售票处，先核对闭园时间。",
+      "back": "从东明寺原路下山到售票处，提前约好接车时间。",
+      "label": "东明竹海"
+    }
+  },
+  {
+    "order": 62,
+    "id": "qingshan-west",
+    "name": "青山湖·坐地铁走西岸绿道",
+    "type": "逛玩",
+    "region": "临安青山湖",
+    "duration": "约 2–3 小时",
+    "distance": "2.4 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "四季",
+    "summary": "从农林大学站走到望湖公园，再顺湖岸走到绿道驿站。",
+    "reason": "选青山湖西端，适合想坐地铁来看湖、当天往返的人。",
+    "tip": "这段与水上森林入口相隔较远，别把两个点当作同一站。",
+    "stops": [
+      "hz-bv11280856",
+      "hz-b0fff3z0td",
+      "hz-b0huva0mti"
+    ],
+    "path": [
+      [
+        119.738327,
+        30.244551
+      ],
+      [
+        119.74091,
+        30.230003
+      ],
+      [
+        119.747325,
+        30.233975
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "杭州日报｜青山湖绿道入口与接驳",
+        "url": "https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2020-05/28/content_7743604.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "浙江在线｜从农林大学站出发走青山湖",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/202004/t20200430_11925687.shtml",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "前一段走街道，到公园才近水。把时间留给湖湾，不用赶着走完整条绿道。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "江湖漫步",
+      "metro": true,
+      "access": "乘地铁 16 号线到农林大学站，往望湖公园走。",
+      "back": "从驿站走回望湖公园，再步行返站或查询当日公交。",
+      "label": "青山湖畔"
+    }
+  },
+  {
+    "order": 63,
+    "id": "west-tianmu-trees",
+    "name": "西天目山·从禅源寺登大树王",
+    "type": "徒步",
+    "region": "临安天目山",
+    "duration": "约 5–7 小时",
+    "distance": "2.2 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "进阶",
+    "season": "春秋",
+    "summary": "禅源寺起步，经三里亭连续爬升，进入大树王景区看柳杉，走到开山老殿。",
+    "reason": "想安排一天山林徒步、能适应长石阶的人，可以把古树群留作登高后的重点。",
+    "tip": "连续登高，别按平路速度估时。先确认步道和景交，冰雪、封闭或返程无保障时取消。",
+    "stops": [
+      "hz-b023b08dwk",
+      "hz-b0fff0e2mr",
+      "hz-b023b09m3u",
+      "hz-b0fff352n0"
+    ],
+    "path": [
+      [
+        119.447646,
+        30.321248
+      ],
+      [
+        119.442246,
+        30.331922
+      ],
+      [
+        119.43906,
+        30.338333
+      ],
+      [
+        119.438931,
+        30.339685
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "HiChinaGuide｜从禅源寺上开山老殿",
+        "url": "https://www.hichinaguide.com/zh/hangzhou/tianmu-big-trees-hike/",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜西天目山柳杉群落",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6221295.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "潮新闻｜临安西天目山的大树王国",
+        "url": "https://tidenews.com.cn/tmh_news.html?id=68fd8747aa1c530001c9012f",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "上午出发，把三里亭作为第一次体力检查点。上段留时间慢走栈道，在林下抬头看树冠。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "山林徒步",
+      "metro": false,
+      "access": "到西天目山游客中心，确认入口和下山车末班后再去禅源寺。",
+      "back": "开山老殿附近按指引去乘车点，预留候车时间。步行下撤须另留充足白天时间。",
+      "label": "天目古树"
+    }
+  },
+  {
+    "order": 64,
+    "id": "qiandao-town",
+    "name": "千岛湖·爬骑龙巷再去湖边",
+    "type": "逛玩",
+    "region": "淳安千岛湖镇",
+    "duration": "约 2–3 小时",
+    "distance": "1.8 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "入门",
+    "season": "四季",
+    "summary": "从千岛湖广场走进骑龙巷，尝点小吃，再去湖滨公园看晚霞。",
+    "reason": "不用等船，适合到淳安当天的半日空档。",
+    "tip": "骑龙巷台阶密集，雨天慢行，带推车可绕外围道路。",
+    "stops": [
+      "hz-b023b14r56",
+      "hz-b0ffkscplp",
+      "hz-b023b19zd4"
+    ],
+    "path": [
+      [
+        119.052235,
+        29.602227
+      ],
+      [
+        119.044615,
+        29.603547
+      ],
+      [
+        119.044161,
+        29.613023
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "人民网｜千岛湖镇和淳杨线绿道",
+        "url": "https://unn.people.com.cn/n1/2020/1119/c420625-31937132.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "千岛湖新闻网｜城区游览与骑龙巷",
+        "url": "https://www.qdhnews.com.cn/content/content_8987770.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "把老城高低起伏的街巷留给下午，天黑前到湖边坐一会儿。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "古村老街",
+      "metro": false,
+      "access": "从新安南路千岛湖广场集合。",
+      "back": "到湖滨公园后从阳光路一侧乘车回住处。",
+      "label": "骑龙老巷"
+    }
+  },
+  {
+    "order": 65,
+    "id": "qiandao-pier",
+    "name": "千岛湖·从绿道走到鱼街",
+    "type": "逛玩",
+    "region": "淳安中心湖区",
+    "duration": "约 3–4 小时",
+    "distance": "2.8 公里",
+    "distanceLabel": "站间直线合计",
+    "difficulty": "轻松",
+    "season": "春秋",
+    "summary": "从慢生活广场驿站出发，经中心湖区码头和秀水街，到鱼街吃饭。",
+    "reason": "想看湖又不登岛，可以把散步和一顿鱼宴安排在同一趟。",
+    "tip": "沿途有街道路段，留意人车分流。赶时间可直接从码头起步。",
+    "stops": [
+      "hz-b0i6nucmwv",
+      "hz-b0fff6vhsk",
+      "scenic-b0ffft93o9",
+      "hz-b0ffhuksxb"
+    ],
+    "path": [
+      [
+        119.008338,
+        29.586858
+      ],
+      [
+        119.01301,
+        29.594953
+      ],
+      [
+        119.014428,
+        29.592699
+      ],
+      [
+        119.027548,
+        29.599477
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "按游览顺序分段规划步行，实际通行以现场为准",
+    "status": "用时含游览，为行程建议",
+    "sources": [
+      {
+        "label": "人民网｜千岛湖镇和淳杨线绿道",
+        "url": "https://unn.people.com.cn/n1/2020/1119/c420625-31937132.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "千岛湖新闻网｜城区游览与骑龙巷",
+        "url": "https://www.qdhnews.com.cn/content/content_8987770.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-24",
+    "experience": "逆着淳杨绿道往镇里走一段，在码头外看船。逛完秀水街再去南景路找餐馆。",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-24"
+    },
+    "outdoor": {
+      "theme": "江湖漫步",
+      "metro": false,
+      "access": "先到港口路的慢生活广场驿站，按指引往码头走。",
+      "back": "鱼街用餐后从南景路乘车回镇区，自驾记得安排取车。",
+      "label": "千岛鱼街"
+    }
   }
 ]

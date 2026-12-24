@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f6f1">
+  <meta name="theme-color" content="#f4f7f4">
   <title>杭州去哪儿 · 周末地图</title>
-  <meta name="description" content="在地图上找杭州徒步与逛玩路线，也能按博物馆、商场和游乐地点挑选周末去处。">
+  <meta name="description" content="按时间挑杭州周末路线，从湖山街巷找到沿途美食。选一家店，也能看看饭后去哪里散步。">
   <link rel="icon" href="./logo.png" type="image/png">
   <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="./styles.css">
@@ -17,55 +17,82 @@
         <span class="sheet-grip" aria-hidden="true"></span><small id="mobile-sheet-label">拖动调整 · 点按展开</small>
       </button>
       <header class="brand">
-        <img class="brand-logo" src="./logo.png" alt="杭州去哪儿">
-        <div class="brand-copy"><strong>杭州去哪儿</strong><small>一张地图，决定周末</small></div>
-        <button id="my-hangzhou-button" class="my-hangzhou-trigger" type="button">我的杭州</button>
+        <img class="brand-logo" src="./logo.png" alt="">
+        <div class="brand-copy"><h1>杭州去哪儿</h1><div class="stats"><span><b id="route-count">—</b> 路线</span><span><b id="place-count">—</b> 去处</span><span><b id="food-count">—</b> 美食</span></div></div>
       </header>
 
-      <div class="view-switcher" role="group" aria-label="切换地图视图">
-        <button id="view-play" class="view-button active" type="button" aria-pressed="true">游玩地图</button>
-        <button id="view-food" class="view-button" type="button" aria-pressed="false">美食地图</button>
-      </div>
-
-      <section class="intro">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> WEEKEND FIELD GUIDE</div>
-        <h1>从地图开始，<br><em>去走走。</em></h1>
-        <p>徒步看风景与街巷，逛玩看场馆、商圈和游乐体验。选一条路线，或直接找一个地点。</p>
-        <div class="stats"><span><b id="route-count">—</b> 条路线</span><i></i><span><b id="place-count">—</b> 个地点</span></div>
-      </section>
-
+      <nav class="view-switcher" aria-label="地图和个人记录">
+        <button id="view-play" class="view-button active" type="button" aria-pressed="true"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg>游玩地图</button>
+        <button id="view-food" class="view-button" type="button" aria-pressed="false"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 11h20M3 11q1 8 9 8t9-8M8 21h8M6 8l13-6M8 9l13-3"/></svg>美食地图</button>
+        <button id="my-hangzhou-button" class="view-button" type="button" aria-pressed="false"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21v-2a8 6 0 0 1 16 0v2"/></svg><span>我的杭州</span></button>
+      </nav>
       <div class="sidebar-scroll">
       <div class="browse-controls">
+        <div class="search-row">
+          <label class="search-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 5 5"/></svg>
+            <input id="search" aria-label="搜索地图" type="search" placeholder="搜索路线、地点、区域" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <button type="button" id="filter-toggle" aria-expanded="false" aria-controls="filter-panel"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0ZM17 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0Z"/></svg>筛选<b hidden></b></button>
+        </div>
         <div id="play-tabs" class="switcher" role="tablist" aria-label="浏览类型">
-          <button class="switch active" id="tab-routes" role="tab" aria-selected="true" type="button">路线 <span id="route-tab-count"></span></button>
+          <button class="switch active" id="tab-routes" role="tab" aria-selected="true" type="button">全部路线 <span id="route-tab-count"></span></button>
+          <button class="switch" id="tab-outskirts" role="tab" aria-selected="false" type="button">郊游 <span id="outskirts-count"></span></button>
           <button class="switch" id="tab-places" role="tab" aria-selected="false" type="button">地点 <span id="place-tab-count"></span></button>
         </div>
-        <label class="search-wrap">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 5 5"/></svg>
-          <input id="search" type="search" placeholder="搜索路线、地点、区域…" autocomplete="off">
-          <kbd>/</kbd>
-        </label>
-        <div class="filter-tools"><select id="district-filter" aria-label="按杭州区域筛选"><option value="全部">全部区域</option></select><div id="route-types" class="route-types" aria-label="路线类型"></div></div>
-        <section id="route-difficulty" class="route-difficulty" aria-label="按路线难度筛选" hidden>
-          <div class="difficulty-heading"><span>路线难度</span><b id="difficulty-value">轻松 — 较难</b></div>
-          <div id="difficulty-sliders" class="difficulty-sliders">
-            <div class="difficulty-track" aria-hidden="true"></div>
-            <input id="difficulty-min" type="range" min="1" max="5" step="1" value="1" aria-label="最低难度" aria-valuetext="轻松">
-            <input id="difficulty-max" type="range" min="1" max="5" step="1" value="5" aria-label="最高难度" aria-valuetext="较难">
-          </div>
-          <div class="difficulty-labels" aria-hidden="true"><span>轻松</span><span>入门</span><span>中等</span><span>进阶</span><span>较难</span></div>
-        </section>
-        <div id="filters" class="filters" aria-label="地点主题"></div>
         <div id="food-filters" class="filters" aria-label="美食类型" hidden>
           <button class="filter active" type="button" data-food-filter="全部" aria-pressed="true">全部</button>
           <button class="filter" type="button" data-food-filter="正餐" aria-pressed="false">正餐</button>
           <button class="filter" type="button" data-food-filter="小吃" aria-pressed="false">小吃</button>
         </div>
-        <div id="food-list-filters" class="food-list-filters" aria-label="榜单来源" hidden>
-          <button class="filter active" type="button" data-food-list="全部" aria-pressed="true">全部榜单</button>
-          <button class="filter" type="button" data-food-list="烟火小店" aria-pressed="false">烟火小店</button>
-          <button class="filter" type="button" data-food-list="必吃榜" aria-pressed="false">必吃榜</button>
+        <div id="outdoor-filters" aria-label="郊游偏好" role="group" hidden>
+          <button type="button" class="filter" data-outdoor="全部">全部</button>
+          <button type="button" class="filter" data-outdoor="地铁出发">地铁出发</button>
+          <button type="button" class="filter" data-outdoor="山林徒步">山林</button>
+          <button type="button" class="filter" data-outdoor="古村老街">古村老街</button>
+          <button type="button" class="filter" data-outdoor="江湖漫步">江湖</button>
         </div>
+        <div id="filter-panel" hidden>
+          <div class="filter-tools">
+            <select id="district-filter" aria-label="按杭州区域筛选"><option value="全部">全部区域</option></select>
+            <select id="food-subtype-filter" aria-label="按美食品类筛选" hidden><option value="全部">全部品类</option></select>
+            <select id="time-filter" aria-label="路线用时上限">
+              <option value="0">不限时长</option><option value="3">3 小时内</option><option value="4">半天内</option>
+            </select>
+            <div id="route-types" class="route-types" aria-label="路线类型"></div>
+          </div>
+          <section id="route-difficulty" class="route-difficulty" aria-label="按路线难度筛选" hidden>
+            <div class="difficulty-heading"><span>路线难度</span><b id="difficulty-value">轻松 — 较难</b></div>
+            <div id="difficulty-sliders" class="difficulty-sliders">
+              <div class="difficulty-track" aria-hidden="true"></div>
+              <input id="difficulty-min" type="range" min="1" max="5" step="1" value="1" aria-label="最低难度" aria-valuetext="轻松">
+              <input id="difficulty-max" type="range" min="1" max="5" step="1" value="5" aria-label="最高难度" aria-valuetext="较难">
+            </div>
+            <div class="difficulty-labels" aria-hidden="true"><span>轻松</span><span>入门</span><span>中等</span><span>进阶</span><span>较难</span></div>
+          </section>
+          <div id="filters" class="filters" aria-label="地点主题"></div>
+          <div id="food-list-filters" class="food-list-filters" aria-label="榜单来源" hidden>
+            <button class="filter active" type="button" data-food-list="全部" aria-pressed="true">全部来源</button>
+            <button class="filter" type="button" data-food-list="沿途补充" aria-pressed="false">沿途补充</button>
+            <button class="filter" type="button" data-food-list="烟火小店" aria-pressed="false">高德烟火小店</button>
+            <button class="filter" type="button" data-food-list="必吃榜" aria-pressed="false">高德状元榜</button>
+            <button class="filter" type="button" data-food-list="大众点评必吃榜" aria-pressed="false">大众点评必吃榜</button>
+            <button class="filter" type="button" data-food-list="老字号" aria-pressed="false">老字号</button>
+            <button class="filter" type="button" data-food-list="地方风味" aria-pressed="false">地方风味</button>
+            <button class="filter" type="button" data-food-list="百县千碗" aria-pressed="false">百县千碗</button>
+          </div>
+          <div id="dp-options" hidden>
+            <select id="dp-area" aria-label="商圈"></select>
+            <select id="dp-tag" aria-label="点评榜内筛选">
+              <option value="">全部特色</option><option>2026年新上榜</option>
+              <option>当地风味</option><option>特色小吃</option><option>收录满十年</option><option>烟火小店</option>
+            </select>
+            <small>商圈取自高德或门店地址。风味、小吃和烟火小店为本站分类，收录年限取自点评。</small>
+          </div>
+          <div class="filter-done"><button type="button" id="filter-reset">重置</button><button type="button" id="show-results">查看结果</button></div>
+        </div>
+        <div id="chosen-filters" aria-label="已选筛选条件" hidden></div>
       </div>
 
       <section id="my-toolbar" class="my-toolbar" hidden aria-label="我的杭州状态">
@@ -84,10 +111,10 @@
         </div>
       </section>
 
-      <div class="list-head"><span id="list-title">精选路线</span><span id="result-count"></span></div>
+      <div class="list-head"><span id="list-title">精选路线</span><span id="result-count"></span><button type="button" id="clear-filters">清空筛选</button></div>
       <div id="item-list" class="item-list" aria-live="polite"></div>
       </div>
-      <footer class="sidebar-footer">资料核对于 2026.09 · 路线线形仅供浏览</footer>
+      <footer class="sidebar-footer">地点更新至 2026.12 · 路线线形仅供浏览</footer>
     </aside>
 
     <main class="map-area">
@@ -95,12 +122,21 @@
       <div class="map-gradient" aria-hidden="true"></div>
       <div class="map-topbar">
         <div class="map-context"><span class="context-dot"></span><span id="map-context">杭州 · 探索地图</span></div>
-        <button id="reset-map" class="icon-button reset-button" type="button" title="回到杭州全图" aria-label="回到杭州全图">
+        <div class="outing-tools">
+          <button type="button" id="find-around" disabled aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>找附近</button>
+          <button type="button" id="open-trip" disabled aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M8 6h8a3 3 0 0 1 0 6H8a3 3 0 1 0 0 6h8"/></svg>我的行程<span id="trip-count" hidden></span></button>
+        </div>
+        <button id="visible-only" type="button" aria-pressed="false" title="只看地图内的地点、门店或有站点在图内的路线">只看图内</button>
+        <button id="reset-map" class="icon-button reset-button" type="button" title="回到杭州城区" aria-label="回到杭州城区">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4m0 10v4M3 12h4m10 0h4"/><circle cx="12" cy="12" r="5"/></svg>
         </button>
       </div>
+      <div class="center-aim" aria-hidden="true"></div>
+      <button type="button" id="search-center" hidden>搜索地图中心附近</button>
+      <div class="map-zoom"><button type="button" data-zoom="1" aria-label="放大">+</button><button type="button" data-zoom="-1" aria-label="缩小">−</button></div>
+      <nav aria-label="杭州主题漫游" id="scenes"></nav>
       <div class="map-bottom">
-        <div class="map-legend"><span class="legend-line hike"></span>徒步 <span class="legend-line walk"></span>逛玩 <span class="legend-dot museum"></span>博物馆 <span class="legend-dot shopping"></span>商圈 <span class="legend-dot fun"></span>游乐 <span class="legend-dot heritage"></span>人文 <span class="legend-dot nature"></span>自然</div>
+        <div class="map-legend"><span class="atlas-symbol"></span>游玩 <span class="atlas-symbol dish"></span>美食 <i></i>徒步 <i class="walk"></i>逛玩 <small>实线为规划步行，虚线为参考轨迹</small></div>
         <span id="map-provider" class="map-provider">地图载入中</span>
       </div>
       <div id="map-error" class="map-error" hidden>地图暂时无法载入。路线与地点仍可在左侧浏览。</div>
@@ -137,6 +173,9 @@
   <script src="./runtime-config.js"></script>
   <script src="./vendor/leaflet/leaflet.js"></script>
   <script src="./user-state.js" defer></script>
+  <script src="./explore.js" defer></script>
+  <script src="./walking.js" defer></script>
+  <script src="./outings.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

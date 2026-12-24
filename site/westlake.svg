@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 110" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f5f2e5"/><stop offset="1" stop-color="#e8eeea"/></linearGradient>
+    <linearGradient id="mist"><stop stop-color="#fcfaf5"/><stop offset=".34" stop-color="#fcfaf5" stop-opacity=".95"/><stop offset=".73" stop-color="#fcfaf5" stop-opacity="0"/></linearGradient>
+    <g id="roof" fill="#31565c"><path d="M-15 0Q-6-1 0-6Q6-1 15 0L11 2H-11Z"/><path d="M-9 2h18v6H-9z"/><path stroke="#ecd7ac" stroke-width="1.6" d="M-6 3v3m4-3v3m4-3v3m4-3v3"/></g>
+    <path id="bird" d="M0 0q4 0 6 3 2-3 5-4" stroke="#48666a"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h440v110H0z"/>
+  <circle cx="318" cy="40" r="19" fill="#e5a46a"/>
+  <path fill="#cbdad3" d="M80 65l90-6 38-23 14-2 9-7 15 7 14-1 36 20 29-4 27-6 59-22 29 6v61H80"/>
+  <path fill="#9ab8b5" d="M140 76l45-21 26 5 37-16 20 8 7-3 38 15 26-5 33-5 39-18 29 9v35H140"/>
+  <path fill="#bed8d5" d="M100 79h340v31H100z"/>
+  <path fill="#759c9c" d="M130 78q55-34 94-21t82 20q32 0 58-12t76-6v23H130Z"/>
+  <g transform="translate(375 22)">
+    <path stroke="#31565c" stroke-width="2" d="M0-13V0"/>
+    <use href="#roof" transform="scale(.8)"/><use href="#roof" transform="translate(0 8) scale(.88)"/>
+    <use href="#roof" transform="translate(0 17) scale(1)"/><use href="#roof" transform="translate(0 27) scale(1.12)"/>
+    <use href="#roof" transform="translate(0 38) scale(1.26)"/>
+  </g>
+  <path fill="#365f63" d="M277 83q29-1 48-8 6-8 13-6 3-8 10-4 7-5 13 0l30-2 4-8 7 5 5-2 2 3 9-5 8 3 7-12 7 1v36z"/>
+  <path fill="#456c6e" d="M110 82l85-8q51-19 98 5l23 6-44-1a26 16 0 0 0-52 0l-110 3z" fill-rule="evenodd"/>
+  <path stroke="#fffaf0" opacity=".9" d="M140 85h67m10 4h55m6 1h46m-62 4h38m23 5h70m-24-12h56m-9 8h22m-268 6h86"/>
+  <path stroke="#578582" d="M365 88h34m-43 4h25m-19 3h14m-36 7h40m-12 4h14m-90-8h23"/>
+  <g fill="#365f63"><path d="M296 93h32l-7 4h-19zM303 93l4-5h10l6 5z"/><path stroke="#365f63" d="M298 90l-10 5"/></g>
+  <use href="#bird" x="278" y="21"/><use href="#bird" x="263" y="28"/>
+  <path fill="url(#mist)" d="M0 0h440v110H0z"/>
+</svg>

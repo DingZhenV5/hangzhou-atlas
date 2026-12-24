@@ -26,7 +26,9 @@
     "address": "育才巷7号朝晖六区小区内",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-aying-taiheyuan",
@@ -51,7 +53,10 @@
     "address": "潮鸣街道刀茅巷56号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "看泰和苑该店的炒猪肝、鱼下巴等现炒菜，按家常菜归类，店名中的小吃不作为依据。"
   },
   {
     "id": "food-laonitou-lianhe",
@@ -76,7 +81,10 @@
     "address": "丁桥镇环丁路555号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "猪油拌面和大排支持面馆标签，保留此前正餐统计口径。"
   },
   {
     "id": "food-qunle-xincheng",
@@ -102,7 +110,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-laotouer-yaoyuansi",
@@ -128,7 +138,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-tiaotai-chengxiyintai",
@@ -153,7 +165,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2026
+    "rankingYear": 2026,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0jdrair3l",
@@ -178,7 +192,9 @@
     "address": "保俶路148号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fffyww7v",
@@ -207,7 +223,9 @@
     "address": "金桥路41号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0g14xfx3h",
@@ -242,7 +260,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffg9vq5h",
@@ -277,7 +297,10 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "店名明确为临平店面馆，榜单提到的鸭头作为配菜线索。"
   },
   {
     "id": "food-amap-b0ffgpuqo9",
@@ -308,7 +331,10 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "已有说明为江湖菜风格的点菜小馆，按家常菜归类。"
   },
   {
     "id": "food-amap-b023b1d56y",
@@ -343,7 +369,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0gk1hxcjm",
@@ -378,7 +406,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "饭食与快餐",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffg9vnlm",
@@ -413,7 +443,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "饭食与快餐",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ju2z9vvz",
@@ -444,7 +476,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "饭食与快餐",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fffa6ikc",
@@ -473,7 +507,9 @@
     "address": "西溪路58号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffg18n63",
@@ -502,7 +538,9 @@
     "address": "南苑街道政法街182号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b05soo",
@@ -531,7 +569,9 @@
     "address": "邮电路46-1号(龙翔桥地铁站出入口步行490米)",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0h2o4a41y",
@@ -566,7 +606,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffhs84hx",
@@ -597,7 +639,10 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "核对景昙路 141 号本店的中餐 POI 和牛肉、家常豆腐、炒饭，按家常菜归类。"
   },
   {
     "id": "food-amap-b0ffgdzm1j",
@@ -626,7 +671,9 @@
     "address": "建国中路130号(万安桥地铁站E口步行70米)",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0j0syesz5",
@@ -655,7 +702,9 @@
     "address": "杭州市高沙小区161号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b1dqw0",
@@ -690,7 +739,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fflm3dow",
@@ -719,7 +770,9 @@
     "address": "塘萍路方家花苑外围商铺11号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b0839v",
@@ -744,7 +797,9 @@
     "address": "上紫阳街道秋涛路98号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b14bmh",
@@ -775,7 +830,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b1h5he",
@@ -806,7 +863,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fffgviuo",
@@ -837,7 +896,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffg4dan7",
@@ -868,7 +929,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffg8g7ep",
@@ -899,7 +962,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fffbul4b",
@@ -930,7 +995,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffmcmg9i",
@@ -961,7 +1028,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ha2os8lt",
@@ -992,7 +1061,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fffouua7",
@@ -1023,7 +1094,10 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "已有说明支持看食材点菜的小馆，菜系没有足够信息。"
   },
   {
     "id": "food-amap-b0ffgaqwja",
@@ -1054,7 +1128,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffhigbfz",
@@ -1085,7 +1161,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffkoajgv",
@@ -1116,7 +1194,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0h1ml1iuj",
@@ -1147,7 +1227,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0i0xad6ne",
@@ -1172,7 +1254,9 @@
     "address": "金昌路66号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0id77sbp4",
@@ -1197,7 +1281,9 @@
     "address": "西溪水岸文一西路15组",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0jaoavcwz",
@@ -1228,7 +1314,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0jdszuj2e",
@@ -1259,7 +1347,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffgan07z",
@@ -1290,7 +1380,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffhpzxao",
@@ -1321,7 +1413,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffi1b11w",
@@ -1352,7 +1446,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffjcz0xs",
@@ -1383,7 +1479,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffkdor8t",
@@ -1414,7 +1512,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffkfvgky",
@@ -1444,7 +1544,10 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "原榜缺推荐理由，完整店名明确列有烧烤，并经营龙虾与烤鱼，按主标签归入烧烤。"
   },
   {
     "id": "food-amap-b0ffleqkhx",
@@ -1475,7 +1578,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0gddau7it",
@@ -1506,7 +1611,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0h1t7jk6v",
@@ -1537,7 +1644,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0h3rsezrc",
@@ -1568,7 +1677,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fff6atqr",
@@ -1599,7 +1710,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffg9w1fm",
@@ -1630,7 +1743,10 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "核对门店名称和地址，原榜的小黄鱼不替代面馆定位。"
   },
   {
     "id": "food-amap-b0ffhupjmu",
@@ -1661,7 +1777,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0hbf7yvbr",
@@ -1692,7 +1810,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0id7arl5c",
@@ -1723,7 +1843,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0j0k72tuy",
@@ -1754,7 +1876,10 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "饭食与快餐",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "辣白菜炒饭与大排支持饭食类，单个菜名不足以判断具体菜系。"
   },
   {
     "id": "food-amap-b0ffhj90xf",
@@ -1785,7 +1910,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffmbovye",
@@ -1810,7 +1937,9 @@
     "address": "乔司乔莫东路13号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0h0ozxry3",
@@ -1841,7 +1970,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0h1luhgp4",
@@ -1872,7 +2003,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0iu6zdm57",
@@ -1897,7 +2030,9 @@
     "address": "港园路1号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0kra76qrs",
@@ -1929,7 +2064,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "verificationNote": "榜单介绍的是烧饼，但该 POI 当前标为酒吧；门店和推荐内容可能不一致，请出发前核对。"
+    "verificationNote": "榜单介绍的是烧饼，但该 POI 当前标为酒吧；门店和推荐内容可能不一致，请出发前核对。",
+    "foodSubtype": "待核实",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "门店 POI 类型为酒吧，榜单描述为甜烧饼，保留身份待核实。"
   },
   {
     "id": "food-amap-b0ffffyzsu",
@@ -1954,7 +2092,9 @@
     "address": "西兴街道古塘路98号(戏迷广场对面)",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffkpp6dk",
@@ -1985,7 +2125,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffkrnfz8",
@@ -2016,7 +2158,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0g33uy3ew",
@@ -2047,7 +2191,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0h1lugdys",
@@ -2072,7 +2218,9 @@
     "address": "东冠路与新浦路交叉口东80米",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0haumrrzb",
@@ -2103,7 +2251,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b05xrh",
@@ -2134,7 +2284,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fffa971y",
@@ -2165,7 +2317,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fffzjumb",
@@ -2196,7 +2350,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0j0tzx3dr",
@@ -2227,7 +2383,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ld67bm82",
@@ -2252,7 +2410,9 @@
     "address": "华元十六街区商城154号",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ldtz4zi3",
@@ -2283,7 +2443,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "饭食与快餐",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b1a1lg",
@@ -2314,7 +2476,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffg4d5v4",
@@ -2345,7 +2509,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffg5ber4",
@@ -2376,7 +2542,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0g0cpsk7s",
@@ -2407,7 +2575,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffgnu967",
@@ -2432,7 +2602,9 @@
     "address": "迎春路20号迎春社区",
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
-    "coordinateCheckedAt": "2026-11-16"
+    "coordinateCheckedAt": "2026-11-16",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffgy4h8n",
@@ -2463,7 +2635,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffg4da4x",
@@ -2494,7 +2668,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffjfbf8d",
@@ -2525,7 +2701,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0hamd2uzc",
@@ -2556,7 +2734,10 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "饭食与快餐",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "招牌同时有牛杂饭、面和粉，按有饭食的简餐多品类店归类。"
   },
   {
     "id": "food-amap-b0ffkdp32x",
@@ -2587,7 +2768,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0j6gkdddr",
@@ -2618,7 +2801,9 @@
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
-    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断"
+    "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0huozdvvm",
@@ -2641,6 +2826,11 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0HUOZDVVM"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -2654,7 +2844,30 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "additionalLists": [
+      "大众点评必吃榜"
+    ],
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "三墩",
+      "文新"
+    ],
+    "dianping": {
+      "name": "肉本家·炭烤肉（杭州浙大总店）",
+      "year": 2026,
+      "category": "韩式烤肉",
+      "entry": "2026年新上榜",
+      "dish": "济州岛黑猪五花肉（厚切）",
+      "listedYears": 11,
+      "filters": [
+        "2026年新上榜",
+        "收录满十年"
+      ],
+      "amapName": "肉本家·炭烤肉(杭州浙大总店)"
+    }
   },
   {
     "id": "food-amap-b0jas5555g",
@@ -2677,6 +2890,11 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0JAS5555G"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -2690,7 +2908,29 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "additionalLists": [
+      "大众点评必吃榜"
+    ],
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "浦沿",
+      "江南"
+    ],
+    "dianping": {
+      "name": "老秦凉都黄牛肉馆（总店）",
+      "year": 2026,
+      "category": "牛羊肉火锅",
+      "entry": "连续4年上榜",
+      "dish": "极品生牛肉",
+      "listedYears": null,
+      "filters": [
+        "连续4年上榜"
+      ],
+      "amapName": "老秦凉都黄牛肉馆(滨江总店)"
+    }
   },
   {
     "id": "food-amap-b023b1994h",
@@ -2713,6 +2953,11 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B023B1994H"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -2726,7 +2971,19 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "overture": {
+      "id": "68fe2a89-5f22-4bb1-bbff-cccc495275f3",
+      "name": "杭州酒家",
+      "release": "2026-11-18.0",
+      "category": "chinese_restaurant",
+      "dataset": "meta",
+      "recordId": "214474675419941",
+      "license": "CDLA-Permissive-2.0"
+    },
+    "sourcesUpdatedAt": "2026-12-17"
   },
   {
     "id": "food-amap-b0ffh154x7",
@@ -2749,6 +3006,20 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0FFH154X7"
+      },
+      {
+        "label": "品牌资料｜湖滨总店及经营概况",
+        "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202502/9e1068_20250218_RD0U.pdf"
+      },
+      {
+        "label": "商务部老字号平台｜浙江老字号名单",
+        "url": "https://zhlzh.mofcom.gov.cn/news/getNews/37778",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "浙江省文旅厅、商务厅｜第二批百县千碗美食体验店（2020）",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/02ff5b22c4ba4708943db1b1f94e493d.pdf#page=3",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -2762,7 +3033,17 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "湖滨总店有堂食和小吃柜台，按该样本原先的点心小吃口径标注。",
+    "heritage": "浙江老字号品牌 · 知味观",
+    "additionalLists": [
+      "老字号",
+      "百县千碗"
+    ],
+    "sourcesUpdatedAt": "2026-12-17",
+    "sourceMatchNote": "2020 年省级体验店名单收录“知味观（湖滨总店）”，按名称与所在区域关联，门店信息以高德为准。"
   },
   {
     "id": "food-amap-b0gkvz1o4t",
@@ -2785,6 +3066,15 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0GKVZ1O4T"
+      },
+      {
+        "label": "城报｜白乐桥庆春朴门素食",
+        "url": "https://hzdaily.hangzhou.com.cn/cb/2025/10/30/article_detail_4_20251030A044.html"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -2798,7 +3088,30 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "素食",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "白乐桥 181 号灵隐店见本地报道，明确为素食。",
+    "additionalLists": [
+      "大众点评必吃榜"
+    ],
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "西湖",
+      "龙井"
+    ],
+    "dianping": {
+      "name": "庆春朴门",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "连续4年上榜",
+      "dish": "黑松露炒饭",
+      "listedYears": null,
+      "filters": [
+        "连续4年上榜"
+      ],
+      "amapName": "庆春朴门(灵隐店)"
+    }
   },
   {
     "id": "food-amap-b0fff6v2ky",
@@ -2821,6 +3134,11 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0FFF6V2KY"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -2834,7 +3152,32 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "additionalLists": [
+      "大众点评必吃榜"
+    ],
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "城厢",
+      "萧金路",
+      "蜀山"
+    ],
+    "dianping": {
+      "name": "湘香蒸菜馆（湘湖店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "连续4年上榜",
+      "dish": "白切鸡",
+      "listedYears": 19,
+      "filters": [
+        "连续4年上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "湘香蒸菜馆(湘湖路店)"
+    }
   },
   {
     "id": "food-amap-b0hgprtulc",
@@ -2857,6 +3200,10 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0HGPRTULC"
+      },
+      {
+        "label": "钱江世纪城｜乔村品牌创意菜",
+        "url": "https://www.qjcbd.com/contents/331/29795.html"
       }
     ],
     "recommendationKind": "summary",
@@ -2870,7 +3217,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "核对未来科技城分店为中餐厅，品牌公开报道主打创意菜，野菌饺为该店菜品线索。"
   },
   {
     "id": "food-amap-b023b1drg3",
@@ -2906,7 +3256,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0layu04b8",
@@ -2936,7 +3288,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0kdvls4sv",
@@ -2972,7 +3326,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0k6h69pdu",
@@ -3002,7 +3358,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b1am4m",
@@ -3038,7 +3396,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "春城大厦分店的高德 POI 类型明确为火锅。"
   },
   {
     "id": "food-amap-b0fflf3u69",
@@ -3074,7 +3435,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b0bcmw",
@@ -3093,6 +3456,10 @@
       {
         "label": "高德网页｜推荐理由来源",
         "url": "https://www.amap.com/ranking/hangzhou"
+      },
+      {
+        "label": "绿茶餐厅官网｜品牌与新浙菜",
+        "url": "https://www.china-greentea.com.cn/"
       }
     ],
     "recommendationKind": "summary",
@@ -3104,7 +3471,10 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "品牌官网介绍创新浙菜，且其门店资料对应龙井路 83 号。"
   },
   {
     "id": "food-amap-b023b16zsc",
@@ -3136,7 +3506,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b1ai0q",
@@ -3168,7 +3540,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fff4xzmx",
@@ -3200,7 +3574,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffjcr27x",
@@ -3226,7 +3602,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffjlr50t",
@@ -3258,7 +3636,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "涌金店的菜品记录与江浙菜相符，外婆家涌金店高德页也标为江苏菜。"
   },
   {
     "id": "food-amap-b0ffk0iph0",
@@ -3290,7 +3671,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b13ygd",
@@ -3322,7 +3705,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b023b15c1w",
@@ -3341,6 +3726,10 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B023B15C1W"
+      },
+      {
+        "label": "杭州市餐饮评定公示｜桂语山房",
+        "url": "https://www.chacewang.com/newsdetail/news459710.html"
       }
     ],
     "recommendationKind": "summary",
@@ -3354,7 +3743,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "地方公示将满觉陇桂语山房列为杭帮菜品牌餐厅。"
   },
   {
     "id": "food-amap-b023b17023",
@@ -3386,7 +3778,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "同一莲花店的榜单主推波龙、鱼头，主标签取鱼鲜与海鲜。"
   },
   {
     "id": "food-amap-b0fff5r93k",
@@ -3418,7 +3813,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fff9rfld",
@@ -3437,6 +3834,11 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0FFF9RFLD"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -3450,7 +3852,31 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "additionalLists": [
+      "大众点评必吃榜"
+    ],
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "龙井",
+      "西湖"
+    ],
+    "dianping": {
+      "name": "茶人村·西湖醋鱼（西湖龙井店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "2026年新上榜",
+      "dish": "私房桂鱼",
+      "listedYears": 21,
+      "filters": [
+        "2026年新上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "茶人村·西湖醋鱼(西湖龙井店)"
+    }
   },
   {
     "id": "food-amap-b0ffiir74n",
@@ -3473,6 +3899,20 @@
       {
         "label": "杭州日报｜传家衢州菜",
         "url": "https://mdaily.hangzhou.com.cn/hzrb/2025/06/01/article_detail_1_20250601A018.html"
+      },
+      {
+        "label": "每日商报｜文一西路传家门店报道",
+        "url": "https://mdaily.hangzhou.com.cn/mrsb/2026/01/16/article_detail_3_20260116A091.html"
+      },
+      {
+        "label": "传家｜门店名称与地址对照",
+        "url": "https://zhongyouke.com/p/25218",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -3486,7 +3926,33 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "本地报道与文一西路 551 号一致，以衢州风味经营，兼有包点和炖菜。",
+    "additionalLists": [
+      "大众点评必吃榜"
+    ],
+    "sourcesUpdatedAt": "2026-12-17",
+    "sourceAlias": "传家·来自农耕的传承",
+    "sourceMatchNote": "点评榜单名称为“传家·来自农耕的传承”，依据门店地址关联，名称有差异。",
+    "foodAreas": [
+      "文新",
+      "西溪"
+    ],
+    "dianping": {
+      "name": "传家·来自农耕的传承",
+      "year": 2026,
+      "category": "衢州菜",
+      "entry": "连续2年上榜",
+      "dish": "土猪肉包子",
+      "listedYears": null,
+      "filters": [
+        "连续2年上榜",
+        "当地风味"
+      ],
+      "amapName": "传家(骆家庄西苑一区店)"
+    }
   },
   {
     "id": "food-amap-b0ffjoism2",
@@ -3505,6 +3971,10 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0FFJOISM2"
+      },
+      {
+        "label": "携程｜西溪别院西溪天堂同址餐厅与菜单",
+        "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/24583450.html"
       }
     ],
     "recommendationKind": "summary",
@@ -3518,7 +3988,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "同址餐厅的推荐菜及访客内容支持杭帮餐饮；高德 POI 同名住宿，分类依据为餐饮记录。"
   },
   {
     "id": "food-amap-b0ffkmcpvb",
@@ -3554,7 +4027,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "烘焙与甜品",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "保留既有甜品报道，抹茶可露丽支持甜品标签。"
   },
   {
     "id": "food-amap-b0gk6dqpgs",
@@ -3573,6 +4049,10 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0GK6DQPGS"
+      },
+      {
+        "label": "羊城晚报｜庆春系素食门店采访",
+        "url": "https://ep.ycwb.com/epaper/ycwb/resfile/2024-06-07/A10/ycwb20240607A10.pdf"
       }
     ],
     "recommendationKind": "summary",
@@ -3586,7 +4066,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "素食",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "品牌采访明确包括杭州嘉里中心的庆春里素食门店。"
   },
   {
     "id": "food-amap-b0gkn45yr8",
@@ -3601,6 +4084,11 @@
       {
         "label": "高德网页｜2025 状元榜·美食",
         "url": "https://www.amap.com/ranking/hangzhou/food/330105"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -3612,7 +4100,32 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "additionalLists": [
+      "大众点评必吃榜"
+    ],
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "天水",
+      "西湖",
+      "环城西路"
+    ],
+    "dianping": {
+      "name": "绝美嘉海鲜馄饨（杭州总店）",
+      "year": 2026,
+      "category": "馄饨|抄手|扁食",
+      "entry": "2026年新上榜",
+      "dish": "鲜肉笋尖烧麦",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜",
+        "特色小吃",
+        "烟火小店"
+      ],
+      "amapName": "绝美嘉海鲜馄饨(杭州总店)"
+    }
   },
   {
     "id": "food-amap-b0hava9q62",
@@ -3644,7 +4157,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0hrr5tga2",
@@ -3663,6 +4178,10 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0HRR5TGA2"
+      },
+      {
+        "label": "杭州网｜金猪家常菜馆报道",
+        "url": "https://fashion.hangzhou.com.cn/content/2021-09/16/content_8055442.htm"
       }
     ],
     "recommendationKind": "summary",
@@ -3676,7 +4195,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "武林路金猪的报道明确为杭州家常菜馆，臭豆腐只是其一。"
   },
   {
     "id": "food-amap-b0ffm45qt6",
@@ -3702,7 +4224,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0i0tcqrsw",
@@ -3734,7 +4258,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0i6bzejze",
@@ -3766,7 +4292,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "本店同时有夜宵烧烤，门店仍明确标作桐庐菜，主标签按地方菜。"
   },
   {
     "id": "food-amap-b0jaf9x80u",
@@ -3792,7 +4321,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0k2lln7el",
@@ -3824,7 +4355,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffhs5m8f",
@@ -3856,7 +4389,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0i1l7nmif",
@@ -3882,7 +4417,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0iuts1vyq",
@@ -3914,7 +4451,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0fff0084f",
@@ -3946,7 +4485,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffhlvrlx",
@@ -3972,7 +4513,9 @@
     "coordinateSystem": "GCJ-02",
     "coordinatePrecision": "poi",
     "coordinateCheckedAt": "2026-11-16",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0j2k71dtl",
@@ -4004,7 +4547,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffjlu9je",
@@ -4036,7 +4581,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0ffk71i2s",
@@ -4068,7 +4615,9 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-11-29"
   },
   {
     "id": "food-amap-b0hacrxcn1",
@@ -4100,7 +4649,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "跷脚牛肉以牛肉牛杂和牛骨汤为主，按汤锅专门店归类。"
   },
   {
     "id": "food-amap-b0fffq0qqv",
@@ -4119,6 +4671,11 @@
       {
         "label": "高德地图｜门店信息",
         "url": "https://www.amap.com/place/B0FFFQ0QQV"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
       }
     ],
     "recommendationKind": "summary",
@@ -4132,7 +4689,30 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "additionalLists": [
+      "大众点评必吃榜"
+    ],
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "富春"
+    ],
+    "dianping": {
+      "name": "山里湾妈妈菜·富阳12年老店",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "2026年新上榜",
+      "dish": "八宝豆腐",
+      "listedYears": 12,
+      "filters": [
+        "2026年新上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "山里湾妈妈菜"
+    }
   },
   {
     "id": "food-amap-b0jgr58oou",
@@ -4164,7 +4744,10 @@
     "coordinateCheckedAt": "2026-11-16",
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "烘焙与甜品",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "原榜甜点与同址门店记录的面包、甜品相符。"
   },
   {
     "id": "food-amap-b0ffk7rit0",
@@ -4197,6 +4780,4821 @@
     "categoryCheckedAt": "2026-11-16",
     "categoryBasis": "按门店名称、榜单推荐内容及高德 POI 类型综合判断",
     "verificationNote": "高德 POI 于 2026-11-16 显示暂停营业，请出发前核对。",
-    "rankingYear": 2025
+    "rankingYear": 2025,
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-11-29",
+    "foodSubtypeReviewNote": "保留历史榜单选入的桐庐菜类型，原记录有暂停营业提示。"
+  },
+  {
+    "id": "food-amap-b0ffi91f1i",
+    "name": "古香铜锅鱼·农家私房菜",
+    "poiId": "B0FFI91F1I",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "在千岛湖姜家镇游览狮城一带时，可以到狮城路尝一锅铜锅鱼。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德门店公开资料（搜索索引）",
+        "url": "https://www.amap.com/place/B0FFI91F1I"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      118.662876,
+      29.481216
+    ],
+    "address": "姜家镇狮城路72号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "verificationNote": "依据大众点评杭州必吃榜公开记录与高德门店资料匹配。",
+    "addedAt": "2026-12-17",
+    "foodAreas": [
+      "姜家镇"
+    ],
+    "dianping": {
+      "name": "古香铜锅鱼·农家私房菜",
+      "year": 2026,
+      "category": "私房菜",
+      "entry": "连续2年上榜",
+      "dish": "古香铜锅鱼",
+      "listedYears": null,
+      "filters": [
+        "连续2年上榜",
+        "当地风味"
+      ],
+      "amapName": "古香铜锅鱼农家私房菜"
+    }
+  },
+  {
+    "id": "food-amap-b023b05mtg",
+    "name": "临记老厨(文苑店)",
+    "poiId": "B023B05MTG",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "文三西路上的杭帮菜馆，适合在城西游玩后相约吃顿家常菜。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德门店公开资料（搜索索引）",
+        "url": "https://www.amap.com/place/B023B05MTG"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.099527,
+      30.27558
+    ],
+    "address": "文三西路299号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "verificationNote": "依据大众点评杭州必吃榜公开记录与高德门店资料匹配。",
+    "addedAt": "2026-12-17",
+    "foodAreas": [
+      "西溪",
+      "文新",
+      "西湖"
+    ],
+    "dianping": {
+      "name": "临记老厨（文苑店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "连续2年上榜",
+      "dish": "一鱼两吃",
+      "listedYears": 22,
+      "filters": [
+        "连续2年上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "临记老厨(文苑店)"
+    }
+  },
+  {
+    "id": "food-amap-b023b080a6",
+    "name": "一席地·本地鸡窝·杭帮鸡火锅(邮电路店)",
+    "poiId": "B023B080A6",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "从湖滨往邮电路走，几个人可以围坐吃一锅本地鸡。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德门店公开资料（搜索索引）",
+        "url": "https://www.amap.com/place/B023B080A6"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.167109,
+      30.25162
+    ],
+    "address": "邮电路23号1楼23-1室",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "verificationNote": "依据大众点评杭州必吃榜公开记录与高德门店资料匹配。",
+    "addedAt": "2026-12-17",
+    "foodAreas": [
+      "湖滨",
+      "湖滨",
+      "吴山"
+    ],
+    "dianping": {
+      "name": "一席地·本地鸡窝·杭帮鸡火锅（邮电路店）",
+      "year": 2026,
+      "category": "本地鸡窝火锅",
+      "entry": "2026年新上榜",
+      "dish": "本地鸡窝（鸡煲）",
+      "listedYears": 20,
+      "filters": [
+        "2026年新上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "一席地·本地鸡窝(邮电路店)"
+    }
+  },
+  {
+    "id": "food-amap-b023b09325",
+    "name": "楼外楼(杭州西湖风景名胜区店)",
+    "poiId": "B023B09325",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "沿白堤走到孤山，游览平湖秋月后可在孤山路品尝杭帮菜。",
+    "listLabel": "老字号",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜孤山路门店",
+        "url": "https://ditu.amap.com/place/B023B09325",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "商务部中华老字号数字博物馆｜楼外楼",
+        "url": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/ad535822bfbf41cfaa6c35d4a7b66bf3",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "商务部老字号平台｜浙江老字号名单",
+        "url": "https://zhlzh.mofcom.gov.cn/news/getNews/37778",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.140723,
+      30.250209
+    ],
+    "address": "孤山路30号（近平湖秋月）",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "heritage": "中华老字号品牌 · 楼外楼",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "food-amap-b023b0adur",
+    "name": "山外山·林语花园餐厅",
+    "poiId": "B023B0ADUR",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "逛完杭州植物园，可在灵隐路尝尝龙井虾仁和八宝鱼头王。",
+    "listLabel": "老字号",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜灵隐路门店",
+        "url": "https://www.amap.com/place/B023B0ADUR",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "商务部老字号平台｜浙江老字号名单",
+        "url": "https://zhlzh.mofcom.gov.cn/news/getNews/37778",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "商务部老字号数字博物馆｜浙江品牌故事",
+        "url": "https://lzhbwg.mofcom.gov.cn/channel/zj_html/story_zj.shtml",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "携程｜门店与菜品",
+        "url": "https://you.ctrip.com/food/hangzhou14/5140882-hotels.html",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.127946,
+      30.25327
+    ],
+    "address": "灵隐路6号（植物园牌匾旁）",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "heritage": "浙江老字号品牌 · 山外山",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "food-amap-b0ffjox278",
+    "name": "意坊·意大利菜·民国洋房（西湖大道店）",
+    "poiId": "B0FFJOX278",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "西餐 · 推荐菜品有巧克力熔岩蛋糕配香草冰激淋。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜意坊(西湖大道店)",
+        "url": "https://www.amap.com/place/B0FFJOX278",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.165804,
+      30.246291
+    ],
+    "address": "西湖大道224-230号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "湖滨",
+      "湖滨",
+      "吴山"
+    ],
+    "dianping": {
+      "name": "意坊·意大利菜·民国洋房（西湖大道店）",
+      "year": 2026,
+      "category": "西餐",
+      "entry": "2026年新上榜",
+      "dish": "巧克力熔岩蛋糕配香草冰激淋",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜"
+      ],
+      "amapName": "意坊(西湖大道店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0gr1uyv8h",
+    "name": "蔡珍记街坊菜",
+    "poiId": "B0GR1UYV8H",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "家常菜 · 推荐菜品有油淋鸡。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜蔡珍记街坊菜",
+        "url": "https://www.amap.com/place/B0GR1UYV8H",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.203851,
+      30.266792
+    ],
+    "address": "景芳一区西区东门旁(景芳地铁站B口步行450米)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "凯旋",
+      "四季青",
+      "城东"
+    ],
+    "dianping": {
+      "name": "蔡珍记街坊菜",
+      "year": 2026,
+      "category": "家常菜",
+      "entry": "连续2年上榜",
+      "dish": "油淋鸡",
+      "listedYears": null,
+      "filters": [
+        "连续2年上榜",
+        "当地风味",
+        "烟火小店"
+      ],
+      "amapName": "蔡珍记街坊菜"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffgdquz6",
+    "name": "方家厨房（玉皇山店）",
+    "poiId": "B0FFGDQUZ6",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "浙菜 · 推荐菜品有特色臭豆腐煲。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜方家厨房",
+        "url": "https://www.amap.com/place/B0FFGDQUZ6",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.150499,
+      30.206212
+    ],
+    "address": "虎玉路38号B楼105室",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "复兴",
+      "虎跑"
+    ],
+    "dianping": {
+      "name": "方家厨房（玉皇山店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "连续2年上榜",
+      "dish": "特色臭豆腐煲",
+      "listedYears": 11,
+      "filters": [
+        "连续2年上榜",
+        "当地风味",
+        "收录满十年",
+        "烟火小店"
+      ],
+      "amapName": "方家厨房"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0irdho3ol",
+    "name": "THREE FINGERS",
+    "poiId": "B0IRDHO3OL",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "西餐 · 推荐菜品有C芝士汉堡。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜THREE FINGERS",
+        "url": "https://www.amap.com/place/B0IRDHO3OL",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.122878,
+      30.274148
+    ],
+    "address": "塘苗路2号108(文三路地铁站D3口步行470米)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "古荡",
+      "古翠文一片区",
+      "西溪"
+    ],
+    "dianping": {
+      "name": "THREE FINGERS",
+      "year": 2026,
+      "category": "西餐",
+      "entry": "连续2年上榜",
+      "dish": "C芝士汉堡",
+      "listedYears": null,
+      "filters": [
+        "连续2年上榜"
+      ],
+      "amapName": "THREE FINGERS"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0idouc0ta",
+    "name": "随园食单·好食材做老味道",
+    "poiId": "B0IDOUC0TA",
+    "district": "桐庐县",
+    "category": "正餐",
+    "description": "浙菜 · 推荐菜品有野生杂鱼锅仔。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜随园食单餐厅",
+        "url": "https://www.amap.com/place/B0IDOUC0TA",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      119.636348,
+      29.740109
+    ],
+    "address": "富春江镇上泗村",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "富春江镇"
+    ],
+    "dianping": {
+      "name": "随园食单·好食材做老味道",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "连续2年上榜",
+      "dish": "野生杂鱼锅仔",
+      "listedYears": null,
+      "filters": [
+        "连续2年上榜",
+        "当地风味"
+      ],
+      "amapName": "随园食单餐厅"
+    },
+    "sourceMatchNote": "高德对应地点为“随园食单餐厅”。按富春江片区与距市中心约77公里匹配。",
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffibp50k",
+    "name": "谢大牛馆·中式卤牛排（老店）",
+    "poiId": "B0FFIBP50K",
+    "district": "拱墅区",
+    "category": "正餐",
+    "description": "江浙小吃 · 推荐菜品有牛排。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜谢大牛馆",
+        "url": "https://www.amap.com/place/B0FFIBP50K",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.161027,
+      30.29425
+    ],
+    "address": "上塘路340号(海外海皇冠大酒店对面)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "德胜",
+      "德胜路沿线",
+      "朝晖"
+    ],
+    "dianping": {
+      "name": "谢大牛馆·中式卤牛排（老店）",
+      "year": 2026,
+      "category": "江浙小吃",
+      "entry": "连续4年上榜",
+      "dish": "牛排",
+      "listedYears": null,
+      "filters": [
+        "连续4年上榜",
+        "当地风味",
+        "烟火小店"
+      ],
+      "amapName": "谢大牛馆"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffjv1w68",
+    "name": "御牛道日式烤肉料理（杭州万象城店）",
+    "poiId": "B0FFJV1W68",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "日式烧烤/烤肉 · 推荐菜品有法式鹅肝手握寿司。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜御牛道日式烤肉料理(杭州万象城店)",
+        "url": "https://www.amap.com/place/B0FFJV1W68",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.215268,
+      30.251246
+    ],
+    "address": "富春路701号杭州万象城第B2层第287号商铺(Ole超市对面)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "四季青",
+      "钱江新城",
+      "新城片区"
+    ],
+    "dianping": {
+      "name": "御牛道日式烤肉料理（杭州万象城店）",
+      "year": 2026,
+      "category": "日式烧烤/烤肉",
+      "entry": "连续3年上榜",
+      "dish": "法式鹅肝手握寿司",
+      "listedYears": 10,
+      "filters": [
+        "连续3年上榜",
+        "收录满十年"
+      ],
+      "amapName": "御牛道日式烤肉料理(杭州万象城店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0g0fh93ki",
+    "name": "余阿福牛肉火锅店（文一路·首店）",
+    "poiId": "B0G0FH93KI",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "牛羊肉火锅 · 推荐菜品有牛肉火锅。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜余阿福牛肉火锅店(文一路店)",
+        "url": "https://www.amap.com/place/B0G0FH93KI",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.125256,
+      30.288169
+    ],
+    "address": "文一路272号宋江村综合楼2楼202室",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "翠苑",
+      "翠苑",
+      "古翠文一片区"
+    ],
+    "dianping": {
+      "name": "余阿福牛肉火锅店（文一路·首店）",
+      "year": 2026,
+      "category": "牛羊肉火锅",
+      "entry": "连续4年上榜",
+      "dish": "牛肉火锅",
+      "listedYears": null,
+      "filters": [
+        "连续4年上榜"
+      ],
+      "amapName": "余阿福牛肉火锅店(文一路店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0g30aiybj",
+    "name": "京城一锅铁锅烧·淘宝店",
+    "poiId": "B0G30AIYBJ",
+    "district": "余杭区",
+    "category": "正餐",
+    "description": "火锅 · 推荐菜品有特色火焰鱼锅底。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜京城一锅铁锅烧(淘宝城店)",
+        "url": "https://www.amap.com/place/B0G30AIYBJ",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.022494,
+      30.275688
+    ],
+    "address": "高教路970号西溪联合科技广场7号楼101-3号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "淘宝城"
+    ],
+    "dianping": {
+      "name": "京城一锅铁锅烧·淘宝店",
+      "year": 2026,
+      "category": "火锅",
+      "entry": "连续2年上榜",
+      "dish": "特色火焰鱼锅底",
+      "listedYears": null,
+      "filters": [
+        "连续2年上榜"
+      ],
+      "amapName": "京城一锅铁锅烧(淘宝城店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffhlk98g",
+    "name": "月芽·自由餐厅·西溪湿地餐厅",
+    "poiId": "B0FFHLK98G",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "西餐 · 推荐菜品有红葡萄酒烩牛尾。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜月芽·自由餐厅·西溪湿地餐厅",
+        "url": "https://www.amap.com/place/B0FFHLK98G",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.070628,
+      30.275055
+    ],
+    "address": "文二西路西溪湿地公园北门慢生活街区C2-20",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "西溪"
+    ],
+    "dianping": {
+      "name": "月芽·自由餐厅·西溪湿地餐厅",
+      "year": 2026,
+      "category": "西餐",
+      "entry": "连续2年上榜",
+      "dish": "红葡萄酒烩牛尾",
+      "listedYears": 10,
+      "filters": [
+        "连续2年上榜",
+        "收录满十年"
+      ],
+      "amapName": "月芽·自由餐厅·西溪湿地餐厅"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0h6yz9bg3",
+    "name": "铁定鲜·乐清湾小海鲜（珀莱雅美帆广场店）",
+    "poiId": "B0H6YZ9BG3",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "温州菜 · 推荐菜品有鲜桂花黄鱼汤。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜铁定鲜乐清湾小海鲜",
+        "url": "https://www.amap.com/place/B0H6YZ9BG3",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.103088,
+      30.262607
+    ],
+    "address": "西溪路588号美帆广场2层",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "西溪",
+      "西湖",
+      "古荡"
+    ],
+    "dianping": {
+      "name": "铁定鲜·乐清湾小海鲜（珀莱雅美帆广场店）",
+      "year": 2026,
+      "category": "温州菜",
+      "entry": "连续3年上榜",
+      "dish": "鲜桂花黄鱼汤",
+      "listedYears": null,
+      "filters": [
+        "连续3年上榜"
+      ],
+      "amapName": "铁定鲜乐清湾小海鲜"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffimxbcu",
+    "name": "117面",
+    "poiId": "B0FFIMXBCU",
+    "district": "萧山区",
+    "category": "小吃",
+    "description": "面馆 · 推荐菜品有生炒鲜牛肉拌川。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜117面",
+        "url": "https://www.amap.com/place/B0FFIMXBCU",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.247278,
+      30.157257
+    ],
+    "address": "湘湖路80-8号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "城厢",
+      "萧金路",
+      "蜀山"
+    ],
+    "dianping": {
+      "name": "117面",
+      "year": 2026,
+      "category": "面馆",
+      "entry": "连续3年上榜",
+      "dish": "生炒鲜牛肉拌川",
+      "listedYears": null,
+      "filters": [
+        "连续3年上榜",
+        "当地风味",
+        "特色小吃",
+        "烟火小店"
+      ],
+      "amapName": "117面"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b023b14v84",
+    "name": "万记淳菜府·鱼头王老字号（千岛湖店）",
+    "poiId": "B023B14V84",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "农家菜 · 推荐菜品有千岛湖必吃鱼头。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜万记淳菜府(明珠公馆店)",
+        "url": "https://www.amap.com/place/B023B14V84",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "浙江省文旅厅、商务厅｜第二批百县千碗美食体验店（2020）",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/02ff5b22c4ba4708943db1b1f94e493d.pdf#page=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      119.0557,
+      29.607482
+    ],
+    "address": "千岛湖新安东路236号(交通银行旁)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "千岛湖镇"
+    ],
+    "dianping": {
+      "name": "万记淳菜府·鱼头王老字号（千岛湖店）",
+      "year": 2026,
+      "category": "农家菜",
+      "entry": "2026年新上榜",
+      "dish": "千岛湖必吃鱼头",
+      "listedYears": 14,
+      "filters": [
+        "2026年新上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "万记淳菜府(明珠公馆店)"
+    },
+    "importBatch": "dianping-hz-2026-full",
+    "additionalLists": [
+      "百县千碗"
+    ],
+    "sourceMatchNote": "2020 年省级体验店名单收录“万记淳菜府”，按名称与所在区域关联，门店信息以高德为准。"
+  },
+  {
+    "id": "food-amap-b0fflcchep",
+    "name": "啫卤爷（南山路店）",
+    "poiId": "B0FFLCCHEP",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "粤菜馆 · 推荐菜品有啫啫蚝仔烙。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜啫卤爷",
+        "url": "https://www.amap.com/place/B0FFLCCHEP",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.159458,
+      30.243685
+    ],
+    "address": "南山路103-2号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "西湖",
+      "清波",
+      "吴山片区"
+    ],
+    "dianping": {
+      "name": "啫卤爷（南山路店）",
+      "year": 2026,
+      "category": "粤菜馆",
+      "entry": "连续2年上榜",
+      "dish": "啫啫蚝仔烙",
+      "listedYears": null,
+      "filters": [
+        "连续2年上榜"
+      ],
+      "amapName": "啫卤爷"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0k09527g6",
+    "name": "欢喜小馆·庭院餐厅",
+    "poiId": "B0K09527G6",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "创意菜 · 推荐菜品有家烧河豚鱼配香米饭。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜欢喜小馆大资福庙店",
+        "url": "https://www.amap.com/place/B0K09527G6",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.159109,
+      30.209248
+    ],
+    "address": "大资福庙前91号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "复兴",
+      "南星"
+    ],
+    "dianping": {
+      "name": "欢喜小馆·庭院餐厅",
+      "year": 2026,
+      "category": "创意菜",
+      "entry": "2026年新上榜",
+      "dish": "家烧河豚鱼配香米饭",
+      "listedYears": 12,
+      "filters": [
+        "2026年新上榜",
+        "收录满十年"
+      ],
+      "amapName": "欢喜小馆大资福庙店"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0lkvh3ubd",
+    "name": "立文夏·白切肉·牛腩饭·好吃店（太合中心店）",
+    "poiId": "B0LKVH3UBD",
+    "district": "拱墅区",
+    "category": "小吃",
+    "description": "快餐简餐 · 推荐菜品有白切肉。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜立文夏·白切鹅·鲜肉饺·好吃店(太合商业中心店)",
+        "url": "https://www.amap.com/place/B0LKVH3UBD",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.112099,
+      30.302238
+    ],
+    "address": "太合商业中心5幢107(萍水街地铁站C口旁)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "饭食与快餐",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "和睦",
+      "文新",
+      "三墩"
+    ],
+    "dianping": {
+      "name": "立文夏·白切肉·牛腩饭·好吃店（太合中心店）",
+      "year": 2026,
+      "category": "快餐简餐",
+      "entry": "连续3年上榜",
+      "dish": "白切肉",
+      "listedYears": null,
+      "filters": [
+        "连续3年上榜",
+        "特色小吃"
+      ],
+      "amapName": "立文夏·白切鹅·鲜肉饺·好吃店(太合商业中心店)"
+    },
+    "sourceMatchNote": "高德对应地点为“立文夏·白切鹅·鲜肉饺·好吃店(太合商业中心店)”。店名后缀有差异，按太合商业中心分店匹配。",
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0gkp7zh96",
+    "name": "北纬30°舟山海鲜·黄鱼面（黄龙店）",
+    "poiId": "B0GKP7ZH96",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "海鲜 · 推荐菜品有舟山野生小黄鱼面。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜北纬30度黄鱼面·海鲜餐厅(黄龙恒励大厦店)",
+        "url": "https://www.amap.com/place/B0GKP7ZH96",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.135498,
+      30.269866
+    ],
+    "address": "黄龙路5号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "黄龙",
+      "北山",
+      "西溪"
+    ],
+    "dianping": {
+      "name": "北纬30°舟山海鲜·黄鱼面（黄龙店）",
+      "year": 2026,
+      "category": "海鲜",
+      "entry": "2026年新上榜",
+      "dish": "舟山野生小黄鱼面",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜"
+      ],
+      "amapName": "北纬30度黄鱼面·海鲜餐厅(黄龙恒励大厦店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0h67c3339",
+    "name": "陆君饭店（OMG心跳乐园店）",
+    "poiId": "B0H67C3339",
+    "district": "桐庐县",
+    "category": "正餐",
+    "description": "苏浙菜 · 推荐菜品有陆君爆蛋。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜陆君饭店(垂云通天河景区店)",
+        "url": "https://www.amap.com/place/B0H67C3339",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      119.531605,
+      29.922117
+    ],
+    "address": "208省道桐庐森达针织厂旁",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "垂云通天河"
+    ],
+    "dianping": {
+      "name": "陆君饭店（OMG心跳乐园店）",
+      "year": 2026,
+      "category": "苏浙菜",
+      "entry": "连续2年上榜",
+      "dish": "陆君爆蛋",
+      "listedYears": 13,
+      "filters": [
+        "连续2年上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "陆君饭店(垂云通天河景区店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0g37c7hjs",
+    "name": "百家鸡味馆（清泰店）",
+    "poiId": "B0G37C7HJS",
+    "district": "上城区",
+    "category": "小吃",
+    "description": "快餐简餐 · 推荐菜品有招牌百家鸡（半只）。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜百家鸡味馆(清泰店)",
+        "url": "https://www.amap.com/place/B0G37C7HJS",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.172894,
+      30.246504
+    ],
+    "address": "清泰街571号金泰商务大厦裙楼(中河中路与西湖大道交叉口)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "饭食与快餐",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "望江",
+      "西湖",
+      "湖滨"
+    ],
+    "dianping": {
+      "name": "百家鸡味馆（清泰店）",
+      "year": 2026,
+      "category": "快餐简餐",
+      "entry": "连续5年上榜",
+      "dish": "招牌百家鸡（半只）",
+      "listedYears": 22,
+      "filters": [
+        "连续5年上榜",
+        "特色小吃",
+        "收录满十年",
+        "烟火小店"
+      ],
+      "amapName": "百家鸡味馆(清泰店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffg3bmkw",
+    "name": "宋杰老鸭粉丝馆（益乐路店）",
+    "poiId": "B0FFG3BMKW",
+    "district": "西湖区",
+    "category": "小吃",
+    "description": "小吃快餐 · 推荐菜品有经典老鸭粉丝。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜宋杰老鸭粉丝馆(杭州古翠路地铁站杭州忆邦酒店店)",
+        "url": "https://www.amap.com/place/B0FFG3BMKW",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.113803,
+      30.279384
+    ],
+    "address": "益乐路37号(蓝海国际对面)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "古荡",
+      "古翠文一片区",
+      "西溪"
+    ],
+    "dianping": {
+      "name": "宋杰老鸭粉丝馆（益乐路店）",
+      "year": 2026,
+      "category": "小吃快餐",
+      "entry": "2026年新上榜",
+      "dish": "经典老鸭粉丝",
+      "listedYears": 11,
+      "filters": [
+        "2026年新上榜",
+        "特色小吃",
+        "收录满十年",
+        "烟火小店"
+      ],
+      "amapName": "宋杰老鸭粉丝馆(杭州古翠路地铁站杭州忆邦酒店店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0hk0anl2s",
+    "name": "云焰云南烧烤（文二路店）",
+    "poiId": "B0HK0ANL2S",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "烧烤烤串 · 推荐菜品有云南包浆小豆腐。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜云焰云南烧烤(华星发展大厦店)",
+        "url": "https://www.amap.com/place/B0HK0ANL2S",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.126143,
+      30.282773
+    ],
+    "address": "文二路328华星发展大厦B座",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "古翠文一片区",
+      "翠苑",
+      "翠苑"
+    ],
+    "dianping": {
+      "name": "云焰云南烧烤（文二路店）",
+      "year": 2026,
+      "category": "烧烤烤串",
+      "entry": "2026年新上榜",
+      "dish": "云南包浆小豆腐",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜"
+      ],
+      "amapName": "云焰云南烧烤(华星发展大厦店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0kdcupuol",
+    "name": "樱花屋·精致料理·烧鸟·深夜食堂（杭州店）",
+    "poiId": "B0KDCUPUOL",
+    "district": "萧山区",
+    "category": "正餐",
+    "description": "日本料理 · 推荐菜品有牛肉寿喜锅。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜樱花屋料理",
+        "url": "https://www.amap.com/place/B0KDCUPUOL",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.25503,
+      30.229703
+    ],
+    "address": "联合中心A座泰宏巷32号(国泰科技大厦对面)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "宁围",
+      "文明路"
+    ],
+    "dianping": {
+      "name": "樱花屋·精致料理·烧鸟·深夜食堂（杭州店）",
+      "year": 2026,
+      "category": "日本料理",
+      "entry": "2026年新上榜",
+      "dish": "牛肉寿喜锅",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜"
+      ],
+      "amapName": "樱花屋料理"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0hd9kz7om",
+    "name": "清塘湾农庄（青塘坞小区北区店）",
+    "poiId": "B0HD9KZ7OM",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "农家菜 · 推荐菜品有浓汤鱼头。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜清塘湾农庄(青塘坞小区北区店)",
+        "url": "https://www.amap.com/place/B0HD9KZ7OM",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      119.106476,
+      29.601701
+    ],
+    "address": "珍珠北路711号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "青塘坞"
+    ],
+    "dianping": {
+      "name": "清塘湾农庄（青塘坞小区北区店）",
+      "year": 2026,
+      "category": "农家菜",
+      "entry": "连续2年上榜",
+      "dish": "浓汤鱼头",
+      "listedYears": 13,
+      "filters": [
+        "连续2年上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "清塘湾农庄(青塘坞小区北区店)"
+    },
+    "sourceMatchNote": "高德对应地点为“清塘湾农庄(青塘坞小区北区店)”。高德行业分类存在差异，请核对农庄门牌。",
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffibtdsc",
+    "name": "洪福饭店·十八年老店",
+    "poiId": "B0FFIBTDSC",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "农家菜 · 推荐菜品有千岛湖有机鱼头汤。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜洪福饭店",
+        "url": "https://www.amap.com/place/B0FFIBTDSC",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      118.664686,
+      29.473857
+    ],
+    "address": "姜家镇狮城路305号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "姜家镇"
+    ],
+    "dianping": {
+      "name": "洪福饭店·十八年老店",
+      "year": 2026,
+      "category": "农家菜",
+      "entry": "连续2年上榜",
+      "dish": "千岛湖有机鱼头汤",
+      "listedYears": 14,
+      "filters": [
+        "连续2年上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "洪福饭店"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0g0xaylur",
+    "name": "径山十八道·风味民间菜（杭州总店）",
+    "poiId": "B0G0XAYLUR",
+    "district": "余杭区",
+    "category": "正餐",
+    "description": "特色菜 · 推荐菜品有深海黄鱼年糕。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜径山十八道·风味民间菜(美瑭广场店)",
+        "url": "https://www.amap.com/place/B0G0XAYLUR",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.002518,
+      30.282575
+    ],
+    "address": "仓前街道余杭塘路2499号时代天元城MALL2层201-203",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "仓前"
+    ],
+    "dianping": {
+      "name": "径山十八道·风味民间菜（杭州总店）",
+      "year": 2026,
+      "category": "特色菜",
+      "entry": "2026年新上榜",
+      "dish": "深海黄鱼年糕",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜",
+        "当地风味"
+      ],
+      "amapName": "径山十八道·风味民间菜(美瑭广场店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffipe4m6",
+    "name": "方老大面（江城路店）",
+    "poiId": "B0FFIPE4M6",
+    "district": "上城区",
+    "category": "小吃",
+    "description": "面馆 · 推荐菜品有腰花茄汁拌川。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜方老大(江城路店)",
+        "url": "https://www.amap.com/place/B0FFIPE4M6",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.176152,
+      30.235695
+    ],
+    "address": "江城路629号(地铁站H口步行350米)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "紫阳",
+      "望江",
+      "清波"
+    ],
+    "dianping": {
+      "name": "方老大面（江城路店）",
+      "year": 2026,
+      "category": "面馆",
+      "entry": "连续3年上榜",
+      "dish": "腰花茄汁拌川",
+      "listedYears": null,
+      "filters": [
+        "连续3年上榜",
+        "当地风味",
+        "特色小吃",
+        "烟火小店"
+      ],
+      "amapName": "方老大(江城路店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffij5dxl",
+    "name": "乔村二十八道（钱江世纪城店）",
+    "poiId": "B0FFIJ5DXL",
+    "district": "萧山区",
+    "category": "正餐",
+    "description": "创意菜 · 推荐菜品有山泉牛肉。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜乔村二十八道(钱江世纪城店)",
+        "url": "https://www.amap.com/place/B0FFIJ5DXL",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.255346,
+      30.236941
+    ],
+    "address": "盈丰街道左右商务中心2幢",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "宁围"
+    ],
+    "dianping": {
+      "name": "乔村二十八道（钱江世纪城店）",
+      "year": 2026,
+      "category": "创意菜",
+      "entry": "2026年新上榜",
+      "dish": "山泉牛肉",
+      "listedYears": 11,
+      "filters": [
+        "2026年新上榜",
+        "收录满十年"
+      ],
+      "amapName": "乔村二十八道(钱江世纪城店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0jrta0ey2",
+    "name": "秀才羊肉面馆",
+    "poiId": "B0JRTA0EY2",
+    "district": "上城区",
+    "category": "小吃",
+    "description": "面馆 · 推荐菜品有羊肉面。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜秀才羊肉面",
+        "url": "https://www.amap.com/place/B0JRTA0EY2",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.169612,
+      30.249538
+    ],
+    "address": "东平巷3-9号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "湖滨",
+      "湖滨",
+      "吴山"
+    ],
+    "dianping": {
+      "name": "秀才羊肉面馆",
+      "year": 2026,
+      "category": "面馆",
+      "entry": "2026年新上榜",
+      "dish": "羊肉面",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜",
+        "当地风味",
+        "特色小吃",
+        "烟火小店"
+      ],
+      "amapName": "秀才羊肉面"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffkq5381",
+    "name": "水车小屋·日式料理",
+    "poiId": "B0FFKQ5381",
+    "district": "萧山区",
+    "category": "正餐",
+    "description": "日本料理 · 推荐菜品有鹅肝寿司。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜水车小屋",
+        "url": "https://www.amap.com/place/B0FFKQ5381",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.270379,
+      30.20901
+    ],
+    "address": "建设四路1651号精峰世纪大厦3层",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "市心北路",
+      "文明路",
+      "宁围"
+    ],
+    "dianping": {
+      "name": "水车小屋·日式料理",
+      "year": 2026,
+      "category": "日本料理",
+      "entry": "2026年新上榜",
+      "dish": "鹅肝寿司",
+      "listedYears": 15,
+      "filters": [
+        "2026年新上榜",
+        "收录满十年"
+      ],
+      "amapName": "水车小屋"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffktrvad",
+    "name": "本分冒菜直营（滨江店）",
+    "poiId": "B0FFKTRVAD",
+    "district": "滨江区",
+    "category": "小吃",
+    "description": "快餐简餐 · 推荐菜品有冒菜之本分牛肉。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜本分冒菜(元天科技店)",
+        "url": "https://www.amap.com/place/B0FFKTRVAD",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.161793,
+      30.185559
+    ],
+    "address": "江南大道3774号元天科技大楼B座1楼",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "饭食与快餐",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "浦沿",
+      "江南"
+    ],
+    "dianping": {
+      "name": "本分冒菜直营（滨江店）",
+      "year": 2026,
+      "category": "快餐简餐",
+      "entry": "连续3年上榜",
+      "dish": "冒菜之本分牛肉",
+      "listedYears": null,
+      "filters": [
+        "连续3年上榜",
+        "特色小吃",
+        "烟火小店"
+      ],
+      "amapName": "本分冒菜(元天科技店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffjq2v4o",
+    "name": "头牌·鹤岗小串（高沙一店）",
+    "poiId": "B0FFJQ2V4O",
+    "district": "钱塘区",
+    "category": "正餐",
+    "description": "烤串 · 推荐菜品有烤串。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜头牌鹤岗小串(高沙一店)",
+        "url": "https://www.amap.com/place/B0FFJQ2V4O",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.335901,
+      30.31516
+    ],
+    "address": "下沙街道学林街高沙社区104号一楼南",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "下沙",
+      "白杨"
+    ],
+    "dianping": {
+      "name": "头牌·鹤岗小串（高沙一店）",
+      "year": 2026,
+      "category": "烤串",
+      "entry": "连续2年上榜",
+      "dish": "烤串",
+      "listedYears": null,
+      "filters": [
+        "连续2年上榜",
+        "烟火小店"
+      ],
+      "amapName": "头牌鹤岗小串(高沙一店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0k1oytx5u",
+    "name": "彩娥饭店",
+    "poiId": "B0K1OYTX5U",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "浙菜 · 推荐菜品有白切三黄鸡。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜彩娥饭店(和峰起创楼店)",
+        "url": "https://www.amap.com/place/B0K1OYTX5U",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.047358,
+      30.225916
+    ],
+    "address": "屏新路28号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "小和山",
+      "留下"
+    ],
+    "dianping": {
+      "name": "彩娥饭店",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "连续3年上榜",
+      "dish": "白切三黄鸡",
+      "listedYears": 13,
+      "filters": [
+        "连续3年上榜",
+        "当地风味",
+        "收录满十年",
+        "烟火小店"
+      ],
+      "amapName": "彩娥饭店(和峰起创楼店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b023b14rbx",
+    "name": "盛武肥牛（钱王街店）",
+    "poiId": "B023B14RBX",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "火锅 · 推荐菜品有极品至尊肥牛。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜盛武肥牛(临安钱王街店)",
+        "url": "https://www.amap.com/place/B023B14RBX",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      119.688605,
+      30.216994
+    ],
+    "address": "钱王街1598号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "玲珑"
+    ],
+    "dianping": {
+      "name": "盛武肥牛（钱王街店）",
+      "year": 2026,
+      "category": "火锅",
+      "entry": "2026年新上榜",
+      "dish": "极品至尊肥牛",
+      "listedYears": 13,
+      "filters": [
+        "2026年新上榜",
+        "收录满十年"
+      ],
+      "amapName": "盛武肥牛(临安钱王街店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffipndjb",
+    "name": "AJIYA味屋日式烧肉（开元路店）",
+    "poiId": "B0FFIPNDJB",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "日式烧烤/烤肉 · 推荐菜品有横膈膜。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜AJIYA味屋日式烤肉(开元路店)",
+        "url": "https://www.amap.com/place/B0FFIPNDJB",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.162311,
+      30.2476
+    ],
+    "address": "吴山开元路75号(柳营路与交叉口)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "湖滨",
+      "湖滨",
+      "西湖"
+    ],
+    "dianping": {
+      "name": "AJIYA味屋日式烧肉（开元路店）",
+      "year": 2026,
+      "category": "日式烧烤/烤肉",
+      "entry": "连续5年上榜",
+      "dish": "横膈膜",
+      "listedYears": null,
+      "filters": [
+        "连续5年上榜"
+      ],
+      "amapName": "AJIYA味屋日式烤肉(开元路店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0l22azpsn",
+    "name": "龙坞烤全羊（杭州总店）",
+    "poiId": "B0L22AZPSN",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "烤羊腿 · 推荐菜品有龙坞烤全羊。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜龙坞烤全羊(杭州总店)",
+        "url": "https://www.amap.com/place/B0L22AZPSN",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.112343,
+      30.122584
+    ],
+    "address": "轮渡路27号附2号27号庄园内",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "烧烤与烤肉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "龙坞"
+    ],
+    "dianping": {
+      "name": "龙坞烤全羊（杭州总店）",
+      "year": 2026,
+      "category": "烤羊腿",
+      "entry": "连续3年上榜",
+      "dish": "龙坞烤全羊",
+      "listedYears": null,
+      "filters": [
+        "连续3年上榜"
+      ],
+      "amapName": "龙坞烤全羊(杭州总店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffilxn4w",
+    "name": "晌熏·欧巴年糕",
+    "poiId": "B0FFILXN4W",
+    "district": "钱塘区",
+    "category": "正餐",
+    "description": "韩式料理 · 推荐菜品有意大利蜂蜜披萨。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜晌熏欧巴年糕(文泽和达城店)",
+        "url": "https://www.amap.com/place/B0FFILXN4W",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.347704,
+      30.30936
+    ],
+    "address": "2号大街与5号大街交汇处和达城商场F4",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "白杨",
+      "下沙"
+    ],
+    "dianping": {
+      "name": "晌熏·欧巴年糕",
+      "year": 2026,
+      "category": "韩式料理",
+      "entry": "连续5年上榜",
+      "dish": "意大利蜂蜜披萨",
+      "listedYears": 10,
+      "filters": [
+        "连续5年上榜",
+        "收录满十年"
+      ],
+      "amapName": "晌熏欧巴年糕(文泽和达城店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0i3j62maj",
+    "name": "Tony's House",
+    "poiId": "B0I3J62MAJ",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "印度菜 · 推荐菜品有烤春鸡。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜Tony's House托尼家泰国菜",
+        "url": "https://www.amap.com/place/B0I3J62MAJ",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.082402,
+      30.310506
+    ],
+    "address": "泰和路浙江大学(紫金港校区)蓝田港湾家园29号楼",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "三墩"
+    ],
+    "dianping": {
+      "name": "Tony's House",
+      "year": 2026,
+      "category": "印度菜",
+      "entry": "连续2年上榜",
+      "dish": "烤春鸡",
+      "listedYears": 13,
+      "filters": [
+        "连续2年上榜",
+        "收录满十年"
+      ],
+      "amapName": "Tony's House托尼家泰国菜"
+    },
+    "sourceMatchNote": "高德对应地点为“Tony's House托尼家泰国菜”。两平台菜系有差异，按店名与距离匹配。",
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0l03cdkjo",
+    "name": "泉市鲜活牛肉店（太合B区店）",
+    "poiId": "B0L03CDKJO",
+    "district": "拱墅区",
+    "category": "正餐",
+    "description": "潮汕牛肉火锅 · 推荐菜品有泉市鲜活·吊龙。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜泉市鲜活牛肉店(太合B区店)",
+        "url": "https://www.amap.com/place/B0L03CDKJO",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.112492,
+      30.302151
+    ],
+    "address": "萍水街299号萍水太合商业中心了1幢109室",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "火锅与锅煲",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "和睦",
+      "文新",
+      "三墩"
+    ],
+    "dianping": {
+      "name": "泉市鲜活牛肉店（太合B区店）",
+      "year": 2026,
+      "category": "潮汕牛肉火锅",
+      "entry": "2026年新上榜",
+      "dish": "泉市鲜活·吊龙",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜"
+      ],
+      "amapName": "泉市鲜活牛肉店(太合B区店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0fflhysm7",
+    "name": "娃哈哈同乐舫（庆春店）",
+    "poiId": "B0FFLHYSM7",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "浙菜 · 推荐菜品有同乐乳鸽皇。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜娃哈哈同乐舫(庆春店)",
+        "url": "https://www.amap.com/place/B0FFLHYSM7",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.169419,
+      30.257735
+    ],
+    "address": "庆春路169号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "湖滨",
+      "湖滨",
+      "西湖"
+    ],
+    "dianping": {
+      "name": "娃哈哈同乐舫（庆春店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "连续4年上榜",
+      "dish": "同乐乳鸽皇",
+      "listedYears": 22,
+      "filters": [
+        "连续4年上榜",
+        "当地风味",
+        "收录满十年"
+      ],
+      "amapName": "娃哈哈同乐舫(庆春店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0i67anj5x",
+    "name": "四灶儿·地道杭帮菜2005（湖墅南路店）",
+    "poiId": "B0I67ANJ5X",
+    "district": "拱墅区",
+    "category": "正餐",
+    "description": "浙菜 · 推荐菜品有酒酿馒头红烧肉。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜四灶儿·地道杭帮菜(湖墅南路店)",
+        "url": "https://www.amap.com/place/B0I67ANJ5X",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.152887,
+      30.283523
+    ],
+    "address": "米市巷街道湖墅南路228号(新周记隔壁)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "米市巷",
+      "德胜路沿线",
+      "西溪"
+    ],
+    "dianping": {
+      "name": "四灶儿·地道杭帮菜2005（湖墅南路店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "2026年新上榜",
+      "dish": "酒酿馒头红烧肉",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜",
+        "当地风味"
+      ],
+      "amapName": "四灶儿·地道杭帮菜(湖墅南路店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0fflimla8",
+    "name": "老头儿油爆虾（湖滨银泰in77D区店）",
+    "poiId": "B0FFLIMLA8",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "浙菜 · 推荐菜品有干炸带鱼-老头儿真传。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜老头儿油爆虾(杭州湖滨in77D区店)",
+        "url": "https://www.amap.com/place/B0FFLIMLA8",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.163511,
+      30.253282
+    ],
+    "address": "延安路185号湖滨银泰in77D区4楼",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "湖滨",
+      "湖滨",
+      "西湖"
+    ],
+    "dianping": {
+      "name": "老头儿油爆虾（湖滨银泰in77D区店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "连续3年上榜",
+      "dish": "干炸带鱼-老头儿真传",
+      "listedYears": null,
+      "filters": [
+        "连续3年上榜",
+        "当地风味"
+      ],
+      "amapName": "老头儿油爆虾(杭州湖滨in77D区店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0gk2ujqaa",
+    "name": "粤顺·顺德菜（朝晖国都店）",
+    "poiId": "B0GK2UJQAA",
+    "district": "拱墅区",
+    "category": "正餐",
+    "description": "顺德菜 · 推荐菜品有毋米粥水火锅。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜粤顺(朝晖国都店)",
+        "url": "https://www.amap.com/place/B0GK2UJQAA",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.169256,
+      30.276958
+    ],
+    "address": "朝晖路178号-2-1号2层(老百姓大药房楼上)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "朝晖",
+      "上塘",
+      "西湖"
+    ],
+    "dianping": {
+      "name": "粤顺·顺德菜（朝晖国都店）",
+      "year": 2026,
+      "category": "顺德菜",
+      "entry": "2026年新上榜",
+      "dish": "毋米粥水火锅",
+      "listedYears": 15,
+      "filters": [
+        "2026年新上榜",
+        "收录满十年"
+      ],
+      "amapName": "粤顺(朝晖国都店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffheksyd",
+    "name": "辣得香湘菜馆（益乐路店）",
+    "poiId": "B0FFHEKSYD",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "湘菜 · 推荐菜品有小炒黄牛肉。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜辣得香湘菜馆(益乐路店)",
+        "url": "https://www.amap.com/place/B0FFHEKSYD",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.113548,
+      30.279698
+    ],
+    "address": "益乐路39号1幢S09室",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "古荡",
+      "古翠文一片区",
+      "西溪"
+    ],
+    "dianping": {
+      "name": "辣得香湘菜馆（益乐路店）",
+      "year": 2026,
+      "category": "湘菜",
+      "entry": "连续2年上榜",
+      "dish": "小炒黄牛肉",
+      "listedYears": 10,
+      "filters": [
+        "连续2年上榜",
+        "收录满十年",
+        "烟火小店"
+      ],
+      "amapName": "辣得香湘菜馆(益乐路店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0lgbl5uxg",
+    "name": "齐心老弄堂面馆（湖滨店）",
+    "poiId": "B0LGBL5UXG",
+    "district": "上城区",
+    "category": "小吃",
+    "description": "面馆 · 推荐菜品有生炒牛里脊拌川。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜齐心老弄堂面馆",
+        "url": "https://www.amap.com/place/B0LGBL5UXG",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.163633,
+      30.256922
+    ],
+    "address": "长生路29号(龙翔桥地铁站B口步行230米)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "湖滨",
+      "湖滨",
+      "西湖"
+    ],
+    "dianping": {
+      "name": "齐心老弄堂面馆（湖滨店）",
+      "year": 2026,
+      "category": "面馆",
+      "entry": "2026年新上榜",
+      "dish": "生炒牛里脊拌川",
+      "listedYears": 22,
+      "filters": [
+        "2026年新上榜",
+        "当地风味",
+        "特色小吃",
+        "收录满十年",
+        "烟火小店"
+      ],
+      "amapName": "齐心老弄堂面馆"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0j32h3ip1",
+    "name": "新周記（朝晖国都店·匠心杭帮菜·二十年品牌店）",
+    "poiId": "B0J32H3IP1",
+    "district": "拱墅区",
+    "category": "正餐",
+    "description": "浙菜 · 推荐菜品有招牌豉油虾。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜新周记·巷子里的江南味(朝晖国都店)",
+        "url": "https://www.amap.com/place/B0J32H3IP1",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.16966,
+      30.277363
+    ],
+    "address": "朝晖街道朝晖路182号国都发展大厦3F",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "朝晖",
+      "上塘",
+      "西湖"
+    ],
+    "dianping": {
+      "name": "新周記（朝晖国都店·匠心杭帮菜·二十年品牌店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "2026年新上榜",
+      "dish": "招牌豉油虾",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜",
+        "当地风味"
+      ],
+      "amapName": "新周记·巷子里的江南味(朝晖国都店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0gubblra9",
+    "name": "mamala 西餐厅（杭州远洋乐堤港店）",
+    "poiId": "B0GUBBLRA9",
+    "district": "拱墅区",
+    "category": "正餐",
+    "description": "西餐 · 推荐菜品有吞拿鱼马铃薯千层派。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜mamala西餐厅(杭州远洋乐堤港店)",
+        "url": "https://www.amap.com/place/B0GUBBLRA9",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.140557,
+      30.306172
+    ],
+    "address": "小河街道丽水路66号远洋乐堤港B区一楼(丽水路远见街交叉口)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "大关",
+      "小河",
+      "和睦"
+    ],
+    "dianping": {
+      "name": "mamala 西餐厅（杭州远洋乐堤港店）",
+      "year": 2026,
+      "category": "西餐",
+      "entry": "2026年新上榜",
+      "dish": "吞拿鱼马铃薯千层派",
+      "listedYears": 13,
+      "filters": [
+        "2026年新上榜",
+        "收录满十年"
+      ],
+      "amapName": "mamala西餐厅(杭州远洋乐堤港店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0h6ym7dv2",
+    "name": "新疆杭州疗养院·富春山庄",
+    "poiId": "B0H6YM7DV2",
+    "district": "富阳区",
+    "category": "正餐",
+    "description": "新疆菜 · 推荐菜品有羊肉串。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜新疆杭州疗养院富春山庄",
+        "url": "https://www.amap.com/place/B0H6YM7DV2",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      119.96466,
+      30.055445
+    ],
+    "address": "富春街道花坞北路6号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "富春"
+    ],
+    "dianping": {
+      "name": "新疆杭州疗养院·富春山庄",
+      "year": 2026,
+      "category": "新疆菜",
+      "entry": "连续2年上榜",
+      "dish": "羊肉串",
+      "listedYears": 18,
+      "filters": [
+        "连续2年上榜",
+        "收录满十年"
+      ],
+      "amapName": "新疆杭州疗养院富春山庄"
+    },
+    "sourceMatchNote": "高德对应地点为“新疆杭州疗养院富春山庄”。坐标指向富春山庄，餐厅位于园区内。",
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0fflbnkns",
+    "name": "金仲帮中餐厅（虎玉路店）",
+    "poiId": "B0FFLBNKNS",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "浙菜 · 推荐菜品有鲍鱼焖鸡。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜金仲帮中餐厅",
+        "url": "https://www.amap.com/place/B0FFLBNKNS",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.150424,
+      30.206313
+    ],
+    "address": "虎玉路38号b幢102",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "复兴",
+      "虎跑"
+    ],
+    "dianping": {
+      "name": "金仲帮中餐厅（虎玉路店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "2026年新上榜",
+      "dish": "鲍鱼焖鸡",
+      "listedYears": null,
+      "filters": [
+        "2026年新上榜",
+        "当地风味"
+      ],
+      "amapName": "金仲帮中餐厅"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0kup52qr1",
+    "name": "晚酒·阿英川菜·24年老店（上塘路店）",
+    "poiId": "B0KUP52QR1",
+    "district": "拱墅区",
+    "category": "正餐",
+    "description": "川菜馆 · 推荐菜品有水煮鱼。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜晚酒·阿英川菜·24年老店(上塘路三店)",
+        "url": "https://www.amap.com/place/B0KUP52QR1",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.16128,
+      30.293856
+    ],
+    "address": "上塘路332号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "德胜",
+      "德胜路沿线",
+      "朝晖"
+    ],
+    "dianping": {
+      "name": "晚酒·阿英川菜·24年老店（上塘路店）",
+      "year": 2026,
+      "category": "川菜馆",
+      "entry": "连续4年上榜",
+      "dish": "水煮鱼",
+      "listedYears": 20,
+      "filters": [
+        "连续4年上榜",
+        "收录满十年"
+      ],
+      "amapName": "晚酒·阿英川菜·24年老店(上塘路三店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffkxaxqg",
+    "name": "临安宴临安菜（博物馆店）",
+    "poiId": "B0FFKXAXQG",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "浙菜 · 推荐菜品有笋干老鸭煲。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜临安宴·临安菜(博物馆店)",
+        "url": "https://www.amap.com/place/B0FFKXAXQG",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      119.727349,
+      30.228424
+    ],
+    "address": "锦城街道天目路926号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "锦城"
+    ],
+    "dianping": {
+      "name": "临安宴临安菜（博物馆店）",
+      "year": 2026,
+      "category": "浙菜",
+      "entry": "连续3年上榜",
+      "dish": "笋干老鸭煲",
+      "listedYears": null,
+      "filters": [
+        "连续3年上榜",
+        "当地风味"
+      ],
+      "amapName": "临安宴·临安菜(博物馆店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0h2lm4wme",
+    "name": "渝少卿重庆飘香鱼·正宗川菜（华夏之心店）",
+    "poiId": "B0H2LM4WME",
+    "district": "余杭区",
+    "category": "正餐",
+    "description": "川菜馆 · 推荐菜品有飘香鱼。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜渝少卿重庆飘香鱼正宗川菜(华夏之心店)",
+        "url": "https://www.amap.com/place/B0H2LM4WME",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.002907,
+      30.282645
+    ],
+    "address": "联创街华夏之心商场18幢3楼305(魅KT5对面)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "华夏之心"
+    ],
+    "dianping": {
+      "name": "渝少卿重庆飘香鱼·正宗川菜（华夏之心店）",
+      "year": 2026,
+      "category": "川菜馆",
+      "entry": "连续3年上榜",
+      "dish": "飘香鱼",
+      "listedYears": null,
+      "filters": [
+        "连续3年上榜"
+      ],
+      "amapName": "渝少卿重庆飘香鱼正宗川菜(华夏之心店)"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0ffj8lies",
+    "name": "昊家露·韩国料理&烤肉（转塘店）",
+    "poiId": "B0FFJ8LIES",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "韩式料理 · 推荐菜品有韩式烤牛肉。",
+    "listLabel": "大众点评必吃榜",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜昊家露.韩国料理",
+        "url": "https://www.amap.com/place/B0FFJ8LIES",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "大众点评｜2026 杭州必吃榜",
+        "url": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=3&latitude=%2A&longitude=%2A&mina_name=dianping-wxapp&notitlebar=1&ranktype=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "recommendationKind": "summary",
+    "coord": [
+      120.072247,
+      30.141528
+    ],
+    "address": "之江商务中心1号楼201室",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "异地与融合菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-17",
+    "foodAreas": [
+      "转塘"
+    ],
+    "dianping": {
+      "name": "昊家露·韩国料理&烤肉（转塘店）",
+      "year": 2026,
+      "category": "韩式料理",
+      "entry": "连续2年上榜",
+      "dish": "韩式烤牛肉",
+      "listedYears": null,
+      "filters": [
+        "连续2年上榜"
+      ],
+      "amapName": "昊家露.韩国料理"
+    },
+    "importBatch": "dianping-hz-2026-full"
+  },
+  {
+    "id": "food-amap-b0fff63a48",
+    "name": "王元兴酒楼(塘栖店)",
+    "poiId": "B0FFF63A48",
+    "district": "临平区",
+    "category": "正餐",
+    "description": "临平区 · 江浙菜馆，位于塘栖镇西横头街15-25号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜王元兴酒楼(塘栖店)",
+        "url": "https://www.amap.com/place/B0FFF63A48",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "浙江省文旅厅、商务厅｜第二批百县千碗美食体验店（2020）",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/02ff5b22c4ba4708943db1b1f94e493d.pdf#page=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      120.182079,
+      30.47684
+    ],
+    "address": "塘栖镇西横头街15-25号(谷仓博物馆步行560m)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "additionalLists": [
+      "百县千碗"
+    ],
+    "sourceMatchNote": "2020 年省级体验店名单收录“王元兴酒楼”，按名称与所在区域关联，门店信息以高德为准。",
+    "sourcesUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "food-amap-b0ffjkolmo",
+    "name": "钱王家宴·映越山水",
+    "poiId": "B0FFJKOLMO",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "临安区 · 江浙菜馆，位于横潭村白沙岭戚家桥8号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜钱王家宴·映越山水",
+        "url": "https://www.amap.com/place/B0FFJKOLMO",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "浙江省文旅厅、商务厅｜第二批百县千碗美食体验店（2020）",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/02ff5b22c4ba4708943db1b1f94e493d.pdf#page=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.690564,
+      30.225076
+    ],
+    "address": "横潭村白沙岭戚家桥8号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "additionalLists": [
+      "百县千碗"
+    ],
+    "sourceMatchNote": "2020 年省级体验店名单收录“钱王家宴（锦城街道戚家桥）”，按名称与所在区域关联，门店信息以高德为准。",
+    "sourcesUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "food-amap-b023b07k9f",
+    "name": "天目山一口天酒家",
+    "poiId": "B023B07K9F",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "临安区 · 江浙菜馆，位于天目山风景区大门西南侧。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜天目山一口天酒家",
+        "url": "https://www.amap.com/place/B023B07K9F",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "浙江省文旅厅、商务厅｜第二批百县千碗美食体验店（2020）",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/02ff5b22c4ba4708943db1b1f94e493d.pdf#page=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.445978,
+      30.312376
+    ],
+    "address": "天目山风景区大门西南侧",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "additionalLists": [
+      "百县千碗"
+    ],
+    "sourceMatchNote": "2020 年省级体验店名单收录“一口天饭店（天目山镇天目村）”，按名称与所在区域关联，门店信息以高德为准。",
+    "sourcesUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "food-amap-b0ffgict2p",
+    "name": "同路人•桐庐菜(阳光店)",
+    "poiId": "B0FFGICT2P",
+    "district": "桐庐县",
+    "category": "正餐",
+    "description": "桐庐县 · 江浙菜馆，位于瑶琳路197-1号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜同路人•桐庐菜(阳光店)",
+        "url": "https://www.amap.com/place/B0FFGICT2P",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "浙江省文旅厅、商务厅｜第二批百县千碗美食体验店（2020）",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/02ff5b22c4ba4708943db1b1f94e493d.pdf#page=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.696183,
+      29.800931
+    ],
+    "address": "瑶琳路197-1号(城南侧)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "additionalLists": [
+      "百县千碗"
+    ],
+    "sourceMatchNote": "2020 年省级体验店名单收录“同路人餐饮（阳光店）”，按名称与所在区域关联，门店信息以高德为准。",
+    "sourcesUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "food-amap-b023b17f5z",
+    "name": "铭人匯",
+    "poiId": "B023B17F5Z",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 江浙菜馆，位于新安江街道秀水华庭38-40号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜铭人匯",
+        "url": "https://www.amap.com/place/B023B17F5Z",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "浙江省文旅厅、商务厅｜第二批百县千碗美食体验店（2020）",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/02ff5b22c4ba4708943db1b1f94e493d.pdf#page=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.301041,
+      29.484347
+    ],
+    "address": "新安江街道秀水华庭38-40号(近半岛山庄)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "additionalLists": [
+      "百县千碗"
+    ],
+    "sourceMatchNote": "2020 年省级体验店名单收录“铭人汇”，按名称与所在区域关联，门店信息以高德为准。",
+    "sourcesUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "food-amap-b023b1bgxp",
+    "name": "鼎尚轩(秀水华庭店)",
+    "poiId": "B023B1BGXP",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 江浙菜馆，位于新安江街道严州大道秀水华庭116号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜鼎尚轩(秀水华庭店)",
+        "url": "https://www.amap.com/place/B023B1BGXP",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "浙江省文旅厅、商务厅｜第二批百县千碗美食体验店（2020）",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/02ff5b22c4ba4708943db1b1f94e493d.pdf#page=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.303739,
+      29.481082
+    ],
+    "address": "新安江街道严州大道秀水华庭116号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "additionalLists": [
+      "百县千碗"
+    ],
+    "sourceMatchNote": "2020 年省级体验店名单收录“鼎尚轩”，按名称与所在区域关联，门店信息以高德为准。",
+    "sourcesUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "food-amap-b0kg0ckfim",
+    "name": "建德豆腐包(钦宣店)",
+    "poiId": "B0KG0CKFIM",
+    "district": "建德市",
+    "category": "小吃",
+    "description": "建德市 · 地方点心，位于钦堂路与溪草线交叉口北20米。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜建德豆腐包(钦宣店)",
+        "url": "https://www.amap.com/place/B0KG0CKFIM",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.570756,
+      29.709276
+    ],
+    "address": "钦堂路与溪草线交叉口北20米",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0kkr6pcat",
+    "name": "不回笼建德豆腐包(严州古城店)",
+    "poiId": "B0KKR6PCAT",
+    "district": "建德市",
+    "category": "小吃",
+    "description": "建德市 · 地方点心，位于正大街87号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜不回笼建德豆腐包(严州古城店)",
+        "url": "https://www.amap.com/place/B0KKR6PCAT",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.502533,
+      29.538069
+    ],
+    "address": "正大街87号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0hdxz84az",
+    "name": "花二狗建德豆腐包(东昌路店)",
+    "poiId": "B0HDXZ84AZ",
+    "district": "建德市",
+    "category": "小吃",
+    "description": "建德市 · 地方点心，位于东昌北路7号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜花二狗建德豆腐包(东昌路店)",
+        "url": "https://www.amap.com/place/B0HDXZ84AZ",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.222387,
+      29.359678
+    ],
+    "address": "东昌北路7号(金汇小区西南门东南110米)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0fff0dpsc",
+    "name": "建德豆腐包梅城刀削面店",
+    "poiId": "B0FFF0DPSC",
+    "district": "建德市",
+    "category": "小吃",
+    "description": "建德市 · 地方点心，位于老广场新安江望江路6栋101室。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜建德豆腐包梅城刀削面店",
+        "url": "https://www.amap.com/place/B0FFF0DPSC",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.27168,
+      29.471475
+    ],
+    "address": "老广场新安江望江路6栋101室(近新安江大桥)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0id7cgfsx",
+    "name": "早起包富建德豆腐包(建德新安江唯庭酒店店)",
+    "poiId": "B0ID7CGFSX",
+    "district": "建德市",
+    "category": "小吃",
+    "description": "建德市 · 地方点心，位于严东关路13-7号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜早起包富建德豆腐包(建德新安江唯庭酒店店)",
+        "url": "https://www.amap.com/place/B0ID7CGFSX",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.278916,
+      29.471398
+    ],
+    "address": "严东关路13-7号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffhd4jsi",
+    "name": "917土菜馆",
+    "poiId": "B0FFHD4JSI",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 家常土菜，位于二桥路与311省道交叉口北40米。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜917土菜馆",
+        "url": "https://www.amap.com/place/B0FFHD4JSI",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.233534,
+      29.360749
+    ],
+    "address": "二桥路与311省道交叉口北40米",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0k1yhesm7",
+    "name": "忠军农家菜馆",
+    "poiId": "B0K1YHESM7",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 家常土菜，位于新安江街道新安东路广信金都园底层04-05-06。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜忠军农家菜馆",
+        "url": "https://www.amap.com/place/B0K1YHESM7",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.2823,
+      29.475628
+    ],
+    "address": "新安江街道新安东路广信金都园底层04-05-06",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0jarr5ldj",
+    "name": "阿丰土菜馆",
+    "poiId": "B0JARR5LDJ",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 家常土菜，位于叶家社区汪家80号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜阿丰土菜馆",
+        "url": "https://www.amap.com/place/B0JARR5LDJ",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.259662,
+      29.461303
+    ],
+    "address": "叶家社区汪家80号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffks033x",
+    "name": "阿邱土菜馆(大洋店)",
+    "poiId": "B0FFKS033X",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 家常土菜，位于大洋镇大洋村大庆路。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜阿邱土菜馆(大洋店)",
+        "url": "https://www.amap.com/place/B0FFKS033X",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.513522,
+      29.437172
+    ],
+    "address": "大洋镇大洋村大庆路",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0fffa5vk8",
+    "name": "桥南土菜馆",
+    "poiId": "B0FFFA5VK8",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 家常土菜，位于市桥南法院路53号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜桥南土菜馆",
+        "url": "https://www.amap.com/place/B0FFFA5VK8",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.287006,
+      29.463325
+    ],
+    "address": "市桥南法院路53号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffkfzrgx",
+    "name": "赋春园.渔鲜餐厅",
+    "poiId": "B0FFKFZRGX",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 鱼鲜餐馆，位于梅城镇姚坞游客中心。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜赋春园.渔鲜餐厅",
+        "url": "https://www.amap.com/place/B0FFKFZRGX",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.544951,
+      29.54669
+    ],
+    "address": "梅城镇姚坞游客中心",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0hu3aye6m",
+    "name": "白沙人家鱼头馆(白沙路店)",
+    "poiId": "B0HU3AYE6M",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 鱼鲜餐馆，位于白沙路29号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜白沙人家鱼头馆(白沙路店)",
+        "url": "https://www.amap.com/place/B0HU3AYE6M",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.282794,
+      29.474307
+    ],
+    "address": "白沙路29号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b023b08rdn",
+    "name": "玉衡鱼庄(朝阳小苑店)",
+    "poiId": "B023B08RDN",
+    "district": "建德市",
+    "category": "正餐",
+    "description": "建德市 · 鱼鲜餐馆，位于朱池村朝阳小苑11幢。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜玉衡鱼庄(朝阳小苑店)",
+        "url": "https://www.amap.com/place/B023B08RDN",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.33821,
+      29.514999
+    ],
+    "address": "朱池村朝阳小苑11幢",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffg8a7ug",
+    "name": "千岛湖鱼味馆(十字街总店)",
+    "poiId": "B0FFG8A7UG",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "淳安县 · 鱼鲜餐馆，位于千岛湖镇排岭南路2号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜千岛湖鱼味馆(十字街总店)",
+        "url": "https://www.amap.com/place/B0FFG8A7UG",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "浙江省文旅厅、商务厅｜第二批百县千碗美食体验店（2020）",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/02ff5b22c4ba4708943db1b1f94e493d.pdf#page=3",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.043804,
+      29.603533
+    ],
+    "address": "千岛湖镇排岭南路2号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "additionalLists": [
+      "百县千碗"
+    ],
+    "sourceMatchNote": "2020 年省级体验店名单收录“千岛湖鱼味馆”，按名称与所在区域关联，门店信息以高德为准。",
+    "sourcesUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "food-amap-b0lg052779",
+    "name": "千岛湖北大荒淡水鱼馆",
+    "poiId": "B0LG052779",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "淳安县 · 鱼鲜餐馆，位于新安南路8-34号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜千岛湖北大荒淡水鱼馆",
+        "url": "https://www.amap.com/place/B0LG052779",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.053227,
+      29.600376
+    ],
+    "address": "新安南路8-34号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0lurhxqlo",
+    "name": "淳安酒家1986·千岛湖地标美食",
+    "poiId": "B0LURHXQLO",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "淳安县 · 家常土菜，位于千岛湖广场城中湖码头新安南路11-1-8号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜淳安酒家1986·千岛湖地标美食",
+        "url": "https://www.amap.com/place/B0LURHXQLO",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.05407,
+      29.599981
+    ],
+    "address": "千岛湖广场城中湖码头新安南路11-1-8号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b023b06dny",
+    "name": "满意有机鱼馆-淳鱼直供店(阳光路店)",
+    "poiId": "B023B06DNY",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "淳安县 · 鱼鲜餐馆，位于千岛湖镇阳光路8-23号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜满意有机鱼馆-淳鱼直供店(阳光路店)",
+        "url": "https://www.amap.com/place/B023B06DNY",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.044975,
+      29.613025
+    ],
+    "address": "千岛湖镇阳光路8-23号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0jdsyqmpi",
+    "name": "渔你有约·非遗手作·农家土菜馆",
+    "poiId": "B0JDSYQMPI",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "淳安县 · 家常土菜，位于千岛湖风景区南景路418-420号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜渔你有约·非遗手作·农家土菜馆",
+        "url": "https://www.amap.com/place/B0JDSYQMPI",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.027877,
+      29.598985
+    ],
+    "address": "千岛湖风景区南景路418-420号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffk6keor",
+    "name": "淳湖·千岛湖三代传承土菜馆",
+    "poiId": "B0FFK6KEOR",
+    "district": "淳安县",
+    "category": "正餐",
+    "description": "淳安县 · 家常土菜，位于千岛湖镇阳光路212-214号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜淳湖·千岛湖三代传承土菜馆",
+        "url": "https://www.amap.com/place/B0FFK6KEOR",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.038786,
+      29.621945
+    ],
+    "address": "千岛湖镇阳光路212-214号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0j3csc0n7",
+    "name": "吴潘记·天天见面·桐庐土菜馆(杭商店)",
+    "poiId": "B0J3CSC0N7",
+    "district": "桐庐县",
+    "category": "正餐",
+    "description": "桐庐县 · 家常土菜，位于春江东路2201号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜吴潘记·天天见面·桐庐土菜馆(杭商店)",
+        "url": "https://www.amap.com/place/B0J3CSC0N7",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.739016,
+      29.832595
+    ],
+    "address": "春江东路2201号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0fff5dxtf",
+    "name": "印象桐庐土菜馆",
+    "poiId": "B0FFF5DXTF",
+    "district": "桐庐县",
+    "category": "正餐",
+    "description": "桐庐县 · 家常土菜，位于城南路1125号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜印象桐庐土菜馆",
+        "url": "https://www.amap.com/place/B0FFF5DXTF",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.685928,
+      29.761222
+    ],
+    "address": "城南路1125号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0m6gupbr8",
+    "name": "桐庐土菜·破院·富春江鲜",
+    "poiId": "B0M6GUPBR8",
+    "district": "桐庐县",
+    "category": "正餐",
+    "description": "桐庐县 · 鱼鲜餐馆，位于城南街道春江路277号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜桐庐土菜·破院·富春江鲜",
+        "url": "https://www.amap.com/place/B0M6GUPBR8",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.691251,
+      29.800926
+    ],
+    "address": "城南街道春江路277号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0mg2722ur",
+    "name": "桐庐土菜饭店",
+    "poiId": "B0MG2722UR",
+    "district": "桐庐县",
+    "category": "正餐",
+    "description": "桐庐县 · 家常土菜，位于桐庐依江畔墅民宿西北侧80米。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜桐庐土菜饭店",
+        "url": "https://www.amap.com/place/B0MG2722UR",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.654675,
+      29.735825
+    ],
+    "address": "桐庐依江畔墅民宿西北侧80米",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0j1lsokrg",
+    "name": "桐庐老传统米粿(瑶琳路店)",
+    "poiId": "B0J1LSOKRG",
+    "district": "桐庐县",
+    "category": "小吃",
+    "description": "桐庐县 · 地方点心，位于瑶琳路172号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜桐庐老传统米粿(瑶琳路店)",
+        "url": "https://www.amap.com/place/B0J1LSOKRG",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.696642,
+      29.801751
+    ],
+    "address": "瑶琳路172号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0h37uclf7",
+    "name": "邓家老传统米粿",
+    "poiId": "B0H37UCLF7",
+    "district": "桐庐县",
+    "category": "小吃",
+    "description": "桐庐县 · 地方点心，位于富春路331号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜邓家老传统米粿",
+        "url": "https://www.amap.com/place/B0H37UCLF7",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.675105,
+      29.801711
+    ],
+    "address": "富春路331号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0kkjca1zr",
+    "name": "六道云庐深澳米粿店",
+    "poiId": "B0KKJCA1ZR",
+    "district": "桐庐县",
+    "category": "小吃",
+    "description": "桐庐县 · 地方点心，位于深澳新街123号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜六道云庐深澳米粿店",
+        "url": "https://www.amap.com/place/B0KKJCA1ZR",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.835731,
+      29.852327
+    ],
+    "address": "深澳新街123号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0muksxjdc",
+    "name": "老味米粿坊&点心",
+    "poiId": "B0MUKSXJDC",
+    "district": "桐庐县",
+    "category": "小吃",
+    "description": "桐庐县 · 地方点心，位于东兴路190号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜老味米粿坊&点心",
+        "url": "https://www.amap.com/place/B0MUKSXJDC",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.715244,
+      29.808501
+    ],
+    "address": "东兴路190号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0i3ta6zg6",
+    "name": "印象临安(青山店)",
+    "poiId": "B0I3TA6ZG6",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "临安区 · 家常土菜，位于青山湖街道滨河南路726号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜印象临安(青山店)",
+        "url": "https://www.amap.com/place/B0I3TA6ZG6",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.827028,
+      30.259019
+    ],
+    "address": "青山湖街道滨河南路726号(杭州青山湖商业街区七号楼第1-2层)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffknw7r7",
+    "name": "菜根香畔湖店(土菜渔市)",
+    "poiId": "B0FFKNW7R7",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "临安区 · 家常土菜，位于锦城街道锦溪街151号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜菜根香畔湖店(土菜渔市)",
+        "url": "https://www.amap.com/place/B0FFKNW7R7",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.722171,
+      30.221119
+    ],
+    "address": "锦城街道锦溪街151号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0mavd6dz7",
+    "name": "临安院子·临安土菜(青山湖店)",
+    "poiId": "B0MAVD6DZ7",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "临安区 · 家常土菜，位于青山湖街道青山印象府8幢105号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜临安院子·临安土菜(青山湖店)",
+        "url": "https://www.amap.com/place/B0MAVD6DZ7",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.815199,
+      30.247263
+    ],
+    "address": "青山湖街道青山印象府8幢105号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0fff35m64",
+    "name": "山里山·院子菜",
+    "poiId": "B0FFF35M64",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "临安区 · 家常土菜，位于竹林村湖塘下77号1幢、2幢101室、3幢。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜山里山·院子菜",
+        "url": "https://www.amap.com/place/B0FFF35M64",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.701671,
+      30.252094
+    ],
+    "address": "竹林村湖塘下77号1幢、2幢101室、3幢",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0kdsavbg4",
+    "name": "陈都乐浙江土菜馆(青山智汇城店)",
+    "poiId": "B0KDSAVBG4",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "临安区 · 家常土菜，位于青山湖智汇城3幢109。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜陈都乐浙江土菜馆(青山智汇城店)",
+        "url": "https://www.amap.com/place/B0KDSAVBG4",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.826244,
+      30.268327
+    ],
+    "address": "青山湖智汇城3幢109",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0g1a4yih4",
+    "name": "忆湍味餐厅",
+    "poiId": "B0G1A4YIH4",
+    "district": "临安区",
+    "category": "正餐",
+    "description": "临安区 · 家常土菜，位于湍口镇湍泉街23号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜忆湍味餐厅",
+        "url": "https://www.amap.com/place/B0G1A4YIH4",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.164103,
+      30.040995
+    ],
+    "address": "湍口镇湍泉街23号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0fffvgwqy",
+    "name": "小河鱼虾馆",
+    "poiId": "B0FFFVGWQY",
+    "district": "富阳区",
+    "category": "正餐",
+    "description": "富阳区 · 鱼鲜餐馆，位于鹿山街道小山路25号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜小河鱼虾馆",
+        "url": "https://www.amap.com/place/B0FFFVGWQY",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.929623,
+      30.021969
+    ],
+    "address": "鹿山街道小山路25号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffhd92f1",
+    "name": "新富春人家·富春江鲜·富阳菜",
+    "poiId": "B0FFHD92F1",
+    "district": "富阳区",
+    "category": "正餐",
+    "description": "富阳区 · 鱼鲜餐馆，位于鹿山街道江滨西大道128号-6号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜新富春人家·富春江鲜·富阳菜",
+        "url": "https://www.amap.com/place/B0FFHD92F1",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.940539,
+      30.025629
+    ],
+    "address": "鹿山街道江滨西大道128号-6号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffjuvygz",
+    "name": "醉忆江南江鲜馆(富阳总店)",
+    "poiId": "B0FFJUVYGZ",
+    "district": "富阳区",
+    "category": "正餐",
+    "description": "富阳区 · 鱼鲜餐馆，位于凤浦路199号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜醉忆江南江鲜馆(富阳总店)",
+        "url": "https://www.amap.com/place/B0FFJUVYGZ",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.932892,
+      30.05306
+    ],
+    "address": "凤浦路199号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ju65p0z0",
+    "name": "鹿山壹号饭店(富春江鲜)",
+    "poiId": "B0JU65P0Z0",
+    "district": "富阳区",
+    "category": "正餐",
+    "description": "富阳区 · 鱼鲜餐馆，位于鹿山大道一号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜鹿山壹号饭店(富春江鲜)",
+        "url": "https://www.amap.com/place/B0JU65P0Z0",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.930852,
+      30.023704
+    ],
+    "address": "鹿山大道一号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "鱼鲜与海鲜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b023b07f08",
+    "name": "红太阳土菜馆(体育馆路店)",
+    "poiId": "B023B07F08",
+    "district": "富阳区",
+    "category": "正餐",
+    "description": "富阳区 · 家常土菜，位于体育馆路520号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜红太阳土菜馆(体育馆路店)",
+        "url": "https://www.amap.com/place/B023B07F08",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.929074,
+      30.044144
+    ],
+    "address": "体育馆路520号(新开苑西门旁)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b023b16va8",
+    "name": "孙权家菜馆",
+    "poiId": "B023B16VA8",
+    "district": "富阳区",
+    "category": "正餐",
+    "description": "富阳区 · 家常土菜，位于龙门镇龙门三村古街西路33号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜孙权家菜馆",
+        "url": "https://www.amap.com/place/B023B16VA8",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.950968,
+      29.901205
+    ],
+    "address": "龙门镇龙门三村古街西路33号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b023b14ydp",
+    "name": "龙门饭店(龙门古镇)",
+    "poiId": "B023B14YDP",
+    "district": "富阳区",
+    "category": "正餐",
+    "description": "富阳区 · 家常土菜，位于龙门镇新村路1号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜龙门饭店(龙门古镇)",
+        "url": "https://www.amap.com/place/B023B14YDP",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      119.954247,
+      29.901763
+    ],
+    "address": "龙门镇新村路1号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0lb5d2mxa",
+    "name": "翠花面馆·二十年老字号(圣堂漾店)",
+    "poiId": "B0LB5D2MXA",
+    "district": "临平区",
+    "category": "小吃",
+    "description": "临平区 · 面馆，位于杭州市西小河街165号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜翠花面馆·二十年老字号(圣堂漾店)",
+        "url": "https://www.amap.com/place/B0LB5D2MXA",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      120.186764,
+      30.475801
+    ],
+    "address": "杭州市西小河街165号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffhbk528",
+    "name": "王元兴百年汤包(广济路店)",
+    "poiId": "B0FFHBK528",
+    "district": "临平区",
+    "category": "小吃",
+    "description": "临平区 · 地方点心，位于广济路265号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜王元兴百年汤包(广济路店)",
+        "url": "https://www.amap.com/place/B0FFHBK528",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      120.186353,
+      30.472829
+    ],
+    "address": "广济路265号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "早点与小吃",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ia7z7n4l",
+    "name": "塘栖私家菜馆(文苑路店)",
+    "poiId": "B0IA7Z7N4L",
+    "district": "临平区",
+    "category": "正餐",
+    "description": "临平区 · 家常土菜，位于文苑路与人民路交叉口南40米。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜塘栖私家菜馆(文苑路店)",
+        "url": "https://www.amap.com/place/B0IA7Z7N4L",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      120.19088,
+      30.474399
+    ],
+    "address": "文苑路与人民路交叉口南40米",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffhag8ua",
+    "name": "水洪庙土菜馆",
+    "poiId": "B0FFHAG8UA",
+    "district": "临平区",
+    "category": "正餐",
+    "description": "临平区 · 家常土菜，位于崇贤街道沿山村10组水洪庙131号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜水洪庙土菜馆",
+        "url": "https://www.amap.com/place/B0FFHAG8UA",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      120.20081,
+      30.398946
+    ],
+    "address": "崇贤街道沿山村10组水洪庙131号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0l2grt8jh",
+    "name": "野秋香·土菜院子(杭州首店)",
+    "poiId": "B0L2GRT8JH",
+    "district": "临平区",
+    "category": "正餐",
+    "description": "临平区 · 家常土菜，位于南苑街道南大街355号-野秋香·土菜院子。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜野秋香·土菜院子(杭州首店)",
+        "url": "https://www.amap.com/place/B0L2GRT8JH",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      120.309975,
+      30.400675
+    ],
+    "address": "南苑街道南大街355号-野秋香·土菜院子",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b0ffkyy4ec",
+    "name": "芦塘别院农家乐(塘栖店)",
+    "poiId": "B0FFKYY4EC",
+    "district": "临平区",
+    "category": "正餐",
+    "description": "临平区 · 家常土菜，位于塘栖村罗塘11组70号。",
+    "listLabel": "地方风味",
+    "checkedAt": "2026-12-17",
+    "sources": [
+      {
+        "label": "高德地图｜芦塘别院农家乐(塘栖店)",
+        "url": "https://www.amap.com/place/B0FFKYY4EC",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "coord": [
+      120.201839,
+      30.46228
+    ],
+    "address": "塘栖村罗塘11组70号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-17",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "importBatch": "district-20261217"
+  },
+  {
+    "id": "food-amap-b023b1d4yo",
+    "name": "江南驿·二十余年创意杭帮味(良渚玉鸟集店)",
+    "poiId": "B023B1D4YO",
+    "district": "余杭区",
+    "category": "正餐",
+    "description": "看完大屋顶可以来这里合菜。想尝创意杭帮味，可以从椒麻鸡、孜然菠菜和南乳仔排里挑两道。",
+    "listLabel": "沿途补充",
+    "checkedAt": "2026-12-24",
+    "sources": [
+      {
+        "label": "高德地图｜江南驿·二十余年创意杭帮味(良渚玉鸟集店)",
+        "url": "https://www.amap.com/place/B023B1D4YO",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "携程美食｜玉鸟集店菜品与食客记录",
+        "url": "https://you.ctrip.com/food/14/5149540.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "coord": [
+      120.027433,
+      30.367121
+    ],
+    "address": "良渚文化村玉鸟流苏街12号楼",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-24",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-24",
+    "addedAt": "2026-12-24",
+    "importBatch": "walks-20261224"
+  },
+  {
+    "id": "food-amap-b0igbdl4t8",
+    "name": "素春斋",
+    "poiId": "B0IGBDL4T8",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "沿南山路走到净慈寺，想吃素可以在这里停一站。往期报道提到罗汉斋面、糯米藕和豆浆煮豆腐，套餐随时节调整。",
+    "listLabel": "沿途补充",
+    "checkedAt": "2026-12-24",
+    "sources": [
+      {
+        "label": "高德地图｜素春斋",
+        "url": "https://www.amap.com/place/B0IGBDL4T8",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "钱江晚报·小时新闻｜净慈寺素春斋（新浪转载）",
+        "url": "https://k.sina.cn/article_7517400647_1c0126e4705902z8jw.html?from=food",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "coord": [
+      120.149565,
+      30.22959
+    ],
+    "address": "南山路56号杭州西湖风景名胜区-敕建净慈禅寺(东北角)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-24",
+    "foodSubtype": "素食",
+    "foodSubtypeCheckedAt": "2026-12-24",
+    "addedAt": "2026-12-24",
+    "importBatch": "walks-20261224"
+  },
+  {
+    "id": "food-amap-b0ffk4txvy",
+    "name": "藕香居餐厅",
+    "poiId": "B0FFK4TXVY",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "雷峰塔出口附近的杭帮菜馆。几个人分食可以看看东坡肉和荠菜鱼丸汤，想吃甜口可问问桂花藕粉。",
+    "listLabel": "沿途补充",
+    "checkedAt": "2026-12-24",
+    "sources": [
+      {
+        "label": "高德地图｜藕香居餐厅",
+        "url": "https://www.amap.com/place/B0FFK4TXVY",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "携程美食｜雷峰塔藕香居菜品记录",
+        "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/17019564.html",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "coord": [
+      120.148032,
+      30.230372
+    ],
+    "address": "南山路11号雷峰塔景区出口旁(无需买票进入雷峰塔)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-24",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-24",
+    "addedAt": "2026-12-24",
+    "importBatch": "walks-20261224"
+  },
+  {
+    "id": "food-amap-b0mbzmbsml",
+    "name": "杭州酒家(钱江新城市民中心店)",
+    "poiId": "B0MBZMBSML",
+    "district": "上城区",
+    "category": "正餐",
+    "description": "从城市阳台往市民中心方向回走，想坐下来吃顿杭帮菜可以选这家。认准市民中心H座南区一层，和延安路店是两处。",
+    "listLabel": "沿途补充",
+    "checkedAt": "2026-12-24",
+    "sources": [
+      {
+        "label": "高德地图｜杭州酒家(钱江新城市民中心店)",
+        "url": "https://www.amap.com/place/B0MBZMBSML",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "coord": [
+      120.210275,
+      30.245375
+    ],
+    "address": "解放东路18号钱江新城市民中心H座南区F1层",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-24",
+    "foodSubtype": "杭帮与江浙菜",
+    "foodSubtypeCheckedAt": "2026-12-24",
+    "addedAt": "2026-12-24",
+    "importBatch": "walks-20261224"
+  },
+  {
+    "id": "food-amap-b023b09i4r",
+    "name": "龙井壹号.龙井菜馆",
+    "poiId": "B023B09I4R",
+    "district": "西湖区",
+    "category": "正餐",
+    "description": "逛完茶博龙井馆区，可往龙井村吃农家菜。多人同行可以先问招牌鱼锅的分量和当日配料。",
+    "listLabel": "沿途补充",
+    "checkedAt": "2026-12-24",
+    "sources": [
+      {
+        "label": "高德地图｜龙井壹号.龙井菜馆",
+        "url": "https://www.amap.com/place/B023B09I4R",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "去哪儿｜龙井村1号餐厅与菜品",
+        "url": "https://touch.go.qunar.com/poi/3314792",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "coord": [
+      120.111075,
+      30.221161
+    ],
+    "address": "龙井路龙井村1号",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-24",
+    "foodSubtype": "家常与土菜",
+    "foodSubtypeCheckedAt": "2026-12-24",
+    "addedAt": "2026-12-24",
+    "importBatch": "walks-20261224"
+  },
+  {
+    "id": "food-amap-b0l1z7oi9l",
+    "name": "一面面馆",
+    "poiId": "B0L1Z7OI9L",
+    "district": "余杭区",
+    "category": "小吃",
+    "description": "把博物院和玉鸟集排在同一天时，想先吃碗面可以往博物院北边走，认准梧桐圩路这家。",
+    "listLabel": "沿途补充",
+    "checkedAt": "2026-12-24",
+    "sources": [
+      {
+        "label": "高德地图｜一面面馆",
+        "url": "https://www.amap.com/place/B0L1Z7OI9L",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "coord": [
+      120.028188,
+      30.379784
+    ],
+    "address": "梧桐圩路良渚文化村(东北角)",
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateCheckedAt": "2026-12-24",
+    "foodSubtype": "面食与米粉",
+    "foodSubtypeCheckedAt": "2026-12-24",
+    "addedAt": "2026-12-24",
+    "importBatch": "walks-20261224"
   }
 ]

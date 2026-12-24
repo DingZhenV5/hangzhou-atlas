@@ -26,6 +26,11 @@
       {
         "label": "小红书地点候选参考（名称匹配，内容待核）｜九溪烟树",
         "url": "https://www.xiaohongshu.com/explore/69dcc1dd000000001a0260eb"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
       }
     ],
     "checkedAt": "2026-09-29",
@@ -40,7 +45,17 @@
       "checkedAt": "2026-09-29",
       "poiId": "B0FFHMH4J8"
     },
-    "district": "西湖区"
+    "district": "西湖区",
+    "overture": {
+      "id": "304c60d1-c77e-47bc-815a-3921b686ab7a",
+      "name": "九溪烟树",
+      "release": "2026-11-18.0",
+      "category": "historic_site",
+      "dataset": "meta",
+      "recordId": "2213258032220384",
+      "license": "CDLA-Permissive-2.0"
+    },
+    "sourcesUpdatedAt": "2026-12-17"
   },
   {
     "id": "jiuxi-18",
@@ -636,7 +651,8 @@
     "checkedAt": "2026-09-29",
     "tags": [
       "历史街巷",
-      "历史街区"
+      "历史街区",
+      "古街古镇"
     ],
     "description": "从山脚老路走向宝石山步道，能看到城市街道向山林过渡。",
     "recommendIndex": 3,
@@ -867,6 +883,11 @@
       {
         "label": "杭州网｜小河公园与周边街区",
         "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-10/21/content_8380475_0.htm"
+      },
+      {
+        "label": "杭州网｜大运河水陆游",
+        "url": "https://hwyst.hangzhou.com.cn/jzcj/content/2024-04/19/content_8720338.htm",
+        "checked_at": "2026-12-24"
       }
     ],
     "checkedAt": "2026-09-29",
@@ -881,7 +902,8 @@
       "checkedAt": "2026-09-29",
       "poiId": "B0I1YM63JB"
     },
-    "district": "拱墅区"
+    "district": "拱墅区",
+    "sourcesUpdatedAt": "2026-12-24"
   },
   {
     "id": "xiaohe-street",
@@ -910,11 +932,17 @@
       {
         "label": "杭州网｜小河公园与周边街区",
         "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-10/21/content_8380475_0.htm"
+      },
+      {
+        "label": "杭州网｜大运河水陆游",
+        "url": "https://hwyst.hangzhou.com.cn/jzcj/content/2024-04/19/content_8720338.htm",
+        "checked_at": "2026-12-24"
       }
     ],
     "checkedAt": "2026-09-29",
     "tags": [
-      "历史街区"
+      "历史街区",
+      "古街古镇"
     ],
     "description": "河埠头、老房子和小店沿水展开，适合放慢脚步看运河生活。",
     "recommendIndex": 4,
@@ -923,7 +951,8 @@
       "checkedAt": "2026-09-29",
       "poiId": "B0FFFWQ8DS"
     },
-    "district": "拱墅区"
+    "district": "拱墅区",
+    "sourcesUpdatedAt": "2026-12-24"
   },
   {
     "id": "gongchen",
@@ -952,6 +981,16 @@
       {
         "label": "杭州网｜小河公园与周边街区",
         "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-10/21/content_8380475_0.htm"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州网｜大运河水陆游",
+        "url": "https://hwyst.hangzhou.com.cn/jzcj/content/2024-04/19/content_8720338.htm",
+        "checked_at": "2026-12-24"
       }
     ],
     "checkedAt": "2026-09-29",
@@ -966,7 +1005,17 @@
       "checkedAt": "2026-09-29",
       "poiId": "B023B1BGM6"
     },
-    "district": "拱墅区"
+    "district": "拱墅区",
+    "overture": {
+      "id": "0091513e-f22e-4762-8a30-32aeba6394dd",
+      "name": "拱宸桥",
+      "release": "2026-11-18.0",
+      "category": "bridge",
+      "dataset": "meta",
+      "recordId": "738395236172158",
+      "license": "CDLA-Permissive-2.0"
+    },
+    "sourcesUpdatedAt": "2026-12-24"
   },
   {
     "id": "qiaoxi",
@@ -995,11 +1044,23 @@
       {
         "label": "杭州网｜小河公园与周边街区",
         "url": "https://travel.hangzhou.com.cn/lyzx/content/2022-10/21/content_8380475_0.htm"
+      },
+      {
+        "label": "文化和旅游部｜国家级旅游休闲街区名录",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/rural?type=138",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
       }
     ],
     "checkedAt": "2026-09-29",
     "tags": [
-      "历史街区"
+      "历史街区",
+      "旅游休闲街区",
+      "古街古镇"
     ],
     "description": "老街附近聚集工艺类博物馆，既能沿运河散步，也能安排室内参观。",
     "recommendIndex": 4,
@@ -1008,7 +1069,18 @@
       "checkedAt": "2026-09-29",
       "poiId": "B0FFFFZRBD"
     },
-    "district": "拱墅区"
+    "district": "拱墅区",
+    "officialStreet": "拱墅区桥西历史文化街区",
+    "sourcesUpdatedAt": "2026-12-17",
+    "overture": {
+      "id": "0a6829a3-5cb4-41c8-8ba4-fdf48e83870f",
+      "name": "Qiaoxi Conservation Area 桥西历史文化街区",
+      "release": "2026-11-18.0",
+      "category": "historic_site",
+      "dataset": "meta",
+      "recordId": "292250074712217",
+      "license": "CDLA-Permissive-2.0"
+    }
   },
   {
     "id": "hefang",
@@ -1037,16 +1109,35 @@
       {
         "label": "杭州网｜馒头山 Citywalk",
         "url": "https://travel.hangzhou.com.cn/content/2023-08/11/content_8598840_0.htm"
+      },
+      {
+        "label": "文化和旅游部｜国家级旅游休闲街区名录",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/rural?type=138",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州政协网｜杭州历史文化名城保护规划公布的历史文化街区",
+        "url": "https://www.hzzx.gov.cn/cshz/content/2026-06/15/content_9239604.htm",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州网｜十五奎巷与清河坊",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-08/10/content_8597845_2.htm",
+        "checked_at": "2026-12-24"
       }
     ],
     "checkedAt": "2026-09-29",
     "tags": [
-      "历史街区"
+      "历史街区",
+      "旅游休闲街区",
+      "古街古镇"
     ],
     "description": "店铺与老字号集中，热闹的街巷适合第一次感受杭州老城。",
     "recommendIndex": 4,
     "amapRating": null,
-    "district": "上城区"
+    "district": "上城区",
+    "officialStreet": "上城区清河坊历史文化街区",
+    "sourcesUpdatedAt": "2026-12-24"
   },
   {
     "id": "nansong",
@@ -1075,7 +1166,8 @@
     ],
     "checkedAt": "2026-09-29",
     "tags": [
-      "历史街区"
+      "历史街区",
+      "古街古镇"
     ],
     "description": "历史街道向南北延伸，可把清河坊一带的老城节点串起来。",
     "recommendIndex": 4,
@@ -1105,6 +1197,11 @@
       {
         "label": "杭州市文化广电旅游局｜清河坊步行街",
         "url": "https://wgly.hangzhou.gov.cn/art/2021/3/5/art_1229471480_58930940.html"
+      },
+      {
+        "label": "杭州网｜十五奎巷与清河坊",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-08/10/content_8597845_2.htm",
+        "checked_at": "2026-12-24"
       }
     ],
     "checkedAt": "2026-09-29",
@@ -1118,7 +1215,8 @@
       "checkedAt": "2026-09-29",
       "poiId": "B023B015D8"
     },
-    "district": "上城区"
+    "district": "上城区",
+    "sourcesUpdatedAt": "2026-12-24"
   },
   {
     "id": "huqing",
@@ -1147,12 +1245,28 @@
       {
         "label": "杭州网｜馒头山 Citywalk",
         "url": "https://travel.hangzhou.com.cn/content/2023-08/11/content_8598840_0.htm"
+      },
+      {
+        "label": "商务部中华老字号数字博物馆｜胡庆余堂",
+        "url": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/564f73dc8a194bc39426c8dcbb530ec3",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州网｜十五奎巷与清河坊",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-08/10/content_8597845_2.htm",
+        "checked_at": "2026-12-24"
       }
     ],
     "checkedAt": "2026-09-29",
     "tags": [
       "人文",
-      "古迹"
+      "古迹",
+      "老字号"
     ],
     "description": "老字号建筑承载中医药文化，在热闹街区里适合停下细看。",
     "recommendIndex": 4,
@@ -1161,7 +1275,18 @@
       "checkedAt": "2026-09-29",
       "poiId": "B023B1FJ8J"
     },
-    "district": "上城区"
+    "district": "上城区",
+    "heritage": "中华老字号品牌 · 胡庆余堂",
+    "sourcesUpdatedAt": "2026-12-24",
+    "overture": {
+      "id": "d5852bbc-6af6-4f6d-8dec-b6b5795cf4bc",
+      "name": "胡庆余堂中药博物馆 Hu Qing Yu Tang Museum of Traditional Chinese Medicine",
+      "release": "2026-11-18.0",
+      "category": "history_museum",
+      "dataset": "meta",
+      "recordId": "1485012674963935",
+      "license": "CDLA-Permissive-2.0"
+    }
   },
   {
     "id": "beishan",
@@ -1190,7 +1315,8 @@
     ],
     "checkedAt": "2026-09-29",
     "tags": [
-      "历史街区"
+      "历史街区",
+      "古街古镇"
     ],
     "description": "梧桐、历史建筑和西湖湖面交替出现，是边走边看建筑的湖岸。",
     "recommendIndex": 4,
@@ -1342,7 +1468,8 @@
     "checkedAt": "2026-09-29",
     "tags": [
       "湖景",
-      "自然风景"
+      "自然风景",
+      "西湖十景"
     ],
     "description": "西湖北岸最容易到达的看湖节点之一，适合作为湖边路线的起终点。",
     "recommendIndex": 5,
@@ -1458,7 +1585,8 @@
     "checkedAt": "2026-09-29",
     "tags": [
       "湖景",
-      "自然风景"
+      "自然风景",
+      "西湖十景"
     ],
     "description": "长堤与多座桥串起湖面，两侧视野开阔，适合留足步行时间。",
     "recommendIndex": 5,
@@ -1530,17 +1658,29 @@
       {
         "label": "杭州市文化广电旅游局｜晓霞弄 Citywalk",
         "url": "https://wgly.hangzhou.gov.cn/art/2025/7/22/art_1229505585_58964270.html"
+      },
+      {
+        "label": "杭州政协网｜杭州历史文化名城保护规划公布的历史文化街区",
+        "url": "https://www.hzzx.gov.cn/cshz/content/2026-06/15/content_9239604.htm",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州网｜十五奎巷与清河坊",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-08/10/content_8597845_2.htm",
+        "checked_at": "2026-12-24"
       }
     ],
     "checkedAt": "2026-09-29",
     "tags": [
       "历史街巷",
-      "历史街区"
+      "历史街区",
+      "古街古镇"
     ],
     "description": "小巷比主街安静，能看老城生活与吴山脚下的街巷尺度。",
     "recommendIndex": 4,
     "amapRating": null,
-    "district": "上城区"
+    "district": "上城区",
+    "sourcesUpdatedAt": "2026-12-24"
   },
   {
     "id": "xiaoxianong",
@@ -1570,7 +1710,8 @@
     "checkedAt": "2026-09-29",
     "tags": [
       "历史街巷",
-      "历史街区"
+      "历史街区",
+      "古街古镇"
     ],
     "description": "青石板与山脚弄堂一路向坡上延伸，适合体验老城里的小路。",
     "recommendIndex": 4,
@@ -2120,10 +2261,25 @@
       {
         "label": "杭州市文旅局｜杭州工艺美术博物馆群",
         "url": "https://wgly.hangzhou.gov.cn/art/2024/3/6/art_1229733881_58953479.html"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
       }
     ],
     "checkedAt": "2026-09-29",
-    "district": "拱墅区"
+    "district": "拱墅区",
+    "overture": {
+      "id": "cd0eaebe-f590-4c9b-b9af-376592abe314",
+      "name": "中国刀剪剑博物馆",
+      "release": "2026-11-18.0",
+      "category": "museum",
+      "dataset": "meta",
+      "recordId": "937504233000693",
+      "license": "CDLA-Permissive-2.0"
+    },
+    "sourcesUpdatedAt": "2026-12-17"
   },
   {
     "id": "craft-museum",
@@ -2237,10 +2393,25 @@
       {
         "label": "杭州市文旅局｜杭州文旅导览",
         "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
       }
     ],
     "checkedAt": "2026-09-29",
-    "district": "余杭区"
+    "district": "余杭区",
+    "overture": {
+      "id": "0286d2b3-e0e9-4abb-a555-b61411ff8c1d",
+      "name": "良渚博物院",
+      "release": "2026-11-18.0",
+      "category": "museum",
+      "dataset": "meta",
+      "recordId": "188822097994453",
+      "license": "CDLA-Permissive-2.0"
+    },
+    "sourcesUpdatedAt": "2026-12-17"
   },
   {
     "id": "liangzhu-park",
@@ -2356,10 +2527,25 @@
       {
         "label": "杭州市文旅局｜宋韵线路",
         "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
       }
     ],
     "checkedAt": "2026-09-29",
-    "district": "上城区"
+    "district": "上城区",
+    "overture": {
+      "id": "c2025add-3a3e-4f57-9280-b83af9e24c76",
+      "name": "杭州南宋官窑博物馆",
+      "release": "2026-11-18.0",
+      "category": "museum",
+      "dataset": "meta",
+      "recordId": "205740289619123",
+      "license": "CDLA-Permissive-2.0"
+    },
+    "sourcesUpdatedAt": "2026-12-17"
   },
   {
     "id": "song-ruins-gallery",
@@ -2741,10 +2927,25 @@
       {
         "label": "高德地图 POI（位置与评分）",
         "url": "https://ditu.amap.com/place/B023B07SF4"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
       }
     ],
     "checkedAt": "2026-09-29",
-    "district": "萧山区"
+    "district": "萧山区",
+    "overture": {
+      "id": "fa9e6368-0bb3-410b-affd-895f921af44a",
+      "name": "杭州乐园",
+      "release": "2026-11-18.0",
+      "category": "amusement_park",
+      "dataset": "meta",
+      "recordId": "308867313248481",
+      "license": "CDLA-Permissive-2.0"
+    },
+    "sourcesUpdatedAt": "2026-12-17"
   },
   {
     "id": "songcheng",
@@ -2988,7 +3189,8 @@
     "category": "历史街区",
     "tags": [
       "历史街区",
-      "运河"
+      "运河",
+      "古街古镇"
     ],
     "district": "滨江区",
     "stay": "45–75",
@@ -3299,7 +3501,8 @@
     "category": "古镇",
     "tags": [
       "历史街区",
-      "古迹"
+      "古迹",
+      "古街古镇"
     ],
     "district": "富阳区",
     "stay": "120–180",
@@ -3650,7 +3853,8 @@
     "category": "古镇",
     "tags": [
       "历史街区",
-      "古迹"
+      "古迹",
+      "古街古镇"
     ],
     "district": "萧山区",
     "stay": "90–150",
@@ -3760,9 +3964,24 @@
       {
         "label": "小红书地点候选参考（名称匹配，内容待核）｜径山寺",
         "url": "https://www.xiaohongshu.com/explore/69a1510d0000000028008d30"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
       }
     ],
-    "checkedAt": "2026-09-29"
+    "checkedAt": "2026-09-29",
+    "overture": {
+      "id": "aa749f92-0c5f-4010-a611-dab08ab72c28",
+      "name": "径山寺",
+      "release": "2026-11-18.0",
+      "category": "buddhist_place_of_worship",
+      "dataset": "meta",
+      "recordId": "203852873154631",
+      "license": "CDLA-Permissive-2.0"
+    },
+    "sourcesUpdatedAt": "2026-12-17"
   },
   {
     "id": "jingshan-trail",
@@ -4579,7 +4798,9 @@
     "category": "古镇",
     "tags": [
       "历史街区",
-      "运河"
+      "运河",
+      "旅游休闲街区",
+      "古街古镇"
     ],
     "district": "临平区",
     "stay": "90–150",
@@ -4608,9 +4829,21 @@
       {
         "label": "杭州市文旅局｜文化旅游精品线路",
         "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf"
+      },
+      {
+        "label": "文化和旅游部｜国家级旅游休闲街区名录",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/rural?type=138",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "韵味杭州｜塘栖古镇与水北街",
+        "url": "https://ywhz.hangzhou.com.cn/czjq/content/content_6219815.htm",
+        "checked_at": "2026-12-24"
       }
     ],
-    "checkedAt": "2026-09-29"
+    "checkedAt": "2026-09-29",
+    "officialStreet": "临平区运河·塘栖古镇历史风情街区",
+    "sourcesUpdatedAt": "2026-12-24"
   },
   {
     "id": "chaoshan",
@@ -4678,6 +4911,11 @@
       {
         "label": "小红书地点候选参考（名称匹配，内容待核）｜黄龙洞",
         "url": "https://www.xiaohongshu.com/explore/69c39a300000000023025469"
+      },
+      {
+        "label": "Overture Maps Places｜地点名称与分类",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "checked_at": "2026-12-17"
       }
     ],
     "checkedAt": "2026-09-29",
@@ -4691,7 +4929,17 @@
       "checkedAt": "2026-09-29",
       "poiId": "B023B18XEX"
     },
-    "district": "西湖区"
+    "district": "西湖区",
+    "overture": {
+      "id": "17f32570-7748-43eb-88f9-6285972e3b98",
+      "name": "黄龙洞",
+      "release": "2026-11-18.0",
+      "category": "park",
+      "dataset": "meta",
+      "recordId": "304955010107985",
+      "license": "CDLA-Permissive-2.0"
+    },
+    "sourcesUpdatedAt": "2026-12-17"
   },
   {
     "id": "hupao-park",
@@ -5780,5 +6028,5003 @@
     ],
     "description": "猷溪经过石门村，村内有溪流、瀑布与乱石滩。当前地图标记是附近滨水步道 POI，不表示可下水区域或完整溯溪线路。",
     "recommendIndex": 3
+  },
+  {
+    "id": "scenic-b023b13l9m",
+    "name": "杭州西湖风景名胜区",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "西湖区",
+    "stay": "90–180",
+    "see": "湖岸长堤与群山倒影",
+    "description": "第一次来可先选一段湖岸。想看桥和孤山选白堤，想看塔影选长桥。",
+    "why": "景区标记覆盖范围很大，直接搜索具体入口或景点，导航会更实用。",
+    "coord": [
+      120.121358,
+      30.222692
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B13L9M",
+    "address": "西湖街道龙井路1号",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=47",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区",
+        "url": "https://www.amap.com/place/B023B13L9M",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b06p06",
+    "name": "西溪国家湿地公园",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "西湖区",
+    "stay": "90–180",
+    "see": "湿地水道与芦苇荡",
+    "description": "沿水道找芦苇和水鸟，步行只挑一段，想换视角再考虑坐船。",
+    "why": "先确定从哪个门进出。洪园和其他片区的入口相隔较远。",
+    "coord": [
+      120.061159,
+      30.255079
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B06P06",
+    "address": "天目山路518号",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=47",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜西溪国家湿地公园",
+        "url": "https://www.amap.com/place/B023B06P06",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b08sr8",
+    "name": "大慈岩",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "建德市",
+    "stay": "90–180",
+    "see": "峭壁栈道与悬空寺",
+    "description": "从山脚仰看贴着峭壁的建筑，再决定是否走高处的栈道。",
+    "why": "同行者怕高时，先核对沿途台阶和可折返点，别把整段登高排得太满。",
+    "coord": [
+      119.29018,
+      29.312731
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B08SR8",
+    "address": "大慈岩镇大慈岩景区",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=47",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜大慈岩",
+        "url": "https://www.amap.com/place/B023B08SR8",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffiaod44",
+    "name": "桐庐江南古村落风景区",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文"
+    ],
+    "district": "桐庐县",
+    "stay": "90–180",
+    "see": "古村街巷与传统民居",
+    "description": "在古村群里挑一个主村慢走，沿门楼、墙线和小巷找传统民居。",
+    "why": "深澳和荻浦另有独立定位。只有半天可以二选一，给村内步行留时间。",
+    "coord": [
+      119.837227,
+      29.851975
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFIAOD44",
+    "address": "江南镇深澳片",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=47",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜桐庐江南古村落风景区",
+        "url": "https://www.amap.com/place/B0FFIAOD44",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b07shr",
+    "name": "灵栖洞天",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "建德市",
+    "stay": "90–180",
+    "see": "溶洞钟乳石与地下暗河",
+    "description": "从水路和洞厅两个角度看岩壁，留意钟乳石在水里的倒影。",
+    "why": "洞内外体感差异大，备件外套，先核实游船和洞厅开放情况。",
+    "coord": [
+      119.08484,
+      29.383413
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B07SHR",
+    "address": "航头镇灵栖村",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=47",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜灵栖洞天",
+        "url": "https://www.amap.com/place/B023B07SHR",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0fffdpm8i",
+    "name": "浙旅院国际教育旅游体验区",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文"
+    ],
+    "district": "萧山区",
+    "stay": "90–180",
+    "see": "旅游教育与校园体验",
+    "description": "把旅行的目光转向校园，从旅游教育的角度看课堂之外的体验空间。",
+    "why": "有明确参访活动时再安排，提前向校方确认访客入校要求。",
+    "coord": [
+      120.305826,
+      30.245411
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFFDPM8I",
+    "address": "宁围街道高教园区浙江旅游职业学院北校区内",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=47",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜浙旅院国际教育旅游体验区",
+        "url": "https://www.amap.com/place/B0FFFDPM8I",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffg97h9p",
+    "name": "京杭大运河杭州景区",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文"
+    ],
+    "district": "拱墅区",
+    "stay": "90–180",
+    "see": "运河水道与沿岸历史街区",
+    "description": "想看旧厂房去小河公园，想看手艺去桥西，想沿河吃饭可从大兜路起步。",
+    "why": "运河沿线很长。选同一岸的两三个点，能把过桥绕行的时间留给看街景。",
+    "coord": [
+      120.141908,
+      30.302955
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFG97H9P",
+    "address": "环城北路226号武林门码头",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=47",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜京杭大运河杭州景区",
+        "url": "https://www.amap.com/place/B0FFG97H9P",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffiaod45",
+    "name": "杭州皋亭山景区",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "上城区",
+    "stay": "90–180",
+    "see": "山麓桃林与登山步道",
+    "description": "山脚赏桃林，体力足再转上登山步道。花期之外可以单独安排一段爬山。",
+    "why": "带小朋友可以只走山麓。春天出发前先查当年花讯。",
+    "coord": [
+      120.22262,
+      30.378773
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFIAOD45",
+    "address": "丁兰街道皋城(天鹤路)",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=47",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜杭州皋亭山景区",
+        "url": "https://www.amap.com/place/B0FFIAOD45",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b0a85d",
+    "name": "天子地山野乐园",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "桐庐县",
+    "stay": "90–180",
+    "see": "山谷林木与高山游乐",
+    "description": "林间山谷和高处游乐项目可以分开体验，先选最想玩的，再安排返程。",
+    "why": "项目受天气和开放安排影响，同行有孩子时先查身高限制。",
+    "coord": [
+      119.353873,
+      29.783787
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B0A85D",
+    "address": "罗山村",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=47",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜天子地山野乐园",
+        "url": "https://www.amap.com/place/B023B0A85D",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffkvaa0u",
+    "name": "杭州龙坞茶镇",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文"
+    ],
+    "district": "西湖区",
+    "stay": "90–180",
+    "see": "连片茶园与茶村",
+    "description": "茶园从村边铺向山坡，沿公共村道慢走，回望茶垄和屋顶的层次。",
+    "why": "想拍茶山可在村道边取景，采茶或进茶地前先征得茶农同意。",
+    "coord": [
+      120.056942,
+      30.183379
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFKVAA0U",
+    "address": "灵龙路与葛衙庄街交叉口东40米",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=48",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜杭州龙坞茶镇",
+        "url": "https://www.amap.com/place/B0FFKVAA0U",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0jb6uhato",
+    "name": "建德航空小镇",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文"
+    ],
+    "district": "建德市",
+    "stay": "90–180",
+    "see": "通用航空与航空文化",
+    "description": "从通用航空认识建德，带着“哪些飞机在这里起降”去找航空主题体验。",
+    "why": "想进场馆或参加飞行体验，先确认当天项目与预约条件。",
+    "coord": [
+      119.200908,
+      29.362984
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0JB6UHATO",
+    "address": "寿昌镇文化路与康乐路交叉口南80米",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=48",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜建德航空小镇",
+        "url": "https://www.amap.com/place/B0JB6UHATO",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b07sle",
+    "name": "双溪竹海漂流景区",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "余杭区",
+    "stay": "90–180",
+    "see": "竹海溪流与漂流体验",
+    "description": "在竹林和溪流间换个角度看山谷，把漂流当作半天的主活动。",
+    "why": "提前核对水情、年龄限制与回程接驳，备一套干衣服。",
+    "coord": [
+      119.838559,
+      30.400523
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B07SLE",
+    "address": "径山镇双溪竹海路7号",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=48",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜双溪竹海漂流景区",
+        "url": "https://www.amap.com/place/B023B07SLE",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b06yyr",
+    "name": "浙西大峡谷",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "临安区",
+    "stay": "90–180",
+    "see": "峡谷溪流与瀑布",
+    "description": "沿溪找跌水和瀑布，在峡谷里比较不同高度的水声。",
+    "why": "山谷内转场需要时间。先查开放游段和末班接驳，雨后留意临时管控。",
+    "coord": [
+      119.122561,
+      30.223004
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B06YYR",
+    "address": "龙岗镇大峡谷村",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=48",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜浙西大峡谷",
+        "url": "https://www.amap.com/place/B023B06YYR",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b07ses",
+    "name": "富春桃源风景区",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "富阳区",
+    "stay": "90–180",
+    "see": "洞穴与山水田园",
+    "description": "想看洞景又想在户外透气，可以把洞内游览和田园散步放在同一天。",
+    "why": "先排有班次的项目，自由散步放到后面，不用为赶时间折返。",
+    "coord": [
+      119.634811,
+      30.011103
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B07SES",
+    "address": "胥口镇上练村",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=48",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜富春桃源风景区",
+        "url": "https://www.amap.com/place/B023B07SES",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffkys5oy",
+    "name": "淳安下姜村景区",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文"
+    ],
+    "district": "淳安县",
+    "stay": "90–180",
+    "see": "村落与凤林港溪岸",
+    "description": "顺着凤林港走一段，看看溪岸、村舍和山坡怎样连在一起。",
+    "why": "适合留时间给村里散步。若从千岛湖镇来，先规划往返交通。",
+    "coord": [
+      118.729709,
+      29.367361
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFKYS5OY",
+    "address": "淳杨线下姜村内",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=48",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜淳安下姜村景区",
+        "url": "https://www.amap.com/place/B0FFKYS5OY",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b07sd8",
+    "name": "垂云通天河",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "桐庐县",
+    "stay": "90–180",
+    "see": "地下河与溶洞游船",
+    "description": "坐船时看地下河如何穿过洞厅，出洞再换到开阔的山间。",
+    "why": "游船和其他游乐项目分开查开放安排，同行有长者可优先选洞内段。",
+    "coord": [
+      119.533979,
+      29.926983
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B07SD8",
+    "address": "瑶琳镇东琳村",
+    "sources": [
+      {
+        "label": "杭州市文广旅游局｜2023年A级景区统计表",
+        "url": "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=81c643b0caac4710b38885e48ec92220.pdf#page=48",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜垂云通天河",
+        "url": "https://www.amap.com/place/B023B07SD8",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b0253e",
+    "name": "曲院风荷",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景",
+      "西湖十景"
+    ],
+    "district": "西湖区",
+    "stay": "30–60",
+    "see": "夏日荷塘与水上曲桥",
+    "description": "夏天沿曲桥靠近荷叶，再退到岸边看整片荷塘。非花期可以看水上曲桥。",
+    "why": "向南能接郭庄和花圃。想专门拍荷花，给这里单留一个清晨。",
+    "coord": [
+      120.133333,
+      30.249287
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B0253E",
+    "address": "杭州西湖风景名胜区杨公堤38号",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-曲院风荷",
+        "url": "https://www.amap.com/place/B023B0253E",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州网｜西湖周边游览点与交通",
+        "url": "https://z.hangzhou.com.cn/2024/202409zqj/content/content_8786784.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-24",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b024f8",
+    "name": "平湖秋月",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景",
+      "西湖十景"
+    ],
+    "district": "西湖区",
+    "stay": "30–60",
+    "see": "孤山南麓的临湖平台",
+    "description": "从白堤到孤山脚下，停在临湖平台看对岸山线。夜里看月要挑晴天。",
+    "why": "白天同样适合做白堤与孤山之间的休息点。",
+    "coord": [
+      120.14612,
+      30.252218
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B024F8",
+    "address": "杭州西湖风景名胜区内(东北角)",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-平湖秋月",
+        "url": "https://www.amap.com/place/B023B024F8",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b023b2",
+    "name": "花港观鱼",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景",
+      "西湖十景"
+    ],
+    "district": "西湖区",
+    "stay": "30–60",
+    "see": "红鱼池与牡丹园",
+    "description": "带孩子可以直奔红鱼池，想看植物再绕去牡丹园，留心季节变化。",
+    "why": "和苏堤南段放在一起，走累了就从南岸结束。",
+    "coord": [
+      120.139095,
+      30.230233
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B023B2",
+    "address": "西湖街道西山路5-1号",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-花港观鱼",
+        "url": "https://www.amap.com/place/B023B023B2",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州网｜西湖周边游览点与交通",
+        "url": "https://z.hangzhou.com.cn/2024/202409zqj/content/content_8786784.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-24",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b0247c",
+    "name": "柳浪闻莺",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景",
+      "西湖十景"
+    ],
+    "district": "上城区",
+    "stay": "30–60",
+    "see": "湖岸柳林与长堤",
+    "description": "树荫下看柳枝垂到水边，再走到开阔处眺望湖心。",
+    "why": "钱王祠就在这一带。先看吴越史迹，再到湖边走一段，动静都有。",
+    "coord": [
+      120.156326,
+      30.240389
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B0247C",
+    "address": "清波街道南山路87号",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-柳浪闻莺",
+        "url": "https://www.amap.com/place/B023B0247C",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "湖滨南山路街区管委会｜南山路沿线",
+        "url": "https://ywhz.hangzhou.com.cn/czjq/content/content_6220201.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-24",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b0283d",
+    "name": "三潭印月",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景",
+      "西湖十景"
+    ],
+    "district": "西湖区",
+    "stay": "30–60",
+    "see": "湖心岛与三座石塔",
+    "description": "先弄清楚湖心岛与三座水中石塔的位置，乘船途中也可以留意塔影。",
+    "why": "上岛需要坐船。买票前确认返航码头，别把湖上的直线距离当作步行距离。",
+    "coord": [
+      120.145369,
+      30.238845
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B0283D",
+    "address": "龙井路1号杭州西湖风景名胜区内(东北角)",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-三潭印月",
+        "url": "https://www.amap.com/place/B023B0283D",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b025e0",
+    "name": "双峰插云",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景",
+      "西湖十景"
+    ],
+    "district": "西湖区",
+    "stay": "30–60",
+    "see": "湖西群山与双峰远眺",
+    "description": "看两座山峰怎样从云层里露出来。能见度好时，山脊的起伏更清楚。",
+    "why": "适合在湖西散步途中远观，和攀登两座山峰是不同的行程。",
+    "coord": [
+      120.122581,
+      30.247511
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B025E0",
+    "address": "灵隐街道西湖街道灵隐路14号",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-双峰插云",
+        "url": "https://www.amap.com/place/B023B025E0",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b09lkr",
+    "name": "雷峰塔",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文",
+      "西湖十景"
+    ],
+    "district": "西湖区",
+    "stay": "30–60",
+    "see": "雷峰塔与西湖南岸全景",
+    "description": "塔内可以看旧塔遗址，登高看南岸湖景。要拍雷峰夕照，可去长桥回望。",
+    "why": "把看塔和登塔分成两个选择，傍晚时间紧就优先选一个视角。",
+    "coord": [
+      120.148849,
+      30.230934
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B09LKR",
+    "address": "南山路15号",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜雷峰塔景区",
+        "url": "https://www.amap.com/place/B023B09LKR",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "湖滨南山路街区管委会｜南山路沿线",
+        "url": "https://ywhz.hangzhou.com.cn/czjq/content/content_6220201.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜雷峰塔与旧塔遗址",
+        "url": "https://ywhz.hangzhou.com.cn/yjls/content/content_6218549.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "sourcesUpdatedAt": "2026-12-24",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffllc24x",
+    "name": "南屏晚钟",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文",
+      "西湖十景"
+    ],
+    "district": "西湖区",
+    "stay": "30–60",
+    "see": "净慈寺钟楼与南屏山景",
+    "description": "在净慈寺一带看钟楼与山色，隔着南山路还能望向雷峰塔。",
+    "why": "钟声和参观安排以寺院公告为准，傍晚抵达也要留意停止入内时间。",
+    "coord": [
+      120.148634,
+      30.229094
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFLLC24X",
+    "address": "南山路56号杭州西湖风景名胜区-敕建净慈禅寺(西北角)",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜南屏晚钟钟楼",
+        "url": "https://www.amap.com/place/B0FFLLC24X",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b05mje",
+    "name": "飞来峰",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文"
+    ],
+    "district": "西湖区",
+    "stay": "90–180",
+    "see": "石灰岩洞穴与摩崖造像",
+    "description": "在岩壁和洞口之间找不同大小的造像，放慢脚步看衣褶、神态和题记。",
+    "why": "计划继续去灵隐寺时，给造像留出独立的一段时间，先查当天入园方式。",
+    "coord": [
+      120.101101,
+      30.239119
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B05MJE",
+    "address": "灵隐街道灵隐路法云弄1号",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜飞来峰",
+        "url": "https://www.amap.com/place/B023B05MJE",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b09duu",
+    "name": "玉皇山",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "自然风景"
+    ],
+    "district": "西湖区",
+    "stay": "90–180",
+    "see": "山顶俯瞰西湖与钱塘江",
+    "description": "登高看西湖与钱塘江之间的山脊，天气通透时更容易辨认两片水面。",
+    "why": "把上山和下山分别计时，留意步道岔口，不要按直线距离估算体力。",
+    "coord": [
+      120.153863,
+      30.218088
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B09DUU",
+    "address": "西湖街道",
+    "sources": [
+      {
+        "label": "西湖风景名胜区｜西湖文化景观资料",
+        "url": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "高德地图｜玉皇山景区",
+        "url": "https://www.amap.com/place/B023B09DUU",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b02842",
+    "name": "灵隐寺",
+    "category": "景区",
+    "tags": [
+      "独立景区",
+      "人文"
+    ],
+    "district": "西湖区",
+    "stay": "90–180",
+    "see": "古刹殿宇与山林",
+    "description": "从山林进入殿宇，沿院落逐步往里走，给古树和建筑细节留一点时间。",
+    "why": "飞来峰和灵隐寺各有看点，出发前一起核对预约和开放要求。",
+    "coord": [
+      120.101406,
+      30.240826
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B02842",
+    "address": "法云弄1号",
+    "sources": [
+      {
+        "label": "高德地图｜灵隐寺景区位置",
+        "url": "https://www.amap.com/place/B023B02842",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b19xyf",
+    "name": "严州古城",
+    "category": "景区",
+    "tags": [
+      "古街古镇",
+      "历史街区"
+    ],
+    "district": "建德市",
+    "stay": "30–60",
+    "see": "梅城古镇的城墙与街市",
+    "description": "从梅城的街市走到城墙一带，换个高度看看老城的街巷格局。",
+    "why": "想顺路吃建德豆腐包，可以先查古城内的分店，再步行去城墙。",
+    "coord": [
+      119.504137,
+      29.540773
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B19XYF",
+    "address": "梅城镇正大街",
+    "sources": [
+      {
+        "label": "高德地图｜严州古城",
+        "url": "https://www.amap.com/place/B023B19XYF",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0fffej32n",
+    "name": "新叶古村",
+    "category": "景区",
+    "tags": [
+      "古村落",
+      "人文"
+    ],
+    "district": "建德市",
+    "stay": "30–60",
+    "see": "古村巷道与传统民居",
+    "description": "沿着村巷看成片的屋顶和院墙，走到开阔处再回看整个村落。",
+    "why": "进村以慢行为主，拍院落前留意是否仍有居民居住。",
+    "coord": [
+      119.336059,
+      29.328873
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFFEJ32N",
+    "address": "新叶村外",
+    "sources": [
+      {
+        "label": "高德地图｜新叶古村",
+        "url": "https://www.amap.com/place/B0FFFEJ32N",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0g33cy7jd",
+    "name": "寿昌古镇",
+    "category": "景区",
+    "tags": [
+      "古街古镇",
+      "历史街区"
+    ],
+    "district": "建德市",
+    "stay": "30–60",
+    "see": "寿昌老街与传统街市",
+    "description": "把老街当作一条生活路线，沿途看看老店、街面和市镇的日常。",
+    "why": "适合把吃饭穿插在散步中，专程来逛店可提前核对营业时段。",
+    "coord": [
+      119.220483,
+      29.359257
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0G33CY7JD",
+    "address": "寿昌镇东昌路与中山路交叉口西南100米",
+    "sources": [
+      {
+        "label": "高德地图｜寿昌古镇",
+        "url": "https://www.amap.com/place/B0G33CY7JD",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0i6bcu8kw",
+    "name": "荻浦村落景区",
+    "category": "景区",
+    "tags": [
+      "古村落",
+      "人文"
+    ],
+    "district": "桐庐县",
+    "stay": "30–60",
+    "see": "村落中的古建筑与田园",
+    "description": "从田园边走进村巷，留意田地、院墙和古建筑之间的过渡。",
+    "why": "同游深澳时，一处侧重田园，一处细看老宅，避免两边匆忙打卡。",
+    "coord": [
+      119.828489,
+      29.860967
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0I6BCU8KW",
+    "address": "获羊线附近",
+    "sources": [
+      {
+        "label": "高德地图｜荻浦村落景区",
+        "url": "https://www.amap.com/place/B0I6BCU8KW",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0jra7iv05",
+    "name": "新登古城",
+    "category": "景区",
+    "tags": [
+      "古街古镇",
+      "历史街区"
+    ],
+    "district": "富阳区",
+    "stay": "30–60",
+    "see": "古城墙与老城街巷",
+    "description": "沿老城街巷找城墙遗存，比较城内的巷宽和城边的开阔空间。",
+    "why": "可以作为富阳西部的单独一站，导航时认准新登镇。",
+    "coord": [
+      119.734529,
+      29.970503
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0JRA7IV05",
+    "address": "共和街与双江路交叉口北160米",
+    "sources": [
+      {
+        "label": "高德地图｜新登古城",
+        "url": "https://www.amap.com/place/B0JRA7IV05",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffgq92nk",
+    "name": "水北街",
+    "category": "景区",
+    "tags": [
+      "古街古镇",
+      "历史街区"
+    ],
+    "district": "临平区",
+    "stay": "30–60",
+    "see": "塘栖运河北岸的临水街巷",
+    "description": "过广济桥到运河北岸，沿街看铺面、河埠和对岸的屋檐。",
+    "why": "如果从北岸出发，可把广济桥留到回程，少走一遍重复路。",
+    "coord": [
+      120.187075,
+      30.481072
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFGQ92NK",
+    "address": "临平区",
+    "sources": [
+      {
+        "label": "高德地图｜水北街",
+        "url": "https://www.amap.com/place/B0FFGQ92NK",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "韵味杭州｜塘栖古镇与水北街",
+        "url": "https://ywhz.hangzhou.com.cn/czjq/content/content_6219815.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "sourcesUpdatedAt": "2026-12-24",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b07gwe",
+    "name": "临平公园",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "临平区",
+    "stay": "30–60",
+    "see": "临平山林与城市远景",
+    "description": "从山脚林荫往上走，到视野打开的地方找一找临平城区的轮廓。",
+    "why": "行程短就只走低处，想看远景再多留一段爬坡时间。",
+    "coord": [
+      120.283268,
+      30.418075
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B07GWE",
+    "address": "沿山路105号",
+    "sources": [
+      {
+        "label": "高德地图｜临平公园",
+        "url": "https://www.amap.com/place/B023B07GWE",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b079kl",
+    "name": "中国江南水乡文化博物馆",
+    "category": "景区",
+    "tags": [
+      "博物馆"
+    ],
+    "district": "临平区",
+    "stay": "30–60",
+    "see": "江南水乡的舟船与生活器物",
+    "description": "从舟船和日用器物看江南人怎样靠水生活，再到户外找一找相似的水岸。",
+    "why": "与塘栖古镇同游时先核对馆址，展馆与古镇之间需要另行转场。",
+    "coord": [
+      120.306608,
+      30.415005
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B079KL",
+    "address": "南大街95号",
+    "sources": [
+      {
+        "label": "高德地图｜中国江南水乡文化博物馆",
+        "url": "https://www.amap.com/place/B023B079KL",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffi6p4mj",
+    "name": "东湖公园(艺尚人才公园)",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "临平区",
+    "stay": "30–60",
+    "see": "东湖沿岸的绿地与步道",
+    "description": "沿东湖选一小段步道，隔着水面看艺尚小镇的建筑倒影。",
+    "why": "散步和拍照可以在同一段完成，想逛街区再从近处的路口转进去。",
+    "coord": [
+      120.292887,
+      30.383685
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFI6P4MJ",
+    "address": "南苑街道临平大剧院旁",
+    "sources": [
+      {
+        "label": "高德地图｜东湖公园(艺尚人才公园)",
+        "url": "https://www.amap.com/place/B0FFI6P4MJ",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffh0o9tp",
+    "name": "艺尚小镇",
+    "category": "景区",
+    "tags": [
+      "人文",
+      "游玩"
+    ],
+    "district": "临平区",
+    "stay": "30–60",
+    "see": "时尚产业街区与滨水建筑",
+    "description": "沿水边找楼体、连廊和街角的不同构图，再回到东湖岸边。",
+    "why": "看建筑可以自由安排，想看秀或展览则先找当期活动信息。",
+    "coord": [
+      120.291737,
+      30.383909
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFH0O9TP",
+    "address": "乔司街道良熟路",
+    "sources": [
+      {
+        "label": "高德地图｜艺尚小镇",
+        "url": "https://www.amap.com/place/B0FFH0O9TP",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b14x3h",
+    "name": "高教西公园(杭州消防主题公园)",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "高教园区的休闲绿地",
+    "description": "在下沙高教园区找一段绿荫步道，带孩子时可以顺路留意消防主题设施。",
+    "why": "适合在大学城附近短暂停留，和高沙一带吃饭安排在同一天。",
+    "coord": [
+      120.352164,
+      30.317231
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B14X3H",
+    "address": "学林街文泽路(近福雷德广场)",
+    "sources": [
+      {
+        "label": "高德地图｜高教西公园(杭州消防主题公园)",
+        "url": "https://www.amap.com/place/B023B14X3H",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0iuudomkg",
+    "name": "钱塘轮滑中心",
+    "category": "景区",
+    "tags": [
+      "人文",
+      "游玩"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "亚运轮滑场馆外观",
+    "description": "沿场馆外围观察建筑曲线，换个方向看看轮滑场馆的轮廓。",
+    "why": "普通散步以外观为主。进场观赛或体验要看当天安排。",
+    "coord": [
+      120.355709,
+      30.266843
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0IUUDOMKG",
+    "address": "24号大街850-851号",
+    "sources": [
+      {
+        "label": "高德地图｜钱塘轮滑中心",
+        "url": "https://www.amap.com/place/B0IUUDOMKG",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffhhaywt",
+    "name": "围垦文化公园",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "围垦记忆与城市绿地",
+    "description": "在公园里留意围垦主题的展示，把今天的钱塘街区和过去的滩涂联系起来。",
+    "why": "适合想了解城市怎么向钱塘江边扩展的人。",
+    "coord": [
+      120.390175,
+      30.30127
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFHHAYWT",
+    "address": [],
+    "sources": [
+      {
+        "label": "高德地图｜围垦文化公园",
+        "url": "https://www.amap.com/place/B0FFHHAYWT",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0kgarma7v",
+    "name": "下沙大学城高沙中心商业街",
+    "category": "景区",
+    "tags": [
+      "人文",
+      "游玩"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "大学城周边的夜间街市",
+    "description": "从高沙街巷里挑两三家想吃的小店，傍晚边走边看大学城的生活。",
+    "why": "商铺更替快，专程去某一家前先核对当天是否开门。",
+    "coord": [
+      120.333112,
+      30.315817
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0KGARMA7V",
+    "address": "学林街1274号",
+    "sources": [
+      {
+        "label": "高德地图｜下沙大学城高沙中心商业街",
+        "url": "https://www.amap.com/place/B0KGARMA7V",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0g2mbvnf7",
+    "name": "北干山",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "萧山区",
+    "stay": "30–60",
+    "see": "山间绿道与萧山城景",
+    "description": "用一段短爬升换个角度看萧山城区，沿绿道走到视野开阔处再折返。",
+    "why": "如果同行有人不想爬坡，可以改去南江公园散步。",
+    "coord": [
+      120.27806,
+      30.171691
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0G2MBVNF7",
+    "address": "萧山区",
+    "sources": [
+      {
+        "label": "高德地图｜北干山",
+        "url": "https://www.amap.com/place/B0G2MBVNF7",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffffyxek",
+    "name": "南江公园",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "萧山区",
+    "stay": "30–60",
+    "see": "南江沿岸的公园步道",
+    "description": "顺着南江选一侧走，不时从桥边回看水面和两岸绿地。",
+    "why": "适合晚饭后短走。过桥前看好回程方向，避免绕远。",
+    "coord": [
+      120.270316,
+      30.149133
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFFFYXEK",
+    "address": "道源路(高桥路口)(潘水地铁站B口步行240米)",
+    "sources": [
+      {
+        "label": "高德地图｜南江公园",
+        "url": "https://www.amap.com/place/B0FFFFYXEK",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b0a4yj",
+    "name": "芹川古村",
+    "category": "景区",
+    "tags": [
+      "古村落",
+      "人文"
+    ],
+    "district": "淳安县",
+    "stay": "30–60",
+    "see": "溪水两岸的传统民居",
+    "description": "沿溪看两岸民居，遇到小桥可以换岸，回望屋檐沿水展开的样子。",
+    "why": "从千岛湖镇出发要单独预留车程，别按湖面直线安排两地往返。",
+    "coord": [
+      118.608201,
+      29.518717
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B0A4YJ",
+    "address": "浪川乡芹川村213号2楼东北方向170米",
+    "sources": [
+      {
+        "label": "高德地图｜芹川古村",
+        "url": "https://www.amap.com/place/B023B0A4YJ",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffft93o9",
+    "name": "千岛湖秀水街",
+    "category": "景区",
+    "tags": [
+      "人文",
+      "游玩"
+    ],
+    "district": "淳安县",
+    "stay": "30–60",
+    "see": "千岛湖畔的特色商业街",
+    "description": "在湖边的商业街挑点特产或吃顿饭，再回到岸边看湖。",
+    "why": "适合放在游船前后，候船时先确认检票时间和所在码头。",
+    "coord": [
+      119.014428,
+      29.592699
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFFT93O9",
+    "address": "梦姑路388号",
+    "sources": [
+      {
+        "label": "高德地图｜千岛湖秀水街",
+        "url": "https://www.amap.com/place/B0FFFT93O9",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b06ggf",
+    "name": "千岛湖森林氧吧",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "淳安县",
+    "stay": "30–60",
+    "see": "林间步道与溪谷",
+    "description": "从湖区换到林间，沿溪走一段山路，留意水声和树荫的变化。",
+    "why": "与游船相比步行更多，雨后先核对溪谷步道开放情况。",
+    "coord": [
+      119.218206,
+      29.58946
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B06GGF",
+    "address": "青田村羊角湾新村",
+    "sources": [
+      {
+        "label": "高德地图｜千岛湖森林氧吧",
+        "url": "https://www.amap.com/place/B023B06GGF",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0fflf0fh5",
+    "name": "瓶窑老街",
+    "category": "景区",
+    "tags": [
+      "古街古镇",
+      "历史街区"
+    ],
+    "district": "余杭区",
+    "stay": "30–60",
+    "see": "老街店铺与手工艺",
+    "description": "从沿街小店和手工艺看瓶窑的另一面，慢慢逛过一段老街。",
+    "why": "与版本馆同游时可先按预约时间看展，把老街放在后半程。",
+    "coord": [
+      119.967977,
+      30.394652
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFLF0FH5",
+    "address": "外窑街14号",
+    "sources": [
+      {
+        "label": "高德地图｜瓶窑老街",
+        "url": "https://www.amap.com/place/B0FFLF0FH5",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0irymb2tr",
+    "name": "萧山千年临浦文化体验(临浦老街)",
+    "category": "景区",
+    "tags": [
+      "古街古镇",
+      "历史街区"
+    ],
+    "district": "萧山区",
+    "stay": "30–60",
+    "see": "临浦街巷与市镇记忆",
+    "description": "穿过老街看商铺与民居相接的街面，从巷口转进去感受临浦的市镇尺度。",
+    "why": "适合小范围慢走，和萧山城区的行程分开安排更从容。",
+    "coord": [
+      120.251572,
+      30.036474
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0IRYMB2TR",
+    "address": "临浦镇西江塘南路59号",
+    "sources": [
+      {
+        "label": "高德地图｜萧山千年临浦文化体验(临浦老街)",
+        "url": "https://www.amap.com/place/B0IRYMB2TR",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0fffa3pd5",
+    "name": "五柳巷历史街区",
+    "category": "景区",
+    "tags": [
+      "古街古镇",
+      "历史街区"
+    ],
+    "district": "上城区",
+    "stay": "30–60",
+    "see": "东河沿岸的巷弄与民居",
+    "description": "顺着东河看水边旧宅，再转进小巷，对比沿河与背街的两种生活空间。",
+    "why": "这里仍有居民生活，走公共街巷即可，拍照不要堵住门口。",
+    "coord": [
+      120.176615,
+      30.242162
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFFA3PD5",
+    "address": "小营街道斗富二桥西河下9号附近",
+    "sources": [
+      {
+        "label": "高德地图｜五柳巷历史街区",
+        "url": "https://www.amap.com/place/B0FFFA3PD5",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州政协网｜杭州历史文化名城保护规划公布的历史文化街区",
+        "url": "https://www.hzzx.gov.cn/cshz/content/2026-06/15/content_9239604.htm",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "sourcesUpdatedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b08184",
+    "name": "思鑫坊",
+    "category": "景区",
+    "tags": [
+      "古街古镇",
+      "历史街区"
+    ],
+    "district": "上城区",
+    "stay": "30–60",
+    "see": "湖滨里弄建筑外观",
+    "description": "从湖滨商圈拐进里弄，看连续的屋檐和窄巷如何形成安静的内街。",
+    "why": "只需留一小段时间看建筑外观，适合和湖滨步行街穿插。",
+    "coord": [
+      120.165807,
+      30.255899
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B08184",
+    "address": "孝女路1号杭州市上城区学士路1-30号、杭州市上城区菩提寺路2号",
+    "sources": [
+      {
+        "label": "高德地图｜思鑫坊",
+        "url": "https://www.amap.com/place/B023B08184",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州政协网｜杭州历史文化名城保护规划公布的历史文化街区",
+        "url": "https://www.hzzx.gov.cn/cshz/content/2026-06/15/content_9239604.htm",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "sourcesUpdatedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b16ds5",
+    "name": "小营巷",
+    "category": "景区",
+    "tags": [
+      "古街古镇",
+      "历史街区"
+    ],
+    "district": "上城区",
+    "stay": "30–60",
+    "see": "小营巷传统街巷肌理",
+    "description": "沿巷口慢走，观察传统居住街区里不同朝向的门楼和院墙。",
+    "why": "可以和五柳巷选一处开始，喜欢老城细节再向另一处延伸。",
+    "coord": [
+      120.1771,
+      30.252982
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B16DS5",
+    "address": "小营巷1号附近",
+    "sources": [
+      {
+        "label": "高德地图｜小营巷",
+        "url": "https://www.amap.com/place/B023B16DS5",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "杭州政协网｜杭州历史文化名城保护规划公布的历史文化街区",
+        "url": "https://www.hzzx.gov.cn/cshz/content/2026-06/15/content_9239604.htm",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "sourcesUpdatedAt": "2026-12-17",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0j2m70bck",
+    "name": "杭州钱塘大湾区湿地公园",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "滨水湿地与观景步道",
+    "description": "沿开放步道看湿地、水面与岸线，带望远镜可以远看水鸟。",
+    "why": "先核实开放入口和返程交通，观景时留在步道上。",
+    "coord": [
+      120.693497,
+      30.28587
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0J2M70BCK",
+    "address": "临江街道二线海塘",
+    "sources": [
+      {
+        "label": "高德地图｜杭州钱塘大湾区湿地公园",
+        "url": "https://www.amap.com/place/B0J2M70BCK",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffg97jk0",
+    "name": "杭州金沙印象城",
+    "category": "景区",
+    "tags": [
+      "游玩",
+      "商场"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "下沙商圈购物与餐饮",
+    "description": "在金沙湖一带散步后转入室内，安排用餐、购物或避雨。",
+    "why": "想在同一片区搭配室外活动，可先查金沙湖公园的入口。",
+    "coord": [
+      120.336258,
+      30.308563
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFG97JK0",
+    "address": "金沙大道97号(高沙路地铁站D1口出)",
+    "sources": [
+      {
+        "label": "高德地图｜杭州金沙印象城",
+        "url": "https://www.amap.com/place/B0FFG97JK0",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0lgsz1qzb",
+    "name": "杭州珩瑆运河农耕文化民俗博物馆",
+    "category": "景区",
+    "tags": [
+      "博物馆"
+    ],
+    "district": "临平区",
+    "stay": "30–60",
+    "see": "运河沿岸的农耕工具与民俗",
+    "description": "从农具和日常器物看运河沿岸的耕作生活，想想粮食怎样从田里运到河边。",
+    "why": "小型展馆建议先核实接待时间，再安排周边行程。",
+    "coord": [
+      120.322032,
+      30.439439
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0LGSZ1QZB",
+    "address": "东湖街道振兴东路213号",
+    "sources": [
+      {
+        "label": "高德地图｜杭州珩瑆运河农耕文化民俗博物馆",
+        "url": "https://www.amap.com/place/B0LGSZ1QZB",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0krkl5jij",
+    "name": "丁山湖植物园",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "临平区",
+    "stay": "30–60",
+    "see": "植物园的季节花木",
+    "description": "跟着当季花木选路，拍完近景再退到空地看植物的层次。",
+    "why": "专为某种花来时先查花期，普通散步则可避开花季人流。",
+    "coord": [
+      120.194303,
+      30.437599
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0KRKL5JIJ",
+    "address": "丁山湖",
+    "sources": [
+      {
+        "label": "高德地图｜丁山湖植物园",
+        "url": "https://www.amap.com/place/B0KRKL5JIJ",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0fffzwocm",
+    "name": "广济桥",
+    "category": "景区",
+    "tags": [
+      "人文",
+      "游玩"
+    ],
+    "district": "临平区",
+    "stay": "30–60",
+    "see": "塘栖古镇的运河石桥",
+    "description": "先从岸边看七个桥孔，再走到桥上看运河和水北街。",
+    "why": "桥面有台阶，带推车或轮椅可先在岸边赏桥。",
+    "coord": [
+      120.183362,
+      30.478008
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFFZWOCM",
+    "address": "塘栖镇西石塘街139号运河遗产",
+    "sources": [
+      {
+        "label": "高德地图｜广济桥",
+        "url": "https://www.amap.com/place/B0FFFZWOCM",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "label": "韵味杭州｜塘栖古镇与水北街",
+        "url": "https://ywhz.hangzhou.com.cn/czjq/content/content_6219815.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "sourcesUpdatedAt": "2026-12-24",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b0ffipk77g",
+    "name": "江南大冰洞-狮子岩景区",
+    "category": "景区",
+    "tags": [
+      "自然风景"
+    ],
+    "district": "建德市",
+    "stay": "30–60",
+    "see": "岩洞与山地景观",
+    "description": "把岩洞当作山地行程中单独的一段，留意洞内岩壁和洞外山色的差异。",
+    "why": "洞内体验项目容易受运营安排影响，确认开放后再专程前往。",
+    "coord": [
+      119.11238,
+      29.379425
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B0FFIPK77G",
+    "address": "航头镇石屏庄自然村",
+    "sources": [
+      {
+        "label": "高德地图｜江南大冰洞-狮子岩景区",
+        "url": "https://www.amap.com/place/B0FFIPK77G",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "scenic-b023b07sj9",
+    "name": "七里扬帆景区·姚坞码头",
+    "category": "景区",
+    "tags": [
+      "人文",
+      "游玩"
+    ],
+    "district": "建德市",
+    "stay": "30–60",
+    "see": "富春江沿岸的游船码头",
+    "description": "到姚坞码头辨认登船区，沿岸看富春江两侧山势，再按班次上船。",
+    "why": "先确认船票对应的出发码头和回程地点，七里扬帆沿线有多个游览点。",
+    "coord": [
+      119.545366,
+      29.547263
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "coordinateNote": "",
+    "amapId": "B023B07SJ9",
+    "address": "梅城镇姚坞码头游客中心",
+    "sources": [
+      {
+        "label": "高德地图｜七里扬帆景区·姚坞码头",
+        "url": "https://www.amap.com/place/B023B07SJ9",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "importBatch": "district-20261217",
+    "editorUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "hz-b0fffesc91",
+    "name": "钱王祠",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "人文"
+    ],
+    "district": "上城区",
+    "stay": "30–45",
+    "see": "吴越三世五王的故事",
+    "description": "从钱氏家族的史迹读一段吴越史，再到柳浪闻莺看南岸湖色。",
+    "why": "带着“杭州为什么有一座钱王祠”这个问题进门，顺着三世五王的关系看陈列。",
+    "coord": [
+      120.157932,
+      30.242848
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFFESC91",
+    "address": "南山路11号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州宣传网｜钱王祠与吴越史迹",
+        "url": "https://www.hzxcw.gov.cn/content_46559.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "湖滨南山路街区管委会｜南山路沿线",
+        "url": "https://ywhz.hangzhou.com.cn/czjq/content/content_6220201.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-钱王祠",
+        "url": "https://www.amap.com/place/B0FFFESC91",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b0bmj6",
+    "name": "浙江美术馆",
+    "category": "美术馆",
+    "tags": [
+      "美术馆",
+      "看展"
+    ],
+    "district": "西湖区",
+    "stay": "60–120",
+    "see": "南山路上的美术展览",
+    "description": "万松岭旁的美术馆，适合在南山路散步中间留一段室内时间。先从当期展讯挑一个想看的展。",
+    "why": "雨天可把这里当作主站。若想兼顾湖景，出馆后再回长桥公园。",
+    "coord": [
+      120.156894,
+      30.231049
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B0BMJ6",
+    "address": "南山路138号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "浙江美术馆｜美术馆简介",
+        "url": "https://www.zjam.org.cn/Site/news/intro/amintro.shtml",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜西湖周边游览点与交通",
+        "url": "https://z.hangzhou.com.cn/2024/202409zqj/content/content_8786784.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜浙江美术馆",
+        "url": "https://www.amap.com/place/B023B0BMJ6",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b01eaa",
+    "name": "长桥公园",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "湖岸"
+    ],
+    "district": "西湖区",
+    "stay": "20–40",
+    "see": "隔水看雷峰塔",
+    "description": "沿南岸找一处能把桥、塔和山脊放进同一画面的位置。傍晚可以等水面倒影慢慢变暗。",
+    "why": "只想拍塔影的话，留在长桥一带就能看远景，省去登塔时间。",
+    "coord": [
+      120.155111,
+      30.232963
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B01EAA",
+    "address": "南山路",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜西湖周边游览点与交通",
+        "url": "https://z.hangzhou.com.cn/2024/202409zqj/content/content_8786784.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-长桥公园",
+        "url": "https://www.amap.com/place/B023B01EAA",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b0a6hw",
+    "name": "郭庄",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "园林"
+    ],
+    "district": "西湖区",
+    "stay": "40–60",
+    "see": "门洞框景与池畔亭榭",
+    "description": "从卧龙桥旁进园，沿池走半圈。先看窗洞里的花木，再看亭榭外的西湖，比较内外两片水。",
+    "why": "比起在堤上看大景，这里更适合慢慢找构图。梅花季可以借门洞取景。",
+    "coord": [
+      120.132267,
+      30.243918
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B0A6HW",
+    "address": "杨公堤28号(卧龙桥旁)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "西湖风景名胜区花港管理处｜郭庄园林",
+        "url": "https://hznews.hangzhou.com.cn/wghz/content/2025-02/24/content_8867213.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜西湖周边游览点与交通",
+        "url": "https://z.hangzhou.com.cn/2024/202409zqj/content/content_8786784.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-郭庄",
+        "url": "https://www.amap.com/place/B023B0A6HW",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b09ory",
+    "name": "杭州花圃",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "园林"
+    ],
+    "district": "西湖区",
+    "stay": "30–60",
+    "see": "杨公堤旁的季节花木",
+    "description": "逛完郭庄，可以过杨公堤换个角度看花木。按当季花况选一段园路，留意花叶和树冠的层次。",
+    "why": "如果计划接着去茅家埠，给花圃留半小时即可，不必走遍每条支路。",
+    "coord": [
+      120.127654,
+      30.245663
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B09ORY",
+    "address": "杨公堤",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜西湖周边游览点与交通",
+        "url": "https://z.hangzhou.com.cn/2024/202409zqj/content/content_8786784.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-杭州花圃",
+        "url": "https://www.amap.com/place/B023B09ORY",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b0a6i2",
+    "name": "茅家埠",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "湖岸"
+    ],
+    "district": "西湖区",
+    "stay": "40–80",
+    "see": "湖西水湾与茶村交界",
+    "description": "从杨公堤向龙井路走，开阔的湖面渐渐收进水湾，远处就是茶山。想多看水景，可以把这段放慢。",
+    "why": "西边可接双峰馆区。水岸弯曲，时间紧就选一个湖湾停留。",
+    "coord": [
+      120.125404,
+      30.238325
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B0A6I2",
+    "address": "杨公堤",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜西湖周边游览点与交通",
+        "url": "https://z.hangzhou.com.cn/2024/202409zqj/content/content_8786784.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜杭州西湖风景名胜区-茅家埠",
+        "url": "https://www.amap.com/place/B023B0A6I2",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b13pft",
+    "name": "中国茶叶博物馆·双峰馆区",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "看展",
+      "茶文化"
+    ],
+    "district": "西湖区",
+    "stay": "60–90",
+    "see": "中国茶文化与西湖龙井",
+    "description": "在龙井路的双峰馆区，从常用茶具看不同喝茶方式，再把龙井专题和馆外的茶园对照起来。",
+    "why": "第一次了解中国茶可先来双峰。想看世界茶文化和紫砂，留给翁家山的龙井馆区。",
+    "coord": [
+      120.120532,
+      30.232381
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B13PFT",
+    "address": "龙井路88号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "中国茶叶博物馆｜一馆两区",
+        "url": "https://www.teamuseum.cn/mobile/basicIntroduction.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜中国茶叶博物馆(双峰馆区)",
+        "url": "https://www.amap.com/place/B023B13PFT",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b09jn4",
+    "name": "中国茶叶博物馆·龙井馆区",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "看展",
+      "茶文化"
+    ],
+    "district": "西湖区",
+    "stay": "60–90",
+    "see": "世界茶文化与紫砂",
+    "description": "在翁家山看茶怎样走向世界，也可以专看紫砂器形。两处茶博馆区分设在不同地址，导航时认准翁家山。",
+    "why": "如果已看过双峰的中国茶展，这里适合补上世界各地喝茶方式的比较。",
+    "coord": [
+      120.113539,
+      30.219662
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B09JN4",
+    "address": "满觉陇路翁家山268号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "中国茶叶博物馆｜一馆两区",
+        "url": "https://www.teamuseum.cn/mobile/basicIntroduction.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜中国茶叶博物馆(龙井馆区)",
+        "url": "https://www.amap.com/place/B023B09JN4",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b1dvv1",
+    "name": "富义仓",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "人文"
+    ],
+    "district": "拱墅区",
+    "stay": "20–40",
+    "see": "运河边的旧粮仓",
+    "description": "看仓房的排列，再到河边回望建筑。杭州昔日用来储粮的空间，今天可以从门院和屋架中读出来。",
+    "why": "从这里往北接香积寺与大兜路，能把运粮、寺院与街市串在一起。",
+    "coord": [
+      120.150105,
+      30.295243
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B1DVV1",
+    "address": "霞湾巷8号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜富义仓与周边街区",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-08/21/content_5412264_2.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜大运河水陆游",
+        "url": "https://hwyst.hangzhou.com.cn/jzcj/content/2024-04/19/content_8720338.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜富义仓",
+        "url": "https://www.amap.com/place/B023B1DVV1",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b09ypp",
+    "name": "香积寺",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "人文"
+    ],
+    "district": "拱墅区",
+    "stay": "25–45",
+    "see": "运河古寺与街巷",
+    "description": "从大兜路街区转进香积寺巷，看看寺院屋脊和运河街巷的关系。入寺参观请留意现场礼仪。",
+    "why": "如果只想散步，沿外围看建筑后继续往大兜路即可。",
+    "coord": [
+      120.146556,
+      30.298666
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B09YPP",
+    "address": "香积寺巷1号(近信义坊)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜大运河水陆游",
+        "url": "https://hwyst.hangzhou.com.cn/jzcj/content/2024-04/19/content_8720338.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜富义仓与周边街区",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-08/21/content_5412264_2.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜香积寺",
+        "url": "https://www.amap.com/place/B023B09YPP",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜香积寺沿革",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6218698.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "sourcesUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "hz-b023b0bdgd",
+    "name": "大兜路历史文化街区",
+    "category": "历史街区",
+    "tags": [
+      "历史街区",
+      "古街古镇"
+    ],
+    "district": "拱墅区",
+    "stay": "30–60",
+    "see": "运河边的老街与店面",
+    "description": "一边沿街看屋檐和店铺，一边留意通往运河的路口。走到水边再回头看街区的轮廓。",
+    "why": "适合作为午饭前后的中间站。时间充足可向北续走小河直街。",
+    "coord": [
+      120.144891,
+      30.300095
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B0BDGD",
+    "address": "大兜路(香积寺地铁站出入口步行250米)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜大运河水陆游",
+        "url": "https://hwyst.hangzhou.com.cn/jzcj/content/2024-04/19/content_8720338.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜富义仓与周边街区",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-08/21/content_5412264_2.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜大兜路历史文化街区",
+        "url": "https://www.amap.com/place/B023B0BDGD",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜大兜路",
+        "url": "https://ywhz.hangzhou.com.cn/czjq/content/2016-06/20/content_6220143.htm",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "sourcesUpdatedAt": "2026-12-24"
+  },
+  {
+    "id": "hz-b0fff0dy8d",
+    "name": "良渚文化艺术中心",
+    "category": "看展",
+    "tags": [
+      "看展",
+      "文创空间"
+    ],
+    "district": "余杭区",
+    "stay": "40–70",
+    "see": "大屋顶、水池和樱花树",
+    "description": "先沿水池找屋顶的倒影，再绕到檐下看建筑的尺度。春天可留意樱花，其他季节也值得看光影。",
+    "why": "如果目标是晓书馆，先查当天的入馆安排。只看建筑外观可以和玉鸟集排在一起。",
+    "coord": [
+      120.032341,
+      30.365111
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFF0DY8D",
+    "address": "玉鸟路12号良渚文化村内(东侧)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "都市快报｜良渚大屋顶与玉鸟集",
+        "url": "https://hzdaily.hangzhou.com.cn/dskb/2025/04/02/article_detail_2_20250402A151.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜良渚文化村",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-07/07/content_9033173_2.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜良渚文化艺术中心",
+        "url": "https://www.amap.com/place/B0FFF0DY8D",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0i0hrrtkg",
+    "name": "玉鸟集",
+    "category": "文创空间",
+    "tags": [
+      "文创空间",
+      "商业街"
+    ],
+    "district": "余杭区",
+    "stay": "45–90",
+    "see": "文化村里的开放街区",
+    "description": "从大屋顶走到街区，挑一段小路逛店，走累了在这里安排午饭或下午茶。",
+    "why": "把它放在看展之后，行程就不用卡着时间赶下一座馆。",
+    "coord": [
+      120.029146,
+      30.3655
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0I0HRRTKG",
+    "address": "良渚文化村良渚街道玉鸟街与荀甫路交叉口向西300米",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "都市快报｜良渚大屋顶与玉鸟集",
+        "url": "https://hzdaily.hangzhou.com.cn/dskb/2025/04/02/article_detail_2_20250402A151.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜良渚文化村",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-07/07/content_9033173_2.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜BIRLAND玉鸟集",
+        "url": "https://www.amap.com/place/B0I0HRRTKG",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0j29c61zr",
+    "name": "武林门码头",
+    "category": "人文",
+    "tags": [
+      "人文",
+      "码头"
+    ],
+    "district": "拱墅区",
+    "stay": "15–30",
+    "see": "武林商圈旁的运河水岸",
+    "description": "在武林门看城市中心的运河，沿岸散步，或把这里作为乘船游运河的起点。",
+    "why": "接西湖文化广场看展很方便。打算坐船请先确认当天班次、停靠点和返程方式。",
+    "coord": [
+      120.16482,
+      30.27422
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0J29C61ZR",
+    "address": "环城北路226号(武林广场地铁站B口步行460米)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜大运河水陆游",
+        "url": "https://hwyst.hangzhou.com.cn/jzcj/content/2024-04/19/content_8720338.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜武林门码头",
+        "url": "https://www.amap.com/place/B0J29C61ZR",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0iro7wycw",
+    "name": "杭州国家版本馆",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "看展"
+    ],
+    "district": "余杭区",
+    "stay": "90–150",
+    "see": "文润阁的版本收藏与江南建筑",
+    "description": "看展时找找同一段文字在不同载体上的样子，再到院落里看建筑如何借山水组织视线。",
+    "why": "可以单独留一个上午。与良渚博物院连看时，先分别确认两馆入馆安排，给转场留时间。",
+    "coord": [
+      120.017007,
+      30.381215
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0IRO7WYCW",
+    "address": "瓶窑镇文润路1号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州政协网｜杭州国家版本馆访谈",
+        "url": "https://www.hzzx.gov.cn/cshz/content/2024-07/31/content_8767139.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜杭州国家版本馆",
+        "url": "https://www.amap.com/place/B0IRO7WYCW",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b1fb36",
+    "name": "城市阳台",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "城市建筑"
+    ],
+    "district": "上城区",
+    "stay": "25–50",
+    "see": "钱塘江与新城建筑群",
+    "description": "站在江边远看对岸，再转身看钱江新城中轴线上的建筑。日落前后可以在同一位置比较天色变化。",
+    "why": "和来福士、万象城在同一岸。想去对面的奥体中心，需要另外安排过江交通。",
+    "coord": [
+      120.216803,
+      30.241827
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B1FB36",
+    "address": "四季青街道之江路1078号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "韵味杭州｜钱江新城中轴线",
+        "url": "https://ywhz.hangzhou.com.cn/shfw/content/content_6247246.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜城市阳台",
+        "url": "https://www.amap.com/place/B023B1FB36",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b1c842",
+    "name": "杭州奥体中心体育场",
+    "category": "城市建筑",
+    "tags": [
+      "城市建筑",
+      "游玩"
+    ],
+    "district": "滨江区",
+    "stay": "20–45",
+    "see": "大莲花的花瓣状外立面",
+    "description": "从外围看体育场的花瓣轮廓，换个方向找结构相互重叠的位置。地图标的是体育场主体。",
+    "why": "只看外观可以安排短停。赛事演出期间按票面入口和现场管控走。",
+    "coord": [
+      120.228893,
+      30.229155
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B1C842",
+    "address": "飞虹路3号奥体中心",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州市生态环境局｜杭州的生物多样性保护（大莲花）",
+        "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=f5180062ad554501bba9d2ce49cba4d1.pdf#page=24",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜杭州奥体中心体育场",
+        "url": "https://www.amap.com/place/B023B1C842",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fflol5o1",
+    "name": "澄清门",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "历史街区"
+    ],
+    "district": "建德市",
+    "stay": "15–30",
+    "see": "严州府城的南入口",
+    "description": "从江堤一侧看城门与城墙的尺度，再穿门进南大街。",
+    "why": "从江边进城，适合先弄清老街走向。",
+    "coord": [
+      119.502169,
+      29.536605
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFLOL5O1",
+    "address": "梅城镇南大街与城南东路交叉口",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州网｜建德精品线路·严州古城",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-06/17/content_8559213.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "都市快报｜澄清门与严州老街",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2021-04/02/content_7939679_0.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜澄清门",
+        "url": "https://www.amap.com/place/B0FFLOL5O1",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0hgyuybpx",
+    "name": "龙山书院",
+    "category": "书院",
+    "tags": [
+      "书院",
+      "人文"
+    ],
+    "district": "建德市",
+    "stay": "20–40",
+    "see": "梅城街巷里的书院",
+    "description": "沿老城小巷走到书院门前，留意门额和院落布局。",
+    "why": "如遇闭馆，沿街看老宅和水巷也能结束这段散步。",
+    "coord": [
+      119.510681,
+      29.537838
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0HGYUYBPX",
+    "address": "东门街与总府街交叉口南120米",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜建德精品线路·严州古城",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-06/17/content_8559213.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "都市快报｜澄清门与严州老街",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2021-04/02/content_7939679_0.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜龙山书院",
+        "url": "https://www.amap.com/place/B0HGYUYBPX",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fffai52g",
+    "name": "新安江大桥",
+    "category": "江景",
+    "tags": [
+      "江景",
+      "观景"
+    ],
+    "district": "建德市",
+    "stay": "10–15",
+    "see": "老城与江面",
+    "description": "先在北岸桥头看沿江建筑，再顺江滨步道往白沙大桥走。",
+    "why": "地图标的是桥身，到桥头就可以开始走。",
+    "coord": [
+      119.271224,
+      29.46911
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFFAI52G",
+    "address": "建德市",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州网｜新安江畔桥梁与风月轩码头",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2020-08/23/content_7797885_3.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "建德新闻网｜新安绿道北岸段",
+        "url": "https://www.jdnews.com.cn/jdpd/shwx/content/2021-10/25/content_9291804.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜新安江大桥",
+        "url": "https://www.amap.com/place/B0FFFAI52G",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffkosei3",
+    "name": "白沙奇雾",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "江景"
+    ],
+    "district": "建德市",
+    "stay": "10–25",
+    "see": "新安江水面雾气",
+    "description": "从江滨公园西侧看江面，雾起时能看见远岸在薄雾中时隐时现。",
+    "why": "能否见雾受天气影响，晴天也可在这里拍桥。",
+    "coord": [
+      119.274106,
+      29.469864
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFKOSEI3",
+    "address": "新安江街道江滨路建德市江滨公园内(西侧)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州网｜新安江畔桥梁与风月轩码头",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2020-08/23/content_7797885_3.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "建德新闻网｜新安绿道北岸段",
+        "url": "https://www.jdnews.com.cn/jdpd/shwx/content/2021-10/25/content_9291804.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜建德新安江景区-白沙奇雾",
+        "url": "https://www.amap.com/place/B0FFKOSEI3",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fffs6tij",
+    "name": "风月轩码头",
+    "category": "码头",
+    "tags": [
+      "码头",
+      "江景"
+    ],
+    "district": "建德市",
+    "stay": "10–20",
+    "see": "临水看船",
+    "description": "在码头外围看看船只和对岸山形，沿步道继续往江滨公园。",
+    "why": "适合在两桥之间停一停，步行无需进候船区。",
+    "coord": [
+      119.275795,
+      29.470127
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFFS6TIJ",
+    "address": "新安江街道新安江景区内",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州网｜新安江畔桥梁与风月轩码头",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2020-08/23/content_7797885_3.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "建德新闻网｜新安绿道北岸段",
+        "url": "https://www.jdnews.com.cn/jdpd/shwx/content/2021-10/25/content_9291804.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜新安江景区风月轩旅游码头",
+        "url": "https://www.amap.com/place/B0FFFS6TIJ",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b01d2b",
+    "name": "建德江滨公园",
+    "category": "公园",
+    "tags": [
+      "公园",
+      "江景"
+    ],
+    "district": "建德市",
+    "stay": "30–50",
+    "see": "新安江北岸散步道",
+    "description": "沿树荫慢走，找一处能同时看见江水和山坡的长椅。",
+    "why": "带长辈散步可从这里开始，缩短桥头路段。",
+    "coord": [
+      119.278117,
+      29.469837
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B01D2B",
+    "address": "建德新安江景区",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜新安江畔桥梁与风月轩码头",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2020-08/23/content_7797885_3.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "建德新闻网｜新安绿道北岸段",
+        "url": "https://www.jdnews.com.cn/jdpd/shwx/content/2021-10/25/content_9291804.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜建德市江滨公园",
+        "url": "https://www.amap.com/place/B023B01D2B",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0gr9hp7zc",
+    "name": "白沙大桥",
+    "category": "江景",
+    "tags": [
+      "江景",
+      "观景"
+    ],
+    "district": "建德市",
+    "stay": "10–20",
+    "see": "从桥头回望江湾",
+    "description": "到北侧桥头回看走过的江岸，离开滨江步道前再拍一次江面。",
+    "why": "定位在桥身，上下车请到岸边允许停车的位置。",
+    "coord": [
+      119.283761,
+      29.468152
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0GR9HP7ZC",
+    "address": "建德市",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州网｜新安江畔桥梁与风月轩码头",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2020-08/23/content_7797885_3.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "建德新闻网｜新安绿道北岸段",
+        "url": "https://www.jdnews.com.cn/jdpd/shwx/content/2021-10/25/content_9291804.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜白沙大桥",
+        "url": "https://www.amap.com/place/B0GR9HP7ZC",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-bv10187406",
+    "name": "金沙湖地铁站",
+    "category": "交通接驳",
+    "tags": [
+      "交通接驳",
+      "地铁站"
+    ],
+    "district": "钱塘区",
+    "stay": "5–10",
+    "see": "1 号线到湖边",
+    "description": "跟随金沙湖大剧院方向的出站指示，出站后往公园走。",
+    "why": "从这里进、下沙西出，省掉折返。",
+    "coord": [
+      120.32572,
+      30.309246
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "BV10187406",
+    "address": "1号线",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 2,
+    "sources": [
+      {
+        "label": "杭州网｜金沙湖公园环湖跑道和大剧院",
+        "url": "https://ori.hangzhou.com.cn/ornews/content/2023-03/07/content_8485560.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜金沙湖(地铁站)",
+        "url": "https://www.amap.com/place/BV10187406",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0h0f7m9lr",
+    "name": "金沙湖大剧院",
+    "category": "城市建筑",
+    "tags": [
+      "城市建筑",
+      "艺术",
+      "湖景"
+    ],
+    "district": "钱塘区",
+    "stay": "15–30",
+    "see": "湖边的剧院曲面",
+    "description": "走到临湖一侧看建筑外轮廓和倒影，换个角度再看沙滩。",
+    "why": "只看外观就能顺路游览，入场演出另查排期。",
+    "coord": [
+      120.32048,
+      30.308523
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0H0F7M9LR",
+    "address": "金沙大道681号(金沙湖地铁站C口步行350米)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州网｜金沙湖公园环湖跑道和大剧院",
+        "url": "https://ori.hangzhou.com.cn/ornews/content/2023-03/07/content_8485560.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜杭州金沙湖大剧院",
+        "url": "https://www.amap.com/place/B0H0F7M9LR",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffm4r386",
+    "name": "金沙湖沙滩",
+    "category": "湖岸",
+    "tags": [
+      "湖岸",
+      "亲子",
+      "公园"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "城市公园的沙岸",
+    "description": "沿沙滩边缘走，在岸上看湖面和另一侧的剧院。",
+    "why": "带孩子可多留些玩沙时间，遵守现场亲水限制。",
+    "coord": [
+      120.315756,
+      30.308208
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFM4R386",
+    "address": "下沙街道金沙大道(金沙湖公园)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜金沙湖公园环湖跑道和大剧院",
+        "url": "https://ori.hangzhou.com.cn/ornews/content/2023-03/07/content_8485560.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜金沙湖沙滩",
+        "url": "https://www.amap.com/place/B0FFM4R386",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-bv10187407",
+    "name": "下沙西地铁站",
+    "category": "交通接驳",
+    "tags": [
+      "交通接驳",
+      "地铁站"
+    ],
+    "district": "钱塘区",
+    "stay": "5–10",
+    "see": "金沙湖西侧返程",
+    "description": "从公园西侧离开后，按路边地铁标识进站。",
+    "why": "可乘 1 号线返程，也适合反向出发。",
+    "coord": [
+      120.312534,
+      30.309918
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "BV10187407",
+    "address": "1号线",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 2,
+    "sources": [
+      {
+        "label": "杭州网｜金沙湖公园环湖跑道和大剧院",
+        "url": "https://ori.hangzhou.com.cn/ornews/content/2023-03/07/content_8485560.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜下沙西(地铁站)",
+        "url": "https://www.amap.com/place/BV10187407",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-bv11024551",
+    "name": "启成路地铁站",
+    "category": "交通接驳",
+    "tags": [
+      "交通接驳",
+      "地铁站"
+    ],
+    "district": "钱塘区",
+    "stay": "5–10",
+    "see": "7 号线江东天街站点",
+    "description": "按江东天街方向出站，先在商场附近集合。",
+    "why": "带孩子出行可把这里设为往返集合点。",
+    "coord": [
+      120.494397,
+      30.311968
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "BV11024551",
+    "address": "7号线",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 2,
+    "sources": [
+      {
+        "label": "杭州网｜钱塘区发布的五条骑行线",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-04/20/content_8977489.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜地铁直达东沙湖公园",
+        "url": "https://jrsh.hangzhou.com.cn/content/2025-05/17/content_8996931.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜启成路(地铁站)",
+        "url": "https://www.amap.com/place/BV11024551",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffklegv3",
+    "name": "杭州江东天街",
+    "category": "商场",
+    "tags": [
+      "商场",
+      "餐饮"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "东沙湖行前补给",
+    "description": "从地铁站到商场稍作休整，再往东沙湖公园走。",
+    "why": "适合返程用餐，天气变化也有室内去处。",
+    "coord": [
+      120.495908,
+      30.310666
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFKLEGV3",
+    "address": "义蓬街道青六中路3188号(启成路地铁站D口旁)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜钱塘区发布的五条骑行线",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-04/20/content_8977489.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜地铁直达东沙湖公园",
+        "url": "https://jrsh.hangzhou.com.cn/content/2025-05/17/content_8996931.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜龙湖杭州江东天街",
+        "url": "https://www.amap.com/place/B0FFKLEGV3",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0k3sukmj6",
+    "name": "东沙湖公园",
+    "category": "公园",
+    "tags": [
+      "公园",
+      "湖岸",
+      "自然风景"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "钱塘江东的开阔湖面",
+    "description": "进入公园后按湖边指示往沙滩走，沿途找树荫歇脚。",
+    "why": "和下沙的金沙湖分居不同片区，导航看清湖名。",
+    "coord": [
+      120.490479,
+      30.30864
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0K3SUKMJ6",
+    "address": "澎渤路与端云路交叉口西北80米",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜钱塘区发布的五条骑行线",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-04/20/content_8977489.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜地铁直达东沙湖公园",
+        "url": "https://jrsh.hangzhou.com.cn/content/2025-05/17/content_8996931.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜东沙湖公园",
+        "url": "https://www.amap.com/place/B0K3SUKMJ6",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0l13u6cq4",
+    "name": "东沙湖公园沙滩",
+    "category": "湖岸",
+    "tags": [
+      "湖岸",
+      "亲子"
+    ],
+    "district": "钱塘区",
+    "stay": "30–60",
+    "see": "园内西侧沙滩",
+    "description": "沿岸挑一处视野开阔的地方停留，傍晚留意回程天色。",
+    "why": "带上替换鞋袜，玩沙后原路回商场。",
+    "coord": [
+      120.48559,
+      30.310622
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0L13U6CQ4",
+    "address": "东沙湖公园内(西侧)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜钱塘区发布的五条骑行线",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-04/20/content_8977489.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜地铁直达东沙湖公园",
+        "url": "https://jrsh.hangzhou.com.cn/content/2025-05/17/content_8996931.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜东沙湖公园沙滩",
+        "url": "https://www.amap.com/place/B0L13U6CQ4",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0mgbdt462",
+    "name": "天钟山旅游驿站",
+    "category": "徒步",
+    "tags": [
+      "徒步",
+      "自然风景"
+    ],
+    "district": "富阳区",
+    "stay": "10–15",
+    "see": "太平村山脚集合点",
+    "description": "先核对山门开放情况和下山时间，再跟着园内路牌上行。",
+    "why": "导航到山脚驿站，避免直接定位山上的禅院。",
+    "coord": [
+      119.937802,
+      29.980953
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0MGBDT462",
+    "address": "春江街道太平村天钟山66号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "搜狐转载｜天钟山古道沿线节点",
+        "url": "https://www.sohu.com/a/976065426_121106994",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州日报｜浙江省古道名录",
+        "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/01/15/article_detail_1_20260115A085.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜天钟山旅游驿站",
+        "url": "https://www.amap.com/place/B0MGBDT462",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0kufcynqb",
+    "name": "天钟门",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "徒步"
+    ],
+    "district": "富阳区",
+    "stay": "10–20",
+    "see": "古道入山段",
+    "description": "过门后留意溪谷和山道的转折，湿滑处放慢脚步。",
+    "why": "可在这里判断是否继续走上坡段。",
+    "coord": [
+      119.938208,
+      29.980421
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0KUFCYNQB",
+    "address": "天钟山(西北角)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "搜狐转载｜天钟山古道沿线节点",
+        "url": "https://www.sohu.com/a/976065426_121106994",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州日报｜浙江省古道名录",
+        "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/01/15/article_detail_1_20260115A085.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜天钟门",
+        "url": "https://www.amap.com/place/B0KUFCYNQB",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffkf4hob",
+    "name": "天钟禅院",
+    "category": "寺庙",
+    "tags": [
+      "寺庙",
+      "徒步"
+    ],
+    "district": "富阳区",
+    "stay": "20–40",
+    "see": "南峰山间禅院",
+    "description": "走到禅院外稍事休息，沿来时的山道下山。",
+    "why": "在这里折返，省去跨村穿越的接驳。",
+    "coord": [
+      119.949766,
+      29.975181
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFKF4HOB",
+    "address": "春江街道南峰天钟山内(东侧)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "搜狐转载｜天钟山古道沿线节点",
+        "url": "https://www.sohu.com/a/976065426_121106994",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州日报｜浙江省古道名录",
+        "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/01/15/article_detail_1_20260115A085.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜天钟禅院",
+        "url": "https://www.amap.com/place/B0FFKF4HOB",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0hklut0w2",
+    "name": "黄公望隐居地·白鹤潭",
+    "category": "溪谷",
+    "tags": [
+      "溪谷",
+      "自然风景"
+    ],
+    "district": "富阳区",
+    "stay": "15–30",
+    "see": "入谷看潭水",
+    "description": "从岸上看潭边林木的倒影，再沿园区开放道路往纪念馆。",
+    "why": "把水边这段留给去程，返程可以直接出谷。",
+    "coord": [
+      120.011378,
+      30.088816
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0HKLUT0W2",
+    "address": "庙山坞东路黄公望隐居地(南侧)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "潮新闻、富阳文旅｜富阳山野徒步线路",
+        "url": "https://tidenews.com.cn/news.html?id=3293168&source=weixin",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜黄公望纪念馆和小洞天",
+        "url": "https://travel.hangzhou.com.cn/lyzx/content/2025-06/04/content_9009596.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜黄公望隐居地-白鹤潭",
+        "url": "https://www.amap.com/place/B0HKLUT0W2",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b1878a",
+    "name": "黄公望纪念馆",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "看展"
+    ],
+    "district": "富阳区",
+    "stay": "30–60",
+    "see": "黄公望与富春山居图",
+    "description": "先了解画家在富阳的生活，再留意山路上层叠的树影和山坡。",
+    "why": "看展后进山更有线索，入馆安排需提前确认。",
+    "coord": [
+      120.010942,
+      30.089765
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B1878A",
+    "address": "黄公望隐居地内(北侧)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "潮新闻、富阳文旅｜富阳山野徒步线路",
+        "url": "https://tidenews.com.cn/news.html?id=3293168&source=weixin",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜黄公望纪念馆和小洞天",
+        "url": "https://travel.hangzhou.com.cn/lyzx/content/2025-06/04/content_9009596.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜黄公望纪念馆",
+        "url": "https://www.amap.com/place/B023B1878A",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0l06co977",
+    "name": "小洞天",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "人文"
+    ],
+    "district": "富阳区",
+    "stay": "20–40",
+    "see": "隐居地的林间居所",
+    "description": "沿山谷往里走，在林木和屋舍之间找一处安静的视角。",
+    "why": "适合当作谷内折返点，回程还要留出步行时间。",
+    "coord": [
+      120.009294,
+      30.109994
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0L06CO977",
+    "address": "黄公望隐居地",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "潮新闻、富阳文旅｜富阳山野徒步线路",
+        "url": "https://tidenews.com.cn/news.html?id=3293168&source=weixin",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜黄公望纪念馆和小洞天",
+        "url": "https://travel.hangzhou.com.cn/lyzx/content/2025-06/04/content_9009596.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜小洞天",
+        "url": "https://www.amap.com/place/B0L06CO977",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b0a7ss",
+    "name": "郁达夫公园",
+    "category": "公园",
+    "tags": [
+      "公园",
+      "人文"
+    ],
+    "district": "富阳区",
+    "stay": "15–30",
+    "see": "富春江畔的文学散步",
+    "description": "先在江边走一小段，看过沿岸风景再进街巷找故居。",
+    "why": "等同伴时可以顺路休息。",
+    "coord": [
+      119.959032,
+      30.046237
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B0A7SS",
+    "address": "大寺弄与富春路交叉口东南150米",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州网｜郁达夫故居",
+        "url": "https://z.hangzhou.com.cn/2021/hsyj/content/content_7963499.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜鹳山和春江第一楼",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6218738.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜郁达夫公园",
+        "url": "https://www.amap.com/place/B023B0A7SS",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fff6ytt7",
+    "name": "郁达夫故居",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "人文"
+    ],
+    "district": "富阳区",
+    "stay": "30–50",
+    "see": "石库门与作家生平",
+    "description": "从门前铜像和石库门看起，开放时进屋读一读生平资料。",
+    "why": "接着去鹳山看一眼作家故乡的江面。",
+    "coord": [
+      119.959991,
+      30.046185
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFF6YTT7",
+    "address": "富春街144号东南方向90米",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜郁达夫故居",
+        "url": "https://z.hangzhou.com.cn/2021/hsyj/content/content_7963499.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜鹳山和春江第一楼",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6218738.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜郁达夫故居",
+        "url": "https://www.amap.com/place/B0FFF6YTT7",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0kuohqmz0",
+    "name": "春江第一楼",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "江景",
+      "观景"
+    ],
+    "district": "富阳区",
+    "stay": "20–40",
+    "see": "鹳山临江视角",
+    "description": "沿鹳山步道走到楼外，从高处看富春江和对岸。",
+    "why": "一小段上坡就能换个看江的角度。",
+    "coord": [
+      119.963392,
+      30.044839
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0KUOHQMZ0",
+    "address": "鹳山路2号鹳山景区(西南角)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜郁达夫故居",
+        "url": "https://z.hangzhou.com.cn/2021/hsyj/content/content_7963499.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜鹳山和春江第一楼",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6218738.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜春江第一楼",
+        "url": "https://www.amap.com/place/B0KUOHQMZ0",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0krmr432j",
+    "name": "徐畈古村落",
+    "category": "古村落",
+    "tags": [
+      "古村落",
+      "人文"
+    ],
+    "district": "桐庐县",
+    "stay": "30–45",
+    "see": "祠堂与村巷",
+    "description": "从深澳过来后先找村里的公共建筑，看看祠堂门面和民居的区别。",
+    "why": "村里仍有人居住，拍照避开私人院落。",
+    "coord": [
+      119.844559,
+      29.84464
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0KRMR432J",
+    "address": "桐庐江南古村落风景区(东南角)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "浙江在线｜桐庐古民居风情线",
+        "url": "https://zjnews.zjol.com.cn/system/2012/06/15/018579595.shtml",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜徐畈古村落",
+        "url": "https://www.amap.com/place/B0KRMR432J",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0haouixri",
+    "name": "环溪村落景区",
+    "category": "古村落",
+    "tags": [
+      "古村落",
+      "溪谷"
+    ],
+    "district": "桐庐县",
+    "stay": "40–60",
+    "see": "沿水走村",
+    "description": "沿溪边公共道路慢走，找一处桥边看看房子和水岸的关系。",
+    "why": "适合给四村步行收尾，提前约好村口接车点。",
+    "coord": [
+      119.850199,
+      29.840205
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0HAOUIXRI",
+    "address": "桐庐江南古村落风景区(东南角)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "浙江在线｜桐庐古民居风情线",
+        "url": "https://zjnews.zjol.com.cn/system/2012/06/15/018579595.shtml",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜环溪村落景区",
+        "url": "https://www.amap.com/place/B0HAOUIXRI",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-bz9yqm00ak",
+    "name": "桐庐开元街",
+    "category": "历史街区",
+    "tags": [
+      "历史街区",
+      "街巷"
+    ],
+    "district": "桐庐县",
+    "stay": "30–50",
+    "see": "老城通往江边的街巷",
+    "description": "从街上慢慢往东门头走，看看沿街老店和巷口。",
+    "why": "上桐君山前可以先在老街吃点东西。",
+    "coord": [
+      119.677097,
+      29.803749
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "BZ9YQM00AK",
+    "address": "桐庐县",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "桐庐新闻网｜开元街和东门头的江边记忆",
+        "url": "https://www.tlnews.com.cn/weny/content/2025-02/05/content_9768917.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州本地宝｜桐君山与悬索桥",
+        "url": "https://hz.bendibao.com/tour/2020520/86691_15.shtm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜开元街",
+        "url": "https://www.amap.com/place/BZ9YQM00AK",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffm65o1w",
+    "name": "桐庐东门码头",
+    "category": "码头",
+    "tags": [
+      "码头",
+      "江景"
+    ],
+    "district": "桐庐县",
+    "stay": "15–25",
+    "see": "东门头的江景",
+    "description": "从开元街走到水边，沿岸找往桐君山人行桥的指示。",
+    "why": "这里也是不过桥短线的终点。",
+    "coord": [
+      119.683209,
+      29.808335
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFM65O1W",
+    "address": "天目路与开元街交叉口东北80米",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "桐庐新闻网｜开元街和东门头的江边记忆",
+        "url": "https://www.tlnews.com.cn/weny/content/2025-02/05/content_9768917.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州本地宝｜桐君山与悬索桥",
+        "url": "https://hz.bendibao.com/tour/2020520/86691_15.shtm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜东门码头",
+        "url": "https://www.amap.com/place/B0FFM65O1W",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0mk9yxcks",
+    "name": "桐君祠",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "人文"
+    ],
+    "district": "桐庐县",
+    "stay": "15–30",
+    "see": "山上的医药文化",
+    "description": "沿登山步道到祠前，留意关于桐君与草药的介绍。",
+    "why": "在此稍歇，再看体力决定要不要继续登高。",
+    "coord": [
+      119.685525,
+      29.809525
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0MK9YXCKS",
+    "address": "滨江路477号桐君山内(西侧)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "桐庐新闻网｜开元街和东门头的江边记忆",
+        "url": "https://www.tlnews.com.cn/weny/content/2025-02/05/content_9768917.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州本地宝｜桐君山与悬索桥",
+        "url": "https://hz.bendibao.com/tour/2020520/86691_15.shtm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜桐君祠",
+        "url": "https://www.amap.com/place/B0MK9YXCKS",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0m0om18gb",
+    "name": "桐君山白塔",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "观景"
+    ],
+    "district": "桐庐县",
+    "stay": "15–30",
+    "see": "塔旁看两江交汇",
+    "description": "沿步道到白塔附近，在开放的观景位置找分水江汇入富春江的方向。",
+    "why": "从高处辨认刚走过的江岸，随后原路下山。",
+    "coord": [
+      119.685125,
+      29.809275
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0M0OM18GB",
+    "address": "滨江路477号桐君山内(西侧)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "桐庐新闻网｜开元街和东门头的江边记忆",
+        "url": "https://www.tlnews.com.cn/weny/content/2025-02/05/content_9768917.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州本地宝｜桐君山与悬索桥",
+        "url": "https://hz.bendibao.com/tour/2020520/86691_15.shtm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜桐君山-白塔",
+        "url": "https://www.amap.com/place/B0M0OM18GB",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b0i022",
+    "name": "湘湖城山广场",
+    "category": "公园",
+    "tags": [
+      "公园",
+      "徒步"
+    ],
+    "district": "萧山区",
+    "stay": "10–20",
+    "see": "越王城山登山口",
+    "description": "在广场辨认城山入口和回程方向，再沿台阶去古越亭。",
+    "why": "接送定位到山脚广场更方便。",
+    "coord": [
+      120.230135,
+      30.151224
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B0I022",
+    "address": "风情大道2758号浙江湘湖旅游度假区城山内",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "萧山发布（澎湃号）｜湘湖越王城山徒步线",
+        "url": "https://m.thepaper.cn/newsDetail_forward_28946085",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜湘湖国家旅游度假区-城山广场",
+        "url": "https://www.amap.com/place/B023B0I022",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffftbppo",
+    "name": "古越亭",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "徒步"
+    ],
+    "district": "萧山区",
+    "stay": "10–15",
+    "see": "越王城山途中小亭",
+    "description": "沿石阶登到亭边，看看山势和林间小路。",
+    "why": "短暂停留后沿主路往越王祠。",
+    "coord": [
+      120.228415,
+      30.152068
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFFTBPPO",
+    "address": "湘湖路132号湘湖旅游度假区内",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "萧山发布（澎湃号）｜湘湖越王城山徒步线",
+        "url": "https://m.thepaper.cn/newsDetail_forward_28946085",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜古越亭",
+        "url": "https://www.amap.com/place/B0FFFTBPPO",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffft7y7l",
+    "name": "越王祠",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "吴越文化"
+    ],
+    "district": "萧山区",
+    "stay": "20–35",
+    "see": "城山上的越国故事",
+    "description": "在祠外看看地形和史迹介绍，沿开放步道往望湖亭。",
+    "why": "把洗马池和祠堂放在一起看，更容易理解城山得名。",
+    "coord": [
+      120.226438,
+      30.152933
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFFT7Y7L",
+    "address": "湘湖路132号湘湖旅游度假区内",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "萧山发布（澎湃号）｜湘湖越王城山徒步线",
+        "url": "https://m.thepaper.cn/newsDetail_forward_28946085",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜越王祠",
+        "url": "https://www.amap.com/place/B0FFFT7Y7L",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffjmeqqm",
+    "name": "湘湖望湖亭",
+    "category": "观景",
+    "tags": [
+      "观景",
+      "湖景"
+    ],
+    "district": "萧山区",
+    "stay": "15–25",
+    "see": "山间俯瞰湘湖",
+    "description": "从亭旁往湖区看，找找长堤和水面勾出的轮廓。",
+    "why": "看完按下山路牌回广场，雨后留意石阶。",
+    "coord": [
+      120.22882,
+      30.153476
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFJMEQQM",
+    "address": "风情大道2758号浙江湘湖旅游度假区内",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "萧山发布（澎湃号）｜湘湖越王城山徒步线",
+        "url": "https://m.thepaper.cn/newsDetail_forward_28946085",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜湘湖国家旅游度假区-望湖亭",
+        "url": "https://www.amap.com/place/B0FFJMEQQM",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-bza5qr00wp",
+    "name": "临平山绿道",
+    "category": "徒步",
+    "tags": [
+      "徒步",
+      "自然风景"
+    ],
+    "district": "临平区",
+    "stay": "30–60",
+    "see": "城区旁的林间步道",
+    "description": "从绿道标记附近的开放入口上山，按指示往东来阁。",
+    "why": "沿途可根据体力缩短行程，导航点位于步道上。",
+    "coord": [
+      120.28325,
+      30.413904
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "BZA5QR00WP",
+    "address": "临平区",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网旅游｜临平山登高步道",
+        "url": "https://travel.hangzhou.com.cn/lyzx/content/2026-11/25/content_9376657.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜临平山绿道",
+        "url": "https://hznews.hangzhou.com.cn/wghz/content/2025-09/15/content_9083360.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜临平山绿道",
+        "url": "https://www.amap.com/place/BZA5QR00WP",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffffak25",
+    "name": "临平公园东来阁",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "观景"
+    ],
+    "district": "临平区",
+    "stay": "15–30",
+    "see": "山上楼阁",
+    "description": "从阁外换几个方向看看楼阁与山林，再回到绿道。",
+    "why": "不登楼也能把这里当作途中休息点。",
+    "coord": [
+      120.287506,
+      30.419464
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFFFAK25",
+    "address": "临平公园内(东侧)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州网旅游｜临平山登高步道",
+        "url": "https://travel.hangzhou.com.cn/lyzx/content/2026-11/25/content_9376657.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜临平山绿道",
+        "url": "https://hznews.hangzhou.com.cn/wghz/content/2025-09/15/content_9083360.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜临平公园东来阁",
+        "url": "https://www.amap.com/place/B0FFFFAK25",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0hughqb42",
+    "name": "临平山绿道观景平台",
+    "category": "观景",
+    "tags": [
+      "观景",
+      "徒步"
+    ],
+    "district": "临平区",
+    "stay": "15–25",
+    "see": "高处看临平城区",
+    "description": "站在护栏内看山脚城区，天晴时试着辨认沿山路一带。",
+    "why": "下山前先看步道指示，预留回程时间。",
+    "coord": [
+      120.291175,
+      30.424733
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0HUGHQB42",
+    "address": "沿山路1-1号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州网旅游｜临平山登高步道",
+        "url": "https://travel.hangzhou.com.cn/lyzx/content/2026-11/25/content_9376657.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "杭州网｜临平山绿道",
+        "url": "https://hznews.hangzhou.com.cn/wghz/content/2025-09/15/content_9083360.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜临平山绿道观景平台",
+        "url": "https://www.amap.com/place/B0HUGHQB42",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffmdodde",
+    "name": "瓶窑陶艺活态展示馆",
+    "category": "博物馆",
+    "tags": [
+      "博物馆",
+      "陶瓷",
+      "工艺文化"
+    ],
+    "district": "余杭区",
+    "stay": "30–50",
+    "see": "瓶窑的制陶工艺",
+    "description": "从陶器的器形和表面纹理看起，留意不同的成形手法。",
+    "why": "想参加体验需先确认当天安排。",
+    "coord": [
+      119.966017,
+      30.392316
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFMDODDE",
+    "address": "瓶窑镇文旅街区展遗街11幢",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜瓶窑老街非遗馆群",
+        "url": "https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2020-06/07/content_7750573_2.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "极目新闻｜东苕溪畔的瓶窑老街与窑山",
+        "url": "https://www.ctdsb.net/c1716_202212/1596253.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜瓶窑陶艺活态展示馆",
+        "url": "https://www.amap.com/place/B0FFMDODDE",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffkwlwn1",
+    "name": "窑山公园",
+    "category": "公园",
+    "tags": [
+      "公园",
+      "观景"
+    ],
+    "district": "余杭区",
+    "stay": "30–50",
+    "see": "老街旁登高",
+    "description": "从老街转入公园步道，登高后回看镇区和东苕溪方向。",
+    "why": "比逛老街多走一段坡路，带长辈可省略。",
+    "coord": [
+      119.969473,
+      30.396725
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFKWLWN1",
+    "address": "大桥北路与华达路交叉口东南80米",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜瓶窑老街非遗馆群",
+        "url": "https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2020-06/07/content_7750573_2.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "极目新闻｜东苕溪畔的瓶窑老街与窑山",
+        "url": "https://www.ctdsb.net/c1716_202212/1596253.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜窑山公园",
+        "url": "https://www.amap.com/place/B0FFKWLWN1",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b07t0h",
+    "name": "东明山森林公园售票处",
+    "category": "徒步",
+    "tags": [
+      "徒步",
+      "竹林"
+    ],
+    "district": "余杭区",
+    "stay": "5–15",
+    "see": "安溪方向的入园点",
+    "description": "到山脚先确认当天开放步道、入园和下山时间。",
+    "why": "适合约在此处集合，再一起进山。",
+    "coord": [
+      120.005816,
+      30.42817
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B07T0H",
+    "address": "良渚街道安溪东明山路15号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "都市快报｜东明山森林公园和东明寺",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2024-04/19/content_8717865.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "潮新闻｜良渚文明探索步道",
+        "url": "https://tidenews.com.cn/news.html?id=3476279",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜东明山森林公园售票处",
+        "url": "https://www.amap.com/place/B023B07T0H",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b08pd5",
+    "name": "东明寺",
+    "category": "寺庙",
+    "tags": [
+      "寺庙",
+      "竹林"
+    ],
+    "district": "余杭区",
+    "stay": "20–40",
+    "see": "竹林里的古寺",
+    "description": "从园内步道上山，到了寺旁留意桂树和竹林。",
+    "why": "回程还要下坡，建议在这里歇脚再原路回。",
+    "coord": [
+      119.994608,
+      30.435384
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B08PD5",
+    "address": "良渚街道安溪东明山苑1号东明山森林公园",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "都市快报｜东明山森林公园和东明寺",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2024-04/19/content_8717865.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "潮新闻｜良渚文明探索步道",
+        "url": "https://tidenews.com.cn/news.html?id=3476279",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜东明寺",
+        "url": "https://www.amap.com/place/B023B08PD5",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-bv11280856",
+    "name": "农林大学地铁站",
+    "category": "交通接驳",
+    "tags": [
+      "交通接驳",
+      "地铁站"
+    ],
+    "district": "临安区",
+    "stay": "5–10",
+    "see": "16 号线到青山湖西端",
+    "description": "出站后沿市政道路往望湖公园方向走。",
+    "why": "适合从临安城区一侧进入绿道。",
+    "coord": [
+      119.738327,
+      30.244551
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "BV11280856",
+    "address": "16号线",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 2,
+    "sources": [
+      {
+        "label": "杭州日报｜青山湖绿道入口与接驳",
+        "url": "https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2020-05/28/content_7743604.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "浙江在线｜从农林大学站出发走青山湖",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/202004/t20200430_11925687.shtml",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜农林大学(地铁站)",
+        "url": "https://www.amap.com/place/BV11280856",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fff3z0td",
+    "name": "临安望湖公园",
+    "category": "公园",
+    "tags": [
+      "公园",
+      "湖景"
+    ],
+    "district": "临安区",
+    "stay": "30–50",
+    "see": "青山湖西端入口",
+    "description": "从公园走近湖面，再看绿道指示决定继续走多远。",
+    "why": "只走短线时，在公园里看完湖就能折返。",
+    "coord": [
+      119.74091,
+      30.230003
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFF3Z0TD",
+    "address": "望湖路8号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州日报｜青山湖绿道入口与接驳",
+        "url": "https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2020-05/28/content_7743604.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "浙江在线｜从农林大学站出发走青山湖",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/202004/t20200430_11925687.shtml",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜望湖公园",
+        "url": "https://www.amap.com/place/B0FFF3Z0TD",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0huva0mti",
+    "name": "青山湖绿道驿站",
+    "category": "湖岸",
+    "tags": [
+      "湖岸",
+      "徒步"
+    ],
+    "district": "临安区",
+    "stay": "10–20",
+    "see": "湖边休息点",
+    "description": "沿开放绿道走到驿站附近，坐下来看看远山和湖湾。",
+    "why": "可在这里掉头，补给和卫生间开放情况以现场为准。",
+    "coord": [
+      119.747325,
+      30.233975
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0HUVA0MTI",
+    "address": "青山湖绿道",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "杭州日报｜青山湖绿道入口与接驳",
+        "url": "https://hznews.hangzhou.com.cn/xinzheng/quxian/content/2020-05/28/content_7743604.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "浙江在线｜从农林大学站出发走青山湖",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/202004/t20200430_11925687.shtml",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜青山湖绿道驿站",
+        "url": "https://www.amap.com/place/B0HUVA0MTI",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b08dwk",
+    "name": "西天目山禅源寺",
+    "category": "寺庙",
+    "tags": [
+      "寺庙",
+      "徒步"
+    ],
+    "district": "临安区",
+    "stay": "20–40",
+    "see": "西天目山山脚古寺",
+    "description": "上山前先看寺外古树和山道指示，确认步行入口。",
+    "why": "从这里起步需留出连续爬升的体力。",
+    "coord": [
+      119.447646,
+      30.321248
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B08DWK",
+    "address": "西天目乡天目山自然保护区(东南角)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "HiChinaGuide｜从禅源寺上开山老殿",
+        "url": "https://www.hichinaguide.com/zh/hangzhou/tianmu-big-trees-hike/",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜西天目山柳杉群落",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6221295.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "潮新闻｜临安西天目山的大树王国",
+        "url": "https://tidenews.com.cn/tmh_news.html?id=68fd8747aa1c530001c9012f",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜临安区西天目山禅源寺",
+        "url": "https://www.amap.com/place/B023B08DWK",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fff0e2mr",
+    "name": "西天目山三里亭",
+    "category": "徒步",
+    "tags": [
+      "徒步",
+      "自然风景"
+    ],
+    "district": "临安区",
+    "stay": "10–20",
+    "see": "上山途中的歇脚亭",
+    "description": "沿登山道走到亭边，补水并检查剩余时间。",
+    "why": "这段已在爬坡，体力不足应尽早回头。",
+    "coord": [
+      119.442246,
+      30.331922
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFF0E2MR",
+    "address": "天目山镇天目山村天目山风景区内",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "HiChinaGuide｜从禅源寺上开山老殿",
+        "url": "https://www.hichinaguide.com/zh/hangzhou/tianmu-big-trees-hike/",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜西天目山柳杉群落",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6221295.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "潮新闻｜临安西天目山的大树王国",
+        "url": "https://tidenews.com.cn/tmh_news.html?id=68fd8747aa1c530001c9012f",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜三里亭",
+        "url": "https://www.amap.com/place/B0FFF0E2MR",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b09m3u",
+    "name": "大树王景区",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步"
+    ],
+    "district": "临安区",
+    "stay": "45–75",
+    "see": "西天目山的高大柳杉",
+    "description": "进入大树王景区后沿开放栈道看树干和树冠，留意树种标识。",
+    "why": "地图标记是景区位置，找古树请跟现场指引。",
+    "coord": [
+      119.43906,
+      30.338333
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B09M3U",
+    "address": "天目山镇天目山村天目山风景区内",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "HiChinaGuide｜从禅源寺上开山老殿",
+        "url": "https://www.hichinaguide.com/zh/hangzhou/tianmu-big-trees-hike/",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜西天目山柳杉群落",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6221295.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "潮新闻｜临安西天目山的大树王国",
+        "url": "https://tidenews.com.cn/tmh_news.html?id=68fd8747aa1c530001c9012f",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜大树王景区",
+        "url": "https://www.amap.com/place/B023B09M3U",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fff352n0",
+    "name": "开山老殿",
+    "category": "古迹",
+    "tags": [
+      "古迹",
+      "徒步"
+    ],
+    "district": "临安区",
+    "stay": "15–30",
+    "see": "山上的老殿与林木",
+    "description": "在老殿附近稍作休息，再按景区指引往下山乘车点或步道。",
+    "why": "提前核对返程班车，天黑前下山。",
+    "coord": [
+      119.438931,
+      30.339685
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFF352N0",
+    "address": "天目山镇天目山景区",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "HiChinaGuide｜从禅源寺上开山老殿",
+        "url": "https://www.hichinaguide.com/zh/hangzhou/tianmu-big-trees-hike/",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "韵味杭州｜西天目山柳杉群落",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6221295.htm",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "潮新闻｜临安西天目山的大树王国",
+        "url": "https://tidenews.com.cn/tmh_news.html?id=68fd8747aa1c530001c9012f",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜开山老殿",
+        "url": "https://www.amap.com/place/B0FFF352N0",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b14r56",
+    "name": "千岛湖广场",
+    "category": "城市空间",
+    "tags": [
+      "城市空间",
+      "千岛湖"
+    ],
+    "district": "淳安县",
+    "stay": "15–25",
+    "see": "千岛湖镇老城起点",
+    "description": "在广场集合，沿街往骑龙巷找入口。",
+    "why": "从镇里出发，不用先去游船码头。",
+    "coord": [
+      119.052235,
+      29.602227
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B14R56",
+    "address": "新安南路2-66号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "人民网｜千岛湖镇和淳杨线绿道",
+        "url": "https://unn.people.com.cn/n1/2020/1119/c420625-31937132.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "千岛湖新闻网｜城区游览与骑龙巷",
+        "url": "https://www.qdhnews.com.cn/content/content_8987770.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜千岛湖广场",
+        "url": "https://www.amap.com/place/B023B14R56",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffkscplp",
+    "name": "骑龙巷",
+    "category": "历史街区",
+    "tags": [
+      "历史街区",
+      "餐饮"
+    ],
+    "district": "淳安县",
+    "stay": "40–70",
+    "see": "山城台阶和街边小吃",
+    "description": "沿着高低错落的巷子走一段，挑一两家小店歇脚。",
+    "why": "台阶较多，带推车可改走外围街道。",
+    "coord": [
+      119.044615,
+      29.603547
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFKSCPLP",
+    "address": "排岭南路鱼味馆总店旁",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "人民网｜千岛湖镇和淳杨线绿道",
+        "url": "https://unn.people.com.cn/n1/2020/1119/c420625-31937132.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "千岛湖新闻网｜城区游览与骑龙巷",
+        "url": "https://www.qdhnews.com.cn/content/content_8987770.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜骑龙巷",
+        "url": "https://www.amap.com/place/B0FFKSCPLP",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b19zd4",
+    "name": "千岛湖湖滨公园",
+    "category": "公园",
+    "tags": [
+      "公园",
+      "湖岸"
+    ],
+    "district": "淳安县",
+    "stay": "30–60",
+    "see": "县城里的湖景",
+    "description": "沿湖滨公园散步，在岸边回看层叠的山城建筑。",
+    "why": "适合傍晚到达，吃完小吃在湖边坐一会儿。",
+    "coord": [
+      119.044161,
+      29.613023
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B19ZD4",
+    "address": "阳光路31号麦当劳附近",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "人民网｜千岛湖镇和淳杨线绿道",
+        "url": "https://unn.people.com.cn/n1/2020/1119/c420625-31937132.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "千岛湖新闻网｜城区游览与骑龙巷",
+        "url": "https://www.qdhnews.com.cn/content/content_8987770.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜千岛湖风景区-湖滨公园",
+        "url": "https://www.amap.com/place/B023B19ZD4",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0i6nucmwv",
+    "name": "千岛湖慢生活广场驿站",
+    "category": "湖岸",
+    "tags": [
+      "湖岸",
+      "千岛湖"
+    ],
+    "district": "淳安县",
+    "stay": "15–25",
+    "see": "淳杨绿道沿线驿站",
+    "description": "从港口路一带的驿站出发，往中心湖区码头方向走。",
+    "why": "想走短一点可以直接从码头开始。",
+    "coord": [
+      119.008338,
+      29.586858
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0I6NUCMWV",
+    "address": "千岛湖镇港口路158号",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 3,
+    "sources": [
+      {
+        "label": "人民网｜千岛湖镇和淳杨线绿道",
+        "url": "https://unn.people.com.cn/n1/2020/1119/c420625-31937132.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "千岛湖新闻网｜城区游览与骑龙巷",
+        "url": "https://www.qdhnews.com.cn/content/content_8987770.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜千岛湖慢生活广场驿站",
+        "url": "https://www.amap.com/place/B0I6NUCMWV",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fff6vhsk",
+    "name": "千岛湖中心湖区旅游码头",
+    "category": "码头",
+    "tags": [
+      "码头",
+      "湖景"
+    ],
+    "district": "淳安县",
+    "stay": "20–40",
+    "see": "岸上看游船进出",
+    "description": "沿公共区域走到码头外围，看游船和远处岛屿。",
+    "why": "留在岸上散步即可，登船另查班次。",
+    "coord": [
+      119.01301,
+      29.594953
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFF6VHSK",
+    "address": "千岛湖镇千岛湖风景区(西北角)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "人民网｜千岛湖镇和淳杨线绿道",
+        "url": "https://unn.people.com.cn/n1/2020/1119/c420625-31937132.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "千岛湖新闻网｜城区游览与骑龙巷",
+        "url": "https://www.qdhnews.com.cn/content/content_8987770.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜千岛湖中心湖区旅游码头",
+        "url": "https://www.amap.com/place/B0FFF6VHSK",
+        "checked_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffhuksxb",
+    "name": "千岛湖鱼街",
+    "category": "商业街",
+    "tags": [
+      "商业街",
+      "餐饮"
+    ],
+    "district": "淳安县",
+    "stay": "45–75",
+    "see": "南景路的鱼味餐馆",
+    "description": "走到南景路看菜单，按人数选菜，点鱼前问清计价单位。",
+    "why": "在这里用餐收尾，离开前约好路边接车点。",
+    "coord": [
+      119.027548,
+      29.599477
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFHUKSXB",
+    "address": "千岛湖镇南景路436号(千岛湖旅游度假区)",
+    "checkedAt": "2026-12-24",
+    "coordinateCheckedAt": "2026-12-24",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "人民网｜千岛湖镇和淳杨线绿道",
+        "url": "https://unn.people.com.cn/n1/2020/1119/c420625-31937132.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "千岛湖新闻网｜城区游览与骑龙巷",
+        "url": "https://www.qdhnews.com.cn/content/content_8987770.html",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "label": "高德地图｜千岛湖鱼街",
+        "url": "https://www.amap.com/place/B0FFHUKSXB",
+        "checked_at": "2026-12-24"
+      }
+    ]
   }
 ]

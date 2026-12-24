@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 42" fill="none" stroke="none">
+  <defs>
+    <linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#fce3bc"/><stop offset="1" stop-color="#fff9ec"/></linearGradient>
+    <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#d4ebe8"/><stop offset="1" stop-color="#fdf9e8"/></linearGradient>
+    <g id="hills">
+      <path fill="#9ebeb5" d="M0 16l10-4 13 6 11-3 13 5 21-10 16 5v18H0Z"/>
+      <path fill="#568e87" d="M0 14q9-1 30 9l13 3 19-8 8 1 14-5v15H0Z"/>
+    </g>
+    <g id="water">
+      <path fill="#aad1cc" d="M0 27h84v15H0z"/>
+      <path stroke="#fff9ed" stroke-width="1" d="M0 31h26m14 0h9m17 1h16M30 35h27M3 39h14m38-1h18"/>
+      <path stroke="#73aaa4" d="M8 33h13m3 4h9m20-8h14M48 40h13"/>
+    </g>
+    <g id="tree" fill="#205954"><path d="M-1 0v-17h2V0zM0-22l-5 10h2l-4 7H7l-4-7h2Z"/></g>
+    <g id="home">
+      <path fill="#fff7e5" d="M0 0h14v10H0z"/>
+      <path fill="#224e50" d="M-3 1L1-4h11l5 5zM2 3h3v3H2zm6 0h4v7H8z"/>
+    </g>
+    <g id="birds" stroke="#325c5b" stroke-width="1" stroke-linecap="round"><path d="M0 0l3 1 2-2M8 3l2 1 2-2"/></g>
+    <g id="boat" fill="#2b5353"><path d="M0 0h15l-4 3H4ZM4 0q4-6 8 0Z"/><path stroke="#2b5353" d="M4-1l-7 4"/></g>
+    <g id="roof"><path fill="#214e4e" d="M-9 0Q-4 0 0-4 4 0 9 0L5 2v4H-5V2z"/><path stroke="#f5c688" stroke-width="1.3" d="M-3 2v3m3-3v3m3-3v3"/></g>
+  </defs>
+  <symbol id="pagoda" viewBox="0 0 84 42" stroke="none">
+    <path fill="url(#dawn)" d="M0 0h84v42H0z"/><circle cx="30" cy="14" r="8" fill="#f39559"/>
+    <use href="#hills"/><use href="#water"/>
+    <path fill="#254f4a" d="M25 28l18-4 8-4 9 1 11-3 13 5v5z"/>
+    <path stroke="#214e4e" d="M56 2v10"/>
+    <use href="#roof" transform="translate(56 8) scale(.65)"/><use href="#roof" transform="translate(56 12) scale(.8)"/>
+    <use href="#roof" transform="translate(56 17)"/><use href="#roof" transform="translate(56 22) scale(1.17)"/>
+    <use href="#birds" x="9" y="6"/><use href="#boat" x="16" y="34"/>
+  </symbol>
+  <symbol id="tea" viewBox="0 0 84 42" stroke="none">
+    <path fill="url(#mist)" d="M0 0h84v42H0z"/><circle fill="#ffcd84" cx="54" cy="10" r="6"/>
+    <use href="#hills"/><path fill="#bdd388" d="M0 19q33 1 84 18v5H0"/>
+    <path fill="#457953" d="M0 33Q55 12 84 22v20H0z"/>
+    <path fill="none" stroke="#c1d783" stroke-width="2.5" d="M0 38q42-17 84-14M19 43Q48 28 84 28M40 43q22-10 44-10M60 43q14-5 24-4"/>
+    <use href="#tree" x="16" y="26"/><use href="#tree" transform="translate(24 25) scale(.65)"/><use href="#birds" x="34" y="6"/>
+  </symbol>
+  <symbol id="bridge" viewBox="0 0 84 42" stroke="none">
+    <path fill="url(#mist)" d="M0 0h84v42H0z"/><use href="#hills"/><use href="#water"/>
+    <use href="#home" x="3" y="15"/><use href="#home" x="68" y="13"/>
+    <path fill="#29555a" d="M0 24Q41-2 84 24v6H57a15 13 0 0 0-30 0H0Z"/>
+    <path stroke="#486c66" fill="none" d="M0 21Q41-5 84 21M15 13v6m9-9v5m9-8v6m9-6v5m9-5v6m9-3v5m9-2v6"/>
+    <use href="#boat" x="42" y="33"/><use href="#birds" x="14" y="5"/>
+  </symbol>
+  <symbol id="museum" viewBox="0 0 84 42" stroke="none">
+    <path fill="url(#dawn)" d="M0 0h84v42H0z"/><circle fill="#e7a159" cx="21" cy="13" r="7"/>
+    <use href="#hills"/><use href="#water"/>
+    <path fill="#9e6747" d="M10 16h62v16H10z"/><path fill="#543e35" d="M23 19h44v13H23z"/>
+    <path stroke="#d9a878" stroke-width="2" d="M25 17v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15"/>
+    <path fill="#234c50" d="M3 18L78 6l-1 5-11 8H3Z"/><path fill="#fff7e5" d="M6 32h73v2H6z"/>
+    <use href="#birds" x="32" y="5"/>
+  </symbol>
+  <symbol id="village" viewBox="0 0 84 42" stroke="none">
+    <path fill="url(#mist)" d="M0 0h84v42H0z"/><use href="#hills"/><use href="#water"/>
+    <use href="#home" x="4" y="16"/><use href="#home" transform="translate(23 13) scale(1.5)"/><use href="#home" x="48" y="18"/>
+    <use href="#home" transform="translate(65 15) scale(1.3)"/>
+    <path fill="#72543a" d="M0 28h64v2H0zm60 3h24v2H60z"/>
+    <path fill="#d86b42" d="M21 16h3v5h-3zm22 0h3v5h-3z"/>
+    <use href="#birds" x="47" y="6"/><use href="#boat" x="19" y="34"/>
+  </symbol>
+  <symbol id="skyline" viewBox="0 0 84 42" stroke="none">
+    <path fill="url(#dawn)" d="M0 0h84v42H0z"/><circle fill="#f2985b" cx="57" cy="14" r="8"/>
+    <path fill="#73969f" d="M0 32V18h8v6h5V8h4v16h7V12h6v8h8V8h4v13h5v-4h8v6h12V11h8v10h9v11z"/>
+    <use href="#water"/><path fill="#265267" d="M0 29V23h16V12l6-4v14h5V5h7v19h4v-9h8v9h14V13l5 2v7h7V8l6 3v12h6v6z"/>
+    <path stroke="#ffd699" d="M18 15v5m2-5v5m9-11v11m3-11v11m9-3v4m3-4v4m30-8v7m2-7v7"/>
+    <circle cx="52" cy="24" r="5" fill="#f6be65"/><path stroke="#f9db99" stroke-width="2" d="M19 30v5m12-4v9m20-10v6m24-4v6"/>
+  </symbol>
+  <symbol id="forest" viewBox="0 0 84 42" stroke="none">
+    <path fill="url(#mist)" d="M0 0h84v42H0z"/><circle cx="49" cy="12" r="7" fill="#ffcb87"/>
+    <path fill="#83aea4" d="M0 23L17 5l13 13 6-4 9 9L65 7l19 17v18H0z"/>
+    <path fill="#487d70" d="M0 15Q32 35 84 18v24H0Z"/>
+    <path fill="#b7cb91" d="M0 37Q33 23 84 32v10H0Z"/>
+    <use href="#tree" transform="translate(13 38) scale(1.55)"/><use href="#tree" x="26" y="36"/>
+    <use href="#tree" transform="translate(70 37) scale(1.3)"/><use href="#tree" x="80" y="41"/>
+    <path fill="#f6e0ae" d="M30 42q34-12 13-14 28 2-2 14Z"/>
+  </symbol>
+  <symbol id="lake" viewBox="0 0 84 42" stroke="none">
+    <path fill="url(#mist)" d="M0 0h84v42H0z"/><circle cx="22" cy="11" r="6" fill="#ffc578"/>
+    <use href="#hills"/><use href="#water"/><use href="#birds" x="31" y="6"/>
+    <path fill="#fdf8e6" d="M54 9v20H42Zm2 6v14h8z"/><path fill="#8d4b32" d="M40 30h26l-6 4H44z"/>
+    <path fill="#eed59d" d="M0 31Q5 37 56 42H0Z"/>
+  </symbol>
+</svg>
