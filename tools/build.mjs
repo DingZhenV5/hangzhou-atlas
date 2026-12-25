@@ -8,7 +8,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist');
 const site = path.join(root, 'site');
 const data = path.join(root, 'data');
-const names = ['index.html', 'styles.css', 'explore.js', 'walking.js', 'outings.js', 'app.js', 'westlake.svg', 'scenery.svg', 'user-state.js', 'runtime-config.js', 'logo.png', 'vendor'];
+const names = ['index.html', 'styles.css', 'explore.js', 'walking.js', 'amap-trip.js', 'outings.js', 'app.js', 'westlake.svg', 'scenery.svg', 'user-state.js', 'runtime-config.js', 'logo.png', 'vendor'];
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 for (const name of names) await cp(path.join(site, name), path.join(out, name), { recursive: true });

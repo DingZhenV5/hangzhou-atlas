@@ -155,6 +155,7 @@ const Outings = (() => {
       ${Explore.scenes.slice(0,3).map(([id])=>`<button class="starter" type="button" data-route-link="${id}">${html(state.routes.find(r=>r.id===id).name)} ›</button>`).join('')}</div>` : '';
     return `<div class="detail-inner outings">
       <h2>我的行程</h2><p class="outing-sub">${summary}</p>
+      ${AmapTrip.controls(list, $('#detail .outings [data-amap-mode]')?.value)}
       ${nav}
       <div class="trip-tools">
         ${list.length>=3?`<button type="button" data-trip-op="sort" title="固定首站，尝试缩短直线总距离">按距离排</button>`:''}

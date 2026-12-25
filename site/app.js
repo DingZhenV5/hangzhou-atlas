@@ -561,7 +561,9 @@ function renderRouteDetail(route) {
   const ratingText = route.amapRatingSummary?.count > 0 ? `${html(route.amapRatingSummary.average)}/5 · ${route.amapRatingSummary.count} 个地点` : '暂无可用评分';
   $('#detail-content').innerHTML = `<div class="detail-inner">
     <div class="detail-overline">${html(route.type)} · ${html(route.region)} · NO. ${String(route.order).padStart(2, '0')}</div>
-    <h2>${html(route.name)}</h2><p class="detail-description">${html(route.summary)}</p>${renderMarkActions('route', route.id, true)}
+    <h2>${html(route.name)}</h2>
+    ${AmapTrip.controls(route.stops.map(id=>places.get(id)))}
+    <p class="detail-description">${html(route.summary)}</p>${renderMarkActions('route', route.id, true)}
     <div class="plan-heading"><b>${html(route.duration)} · ${route.stops.length} 站</b><button type="button" id="copy-plan">复制行程</button></div>
     <nav class="itinerary" aria-label="按顺序查看各站">${itinerary}</nav>
     <div class="walk-summary"><b>${html(planSummary(route,walk))}</b>
@@ -796,6 +798,7 @@ function setupExplore() {
 
 
 function setupEvents() {
+  AmapTrip.bind($('#detail'));
   setupExplore();
   $('#view-play').addEventListener('click', () => setView('play'));
   $('#view-food').addEventListener('click', () => setView('food'));

@@ -501,6 +501,16 @@
 .stop-list small.onward{display:block;color:#28644e;margin:9px 0}
 .app-toast{max-width:calc(100vw - 32px);width:max-content}
 .outing-open .map-legend{display:none}
+
+.amap-trip{margin:10px 0 14px}
+.amap-launch{display:flex;gap:8px}
+.amap-launch select,.amap-launch a{border-radius:11px;min-height:45px;font-size:15px;font-weight:600}
+.amap-launch select{border:1px solid #bbd7cd;padding:0 10px;background:white;color:var(--lake)}
+.amap-launch a{display:flex;align-items:center;justify-content:center;flex:1;text-decoration:none;background:var(--lake);color:#fff}
+.amap-launch a:active{background:#0b4b44}
+.amap-trip p,.amap-backup,.amap-note{margin:6px 0 0;font-size:12px;line-height:1.6;color:#506761}
+.amap-backup{margin-top:0}
+.amap-backup a{display:inline-block;color:var(--lake);padding:3px 4px;font-weight:600;text-underline-offset:3px}
 .outing-open .map-bottom{justify-content:flex-end}
 
 /* Weekend guide: masthead, compact navigation and route previews. */
