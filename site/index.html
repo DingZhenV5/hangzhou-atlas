@@ -48,7 +48,7 @@
           <select id="rail-after" aria-label="最早出发时间"><option value="00:00">早上出发</option><option value="07:00">7点后出发</option><option value="08:00">8点后出发</option><option value="09:00">9点后出发</option><option value="10:00">10点后出发</option></select>
           <select id="rail-before" aria-label="最晚回杭时间"><option value="23:59">晚上回杭</option><option value="19:00">19点前到</option><option value="20:00">20点前到</option><option value="21:00">21点前到</option><option value="22:00">22点前到</option></select>
         </div>
-        <small>去返各限单程 · <span id="rail-date"></span> 直达样本，非实时</small>
+        <div class="rail-pace"><label><input type="checkbox" id="rail-slow" checked>休闲游</label><small><span id="rail-date"></span> 直达样本，非实时</small></div>
         <small id="rail-range"></small>
       </section>
       <div class="browse-controls">
@@ -211,6 +211,7 @@
         </div>
         <small id="wk-live" hidden></small>
         <div id="wk-scope" class="wk-pills" aria-label="出行范围"></div>
+        <button id="wk-easy" type="button" aria-pressed="false"><b>轻松住一晚</b><span>单程 1h 内 · 早 8:30 后走 · 19:30 前回</span></button>
         <div id="wk-mood" class="wk-pills" aria-label="周末偏好"></div>
         <details id="wk-extra">
           <summary>出发地与交通偏好</summary>
@@ -227,7 +228,7 @@
           <p id="wk-estimates"></p>
           <p>本地按起终点直线距离、出行方式和换乘余量粗估，不含实时路况。火车按两端各一次家站接驳估算，当天往返每趟最多 1 小时，纯玩至少 5 小时。</p>
         </details>
-        <div class="wk-checks"><label><input name="wanted" type="checkbox">只看想去</label><label><input type="checkbox" data-hide-visited>隐藏去过</label><button type="button" id="wk-reset">重置</button></div>
+        <div class="wk-checks"><label><input name="slow" type="checkbox">休闲游</label><label><input name="wanted" type="checkbox">只看想去</label><label><input type="checkbox" data-hide-visited>隐藏去过</label><button type="button" id="wk-reset">重置</button></div>
       </form>
       <main id="wk-main">
         <input type="search" id="wk-search" aria-label="搜索周末方案" placeholder="搜地名、景点、餐馆或小吃" maxlength="60">

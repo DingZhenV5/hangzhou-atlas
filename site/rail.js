@@ -8,10 +8,11 @@ const Rail = (() => {
   const minutes = time => Number(time.slice(0,2))*60 + Number(time.slice(3));
   const duration = n => n < 60 ? n+' 分' : Math.floor(n/60)+' 时'+(n%60?' '+n%60+' 分':'');
   const formatTime = n => [Math.floor(n/60),n%60].map(v=>String(v).padStart(2,'0')).join(':');
-  const itinerary = (c,days) => days===3 && c.threeDayOrder ? c.threeDayOrder.map(i=>c.days[i]) : c.days.slice(0,days);
-  const uniqueStops = (city,days) => [...new Set(itinerary(city,days).flatMap(d=>d.stops))];
+  const itinerary = (c,days,slow=false) => slow && days===2 && c.weekend ? c.weekend.days :
+    days===3 && c.threeDayOrder ? c.threeDayOrder.map(i=>c.days[i]) : c.days.slice(0,days);
+  const uniqueStops = (city,days,slow=false) => [...new Set(itinerary(city,days,slow).flatMap(d=>d.stops))];
   // Planning estimates in minutes. A visit is time at the sights, excluding meals and connections.
-  function budget(plan,a,b,home=30,backHome=home){
+  function budget(plan,a,b,home=30,backHome=home,slow=false){
     const daytrip=plan.length===1;
     const depart=minutes(a.start)-home-30, arrive=minutes(b.end)+backHome;
     const train=a.min+b.min;
@@ -23,9 +24,9 @@ const Rail = (() => {
       const first=i===0,last=i===plan.length-1;
       const access=p.accessMin??45, between=p.betweenMin??0, play=p.hours*60;
       const end=last?minutes(b.start):1290;
-      const exit=last?(p.transferHours||1)*60:30;
+      const exit=last?(p.transferHours||1)*60:(p.toStayMin??30);
       const latestStart=end-access-between-play-exit-60-30;
-      const start=first?minutes(a.end):Math.min(access>=90?420:480,Math.floor(latestStart/15)*15);
+      const start=first?minutes(a.end):Math.min(slow?540:access>=90?420:480,Math.floor(latestStart/15)*15);
       if(!first && start<420)return null;
       const meals=daytrip?90:!last && start<750?90:60;
       const local=access+between+exit;
@@ -42,12 +43,67 @@ const Rail = (() => {
       train+Math.max(0,420-depart)+Math.max(0,arrive-1290)*1.5;
     return {daily,depart,arrive,home,backHome,play,transit,train,score};
   }
-  function options(cities, {days,limit,station,after,before,query,home=30,stationTimes,earliest=0,latest=1440,chosen=null}) {
+  // A feasible connection alone does not make the destination a good weekend choice.
+  function pace(c,{a,b,cost}){
+    const days=cost.daily.length, ride=Math.max(a.min,b.min);
+    const first=cost.daily[0],last=cost.daily.at(-1);
+    const transfer=cost.daily.reduce((sum,d)=>sum+d.local,0);
+    const early=cost.depart<480||last.start<510, late=cost.arrive>1200;
+    const extra=c.days[2],included=new Set(c.weekend?.days.flatMap(d=>d.stops));
+    const extraIndex=c.weekend?c.days.flatMap(d=>d.stops).find(j=>!included.has(j)):extra?.stops[0];
+    const extraStop=c.stops[extraIndex]?.name;
+    // Use the destination's typical short connection and content, not one selected train.
+    const nearRide=Math.max(...[c.go,c.back].map(dir=>Math.min(...dir.trips.map(t=>t.min))));
+    const spread=c.days.slice(0,2).some(d=>d.accessMin+d.betweenMin>=100||d.hours>=5.5);
+    const needsDay=c.minDays===3||nearRide>150||(!c.weekend&&(spread||nearRide>120||nearRide>=90&&extra?.hours>=3));
+    const tight=cost.transit>cost.play+60||early||late||last.spare<45;
+    const ideal=days===2&&c.weekend&&ride<=75&&!tight&&transfer<=300&&!needsDay;
+    const long=nearRide>240;
+    let label,why;
+    if(days===1){
+      label='可当天回 · 更宜住一晚';
+      why='当天在外约 '+duration(cost.arrive-cost.depart)+'。'+(c.weekend?.why||'住一晚能把两天的游览分开，减少当天赶路。');
+    }else if(days===2){
+      if(long||needsDay){
+        label=long?'留给长假':'更适合三天';
+        why=(nearRide>120?'单程超过两小时，往返会占掉两个半天。':spread?'前两天有跨区接驳或长时间参观。':'前两天已安排 '+(c.days[0].hours+c.days[1].hours)+' 小时游玩。')+
+          '多一天可以单独逛'+extraStop+'。';
+      }else{
+        label=ideal?'周末住一晚':tight?'两天稍赶':'适合两天';
+        why=c.weekend?.why||('第二天留给'+c.stops[c.days[1].stops[0]].name+'，分两天走更从容。');
+      }
+    }else{
+      label=long?'留给长假':needsDay?'适合三天':'两天也够';
+      why=long?'单程超过四小时，建议再多留一天，避免首尾两天都在赶路。':
+        needsDay?'把完整一天留给'+c.stops[itinerary(c,3)[1].stops[0]].name+'，首尾两天留出往返时间。':
+        '两天已能逛到主要看点。想专程去'+extraStop+'，再加一天。';
+    }
+    const penalties=[cost.depart<480?'首日要早起':'',days>1&&last.start<510?'返程日要早起':'',late?'晚八点后到家':'',
+      cost.transit>cost.play+60?'赶路时间较长':'',last.spare<45?'返程余量偏少':''].filter(Boolean);
+    const tier=days===1?0:long?4:days===2?needsDay?3:ideal?0:tight?2:1:needsDay?(tight?1:0):2;
+    const rank=tier*1000+cost.transit+Math.max(0,ride-60)*1.5+Math.max(0,480-cost.depart)*2+
+      Math.max(0,cost.arrive-1170)+Math.max(0,540-last.start)+Math.max(0,60-last.spare);
+    return {label,why,rank,tier,ride,ideal:!!ideal,penalties};
+  }
+  function easyPair(a,b,cost){
+    const last=cost.daily[1];
+    return cost.daily.length===2&&Math.max(a.min,b.min)<=60&&cost.depart>=510&&cost.arrive<=1170&&
+      last.start>=540&&last.spare>=45&&cost.transit<=cost.play+60&&cost.daily[0].end-cost.daily[0].spare+30<=1170;
+  }
+  function overnight(c){
+    if(!c?.slow||c.plan.length!==2||!c.weekend?.stay)return null;
+    const {area,anchor,tip}=c.weekend.stay;
+    const [sat,sun]=c.cost.daily;
+    return {area,tip,point:anchor==null?null:c.stops[anchor],
+      checkIn:formatTime(sat.end-sat.spare+30),start:formatTime(sun.start),leave:formatTime(sun.end-sun.exit)};
+  }
+  function options(cities, {days,limit,station,after,before,query,home=30,stationTimes,earliest=0,latest=1440,chosen=null,slow=false,easy=false}) {
     const found=[];
     for(const c of cities) {
       if(days<c.minDays) continue;
-      const plan=itinerary(c,days);
-      const points=uniqueStops(c,days).map(i=>c.stops[i]);
+      if(easy&&(!c.weekend||days!==2||!slow))continue;
+      const plan=itinerary(c,days,slow);
+      const points=uniqueStops(c,days,slow).map(i=>c.stops[i]);
       const themes=[c.culture,c.nature].filter(Boolean).flatMap(t=>[c.stops[t.index].name,t.text]);
       if(![c.name,c.station,c.area,c.reason,c.foods,...themes,...plan.map(d=>d.text),...points.map(p=>p.name)].join(' ').includes(query.trim())) continue;
       const valid=t=>limit===0 || t.min<=limit;
@@ -56,12 +112,20 @@ const Rail = (() => {
       const reserve=plan.at(-1).transferHours||1;
       const pairs=[];
       for(const a of go) for(const b of back) {
-        const cost=budget(plan,a,b,stationTimes?.[a.fromStation]??home,stationTimes?.[b.toStation]??home);
+        const cost=budget(plan,a,b,stationTimes?.[a.fromStation]??home,stationTimes?.[b.toStation]??home,slow);
         if(!cost || cost.depart<earliest || cost.arrive>latest)continue;
+        if(easy&&!easyPair(a,b,cost))continue;
         // Leaving a museum until mid-afternoon makes timed entry and the rest of the day fragile.
         const reach=cost.daily[0].start+cost.daily[0].access;
         if(/博物|美术馆|科技馆/.test(points[0]?.name))cost.score+=Math.max(0,reach-780);
         if(days>1)cost.score+=Math.max(0,reach-720)*0.25+cost.home+cost.backHome;
+        if(slow&&days>1){
+          const last=cost.daily.at(-1),first=cost.daily[0];
+          cost.score+=Math.max(0,510-cost.depart)*2+Math.abs(cost.depart-540)*.35+
+            Math.max(0,cost.arrive-1170)*2+Math.abs(cost.arrive-1080)*.35+
+            Math.max(0,540-last.start)*2+Math.max(0,60-last.spare)+Math.max(0,last.spare-150)*.45+
+            Math.max(0,first.end-first.spare-1140)*.8+(a.fromStation!==b.toStation?20:0);
+        }
         pairs.push({a,b,cost});
       }
       pairs.sort((x,y)=>x.cost.score-y.cost.score);
@@ -73,9 +137,9 @@ const Rail = (() => {
       if(!pairs.length || (limit===0 && pairs.some(({a,b})=>Math.max(a.min,b.min)<=240)))continue;
       const leaveBy=formatTime(minutes(pairs[0].b.start)-reserve*60);
       const returnTip='返程当天建议 '+leaveBy+' 前动身去'+c.station+'站，预留约 '+reserve+' 小时接驳和进站，按实际路况提前。';
-      found.push({...c,plan,points,pairs,...pairs[0],returnTip,stationTimes});
+      found.push({...c,plan,points,pairs,...pairs[0],returnTip,stationTimes,slow,pace:pace(c,pairs[0])});
     }
-    return found.sort((x,y)=>x.a.min-y.a.min||x.b.min-y.b.min);
+    return found.sort((x,y)=>(slow?x.pace.rank-y.pace.rank:0)||x.a.min-y.a.min||x.b.min-y.b.min);
   }
   function reach(origin,cities,meters){
     if(!cities.length)return null;
@@ -97,7 +161,7 @@ const Rail = (() => {
     return [...points.filter(p=>p.home),...groups.map(t=>t.group.length===1?t.group[0]:
       {...t,name:t.group.map(p=>p.name).join('、')})];
   }
-  return {budget,formatTime,cityMarkId,pairKey,matchesPair,minutes,duration,options,uniqueStops,reach,clusters};
+  return {budget,pace,easyPair,overnight,formatTime,cityMarkId,pairKey,matchesPair,minutes,duration,options,uniqueStops,reach,clusters};
 })();
 if(typeof module!=='undefined') module.exports=Rail;
 
@@ -116,12 +180,13 @@ const Circle = (() => {
     if(!control.querySelector('[value="0"]'))control.add(new Option('按各站估算','0'));
     control.value='0';
   }
-  const settings=()=>({days,limit,home:+$('#rail-home').value||30,stationTimes:$('#rail-home').value==='0'?estimates:undefined,
+  const settings=()=>({days,limit,slow:$('#rail-slow').checked,home:+$('#rail-home').value||30,stationTimes:$('#rail-home').value==='0'?estimates:undefined,
     station:$('#rail-station').value,after:$('#rail-after').value,before:$('#rail-before').value,query:$('#rail-query').value});
   const duration=Rail.duration;
   let chosen=null;
   function openPlan(c){
     days=c.plan.length;limit=999;
+    $('#rail-slow').checked=!!c.slow;
     $('#rail-query').value='';
     $('#rail-controls').querySelectorAll('select').forEach(s=>s.selectedIndex=0);
     if(c.stationTimes)useTimes(c.stationTimes);
@@ -136,7 +201,7 @@ const Circle = (() => {
     if(state.myMode)return new URLSearchParams({days:3,limit:999});
     const {station,after,before,home,stationTimes}=settings();
     const pair=chosen?.id===state.selected?.id && chosen ? Rail.pairKey(find(chosen.id)) : {};
-    const params=new URLSearchParams({days,limit,station,after,before,home,...pair});
+    const params=new URLSearchParams({days,limit,station,after,before,home,slow:settings().slow?'1':'0',...pair});
     if(stationTimes)params.set('times',stationKeys.map(k=>stationTimes[k]).join(','));
     return params;
   }
@@ -147,6 +212,7 @@ const Circle = (() => {
       .map(c=>({...c,isCity:true}));
     if(location.hash.startsWith('#city/')){
       const saved=new URLSearchParams(location.hash.split('?')[1]);
+      $('#rail-slow').checked=saved.get('slow')==='1';
       if(saved.has('go')&&saved.has('back'))chosen={id:location.hash.slice(6).split('?')[0],go:saved.get('go'),back:saved.get('back'),from:saved.get('from'),to:saved.get('to')};
       if([1,2,3].includes(+saved.get('days')))days=+saved.get('days');
       if(saved.has('limit') && [0,60,120,180,240,999].includes(+saved.get('limit')))limit=+saved.get('limit');
@@ -183,7 +249,7 @@ const Circle = (() => {
       if(b.dataset.limit) limit=+b.dataset.limit;
       refresh();
     };
-    controls.onchange=e=>{if(e.target.matches('select'))refresh()};
+    controls.onchange=e=>{if(e.target.matches('select,#rail-slow'))refresh()};
     $('#rail-query').oninput=refresh;
     $('#detail').addEventListener('click',e=>{
       const b=e.target.closest('button');
@@ -191,6 +257,8 @@ const Circle = (() => {
       const c=find(state.selected.id);
       if(b.id==='circle-copy'){
         const lines=[c.name+' · '+c.plan.length+'天  /  杭州出发',budgetText(c),tripText(c.a),...c.plan.map((d,i)=>'第'+(i+1)+'天 · 纯玩'+d.hours+'小时，交通及候车'+duration(c.cost.daily[i].transit)+' '+d.text),...[c.culture,c.nature].map(t=>c.stops[t.index].name+' · '+t.text),'吃 '+c.foods,c.transfer,c.returnTip,tripText(c.b),'参考班次 '+c.go.date+'，请按实际出行日期在铁路12306复核'];
+        const stay=Rail.overnight(c);
+        if(stay)lines.splice(4,0,'建议住'+stay.area+'，预计 '+stay.checkIn+' 到住处，次日 '+stay.start+' 出发。'+stay.tip);
         void copyText(lines.join('\n'),'已复制城市行程','.rail-actions');
       }
       if(b.dataset.spot!=null){
@@ -206,6 +274,7 @@ const Circle = (() => {
   function reset(){
     chosen=null;
     days=2;limit=120;
+    $('#rail-slow').checked=true;
     $('#rail-extra').hidden=true;
     $('#rail-more').setAttribute('aria-expanded','false');
     $('#rail-query').value='';
@@ -218,15 +287,15 @@ const Circle = (() => {
   }
   function card(c){
     const highlightName=(c,t)=>c.stops[t.index].name+(c.points.includes(c.stops[t.index])?'':' · 备选');
-    const highlights=c.plan.length===1
+    const highlights=c.slow&&c.plan.length>1?c.plan.map((d,i)=>'<span>第 '+(i+1)+' 天　'+d.stops.map(j=>c.stops[j].name).join(' → ')+'</span>').join(''):c.plan.length===1
       ? '<span>当天　'+c.points.map(p=>p.name).join(' → ')+'</span>'
       : '<span>人文　'+highlightName(c,c.culture)+'</span><span>自然　'+highlightName(c,c.nature)+'</span>';
     return `<div class="item-row city-row"><button class="rail-card" data-kind="city" data-id="${c.id}">
       <span class="rail-main"><svg viewBox="0 0 84 42" aria-hidden="true"><use href="./scenery.svg#${c.scene}"/></svg>
         <span><strong>${c.name}</strong> <small>${c.area}</small><em>${c.a.fromStation} → ${c.station}</em></span>
-        <b>${duration(c.a.min)}<small>去程 · ${c.a.no}</small></b>
+        <b>${c.slow?c.pace.label:duration(c.a.min)}<small>${c.slow?'去程 '+duration(c.a.min):'去程 · '+c.a.no}</small></b>
       </span>
-      <span class="rail-reason">${c.reason}</span>
+      <span class="rail-reason">${c.slow?c.pace.why:c.reason}</span>
       <span class="rail-themes">${highlights}<span>风味　${c.foods.split('、').slice(0,2).join(' / ')}</span></span>
       <span class="rail-time">${budgetText(c)}</span>
       <span class="rail-sample">约 ${Rail.formatTime(c.cost.depart)} 出门　${Rail.formatTime(c.cost.arrive)} 到家${c.plan.length>1?'（第 '+c.plan.length+' 天）':''}</span>
@@ -262,7 +331,7 @@ const Circle = (() => {
         break;
       }
     }
-    $('.sidebar-footer').textContent='直达班次样本 · 按去程用时排序 · 非实时余票';
+    $('.sidebar-footer').textContent=filters.slow?'休闲优先 · 综合接驳、游玩内容和早晚作息':'直达班次样本 · 按去程用时排序 · 非实时余票';
   }
   function map(keep){
     $('#map-context').textContent='杭州游玩圈 · '+days+'天';
@@ -325,6 +394,7 @@ const Circle = (() => {
   }
   function detail(c){
     const days=c.plan.length;
+    const stay=Rail.overnight(c);
     function highlight(t,label){
       const i=c.plan.findIndex(day=>day.stops.includes(t.index));
       return `<div><button data-spot="${t.index}"><b>${label}</b> ${c.stops[t.index].name} ↗</button><small>${i<0?'备选 · 未排入':'第 '+(i+1)+' 天'}</small><p>${t.text}</p></div>`;
@@ -345,16 +415,20 @@ const Circle = (() => {
     $('#detail-content').innerHTML=`<div class="detail-inner rail-detail">
       <div class="detail-overline">杭州游玩圈　/　${days===1?'当天往返':days+' 天 '+(days-1)+' 晚'}</div>
       <h2>${c.name} · ${c.area}</h2>${renderMarkActions('city',c.id,true)}
-      <p class="detail-description">${c.reason}</p>
-      ${c.paceNote?'<p class="rail-hint">'+html(c.paceNote)+'</p>':''}
+      <p class="detail-description">${c.slow?'<strong>'+c.pace.label+'</strong>　'+c.pace.why:c.reason}</p>
+      ${stay?`<section class="rail-day"><h3>建议住${html(stay.area)}</h3><p>约 ${stay.checkIn} 到住处，次日 ${stay.start} 出发，${stay.leave} 前动身去车站。</p><p>${html(stay.tip)}</p>
+        ${stay.point?'<div class="rail-spots"><button data-spot="'+c.weekend.stay.anchor+'">定位参考地标 · '+html(stay.point.name)+' ↗</button></div>':''}</section>`:''}
+      ${c.slow?'<p class="rail-hint">'+c.pace.penalties.join(' · ')+'</p>':c.paceNote?'<p class="rail-hint">'+html(c.paceNote)+'</p>':''}
       <div class="rail-budget">
         <strong>${budgetText(c)}</strong>
         <p>预计 ${Rail.formatTime(c.cost.depart)} 出门 · ${days===1?'当天':'第 '+days+' 天'} ${Rail.formatTime(c.cost.arrive)} 到家</p>
         <span>家到车站 ${c.cost.home} 分、杭州进站 30 分、回家 ${c.cost.backHome} 分</span>
       </div>
+      ${c.slow?'<details><summary>往返车次参考 · '+c.a.no+' / '+c.b.no+'</summary>':''}
       <div class="rail-tickets">${ticket(c.a,'去程')}${ticket(c.b,'返程')}</div>
       <p class="rail-hint">往返车上共 ${duration(c.a.min+c.b.min)}${days===1?' · 在外共 '+duration(c.cost.arrive-c.cost.depart):''}<br>两程均参考 ${date} 班表。按实际日期核对车次、到发站和余票。</p>
       ${more?'<details><summary>其他符合条件的班次参考</summary>'+more+'</details>':''}
+      ${c.slow?'</details>':''}
       <div class="rail-actions"><button id="circle-copy">复制行程</button><a href="https://www.12306.cn/index/" target="_blank" rel="noopener noreferrer">12306 查票 ↗</a></div>
       <div class="rail-spots"><button id="rail-all">全程</button><button data-spot="station">${c.station}站</button></div>
       <div class="rail-highlights">

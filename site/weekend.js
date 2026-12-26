@@ -62,7 +62,7 @@ const Weekend = ((rail,explore)=>{
   }
   const weekendDate=(span,day=nextDate())=>span>1&&dow(day)===0?add(day,6):day;
   const validDate=d=>typeof d==='string'&&/^20\d\d-\d\d-\d\d$/.test(d)&&Number.isFinite(Date.parse(d))&&add(d,0)===d;
-  const defaults=()=>({date:nextDate(),autoDate:true,span:1,start:'07:00',end:'21:00',origin:0,scope:'全部',mode:'transit',
+  const defaults=()=>({date:weekendDate(2),autoDate:true,span:2,slow:true,start:'07:00',end:'21:00',origin:0,scope:'全部',mode:'transit',
     home:0,station:'',localMax:150,limit:180,mood:'随意',sort:'fit',wanted:false});
   const duration=n=>n<60?n+' 分':Math.floor(n/60)+' 小时'+(n%60?' '+n%60+' 分':'');
   const cap=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
@@ -96,7 +96,9 @@ const Weekend = ((rail,explore)=>{
       const food=explore.nearby([r],data.food,900).filter(({place})=>place.coordinateSystem==='GCJ-02'&&
         place.category==='正餐'&&(!s.hide||!mark('place',place.id).visited));
       if(!food.length)continue;
-      const meal=food[0],play=Math.min(75,Number(r.stay.split('–').at(-1)));
+      const meal=s.dinnerId?food.find(x=>x.place.id===s.dinnerId):food[0];
+      if(!meal)continue;
+      const play=Math.min(75,Number(r.stay.split('–').at(-1)));
       const between=nearest5(5+meal.distance/1000*20),out=commute(origin,r.coord,s.mode),back=commute(meal.place.coord,origin,s.mode);
       const transit=out+back+between,breakMin=60;
       const depart=Math.max(rail.minutes(s.start),1050-play-out-between);
@@ -155,22 +157,23 @@ const Weekend = ((rail,explore)=>{
   }
   function trains(c,pair=c){
     const tags=[];
+    const pace=rail.pace(c,pair);
     if(c.points.includes(c.stops[c.culture.index]))tags.push('看展','人文');
     if(c.points.includes(c.stops[c.nature.index]))tags.push('山水');
     if(c.points.some(p=>/三清山|岳麓山|鼓山|云龙山|千佛山|烂柯山|琅琊山|北固山|齐山|宜兴竹海|莫干山|五泄|敬亭山/.test(p.name)))tags.push('徒步');
-    if(!tags.includes('徒步')&&pair.cost.transit<=pair.cost.play)tags.push('轻松');
+    if(!tags.includes('徒步')&&(pace.ideal||(!pace.penalties.length&&pace.tier<=1&&pair.cost.transit<=pair.cost.play)))tags.push('轻松');
     const transfer=pair.a.fromStation===pair.b.toStation?'':'去返杭州车站不同';
     const first=pair.cost.daily[0],lateMuseum=first.start+first.access>=810&&/博物|美术馆|科技馆/.test(c.points[0].name);
-    const warnings=[transfer,lateMuseum?'下午才到展馆，先核对停止入馆时间':'',pair.cost.arrive>1260?'晚于 21 点到家':'',pair.cost.transit>pair.cost.play?'交通时间超过游玩':''].filter(Boolean);
+    const warnings=[transfer,lateMuseum?'下午才到展馆，先核对停止入馆时间':'',...pace.penalties].filter(Boolean);
     return {id:'rail-'+c.id,title:c.name,area:c.area,coord:c.coord,art:c.scene,
-      city:{...c,a:pair.a,b:pair.b,cost:pair.cost},depart:pair.cost.depart,arrive:pair.cost.arrive,
-      play:pair.cost.play,transit:pair.cost.transit,reason:c.reason,tags,risk:warnings.join(' · ')||'需核实往返票和预约'};
+      city:{...c,a:pair.a,b:pair.b,cost:pair.cost,pace},depart:pair.cost.depart,arrive:pair.cost.arrive,
+      play:pair.cost.play,transit:pair.cost.transit,reason:c.slow?pace.why:c.reason,tags,risk:warnings.join(' · ')||'需核实往返票和预约'};
   }
   function build(data,s,mark=()=>({})){
     const results=[],days=Math.max(1,s.span),localMap=new Map(),items=[...data.routes,...data.places.filter(p=>p.tags?.includes('博物馆')||single.has(p.id))];
     const accept=(plan,marks)=>{
       if((s.hide&&marks.some(m=>m.visited)) || (s.wanted&&!marks.some(m=>m.wantToGo)))return;
-      if(plan.tags.includes('轻松')&&plan.transit>180*days)plan.tags=plan.tags.filter(t=>t!=='轻松');
+      if(!plan.city&&plan.tags.includes('轻松')&&plan.transit>180*days)plan.tags=plan.tags.filter(t=>t!=='轻松');
       if(s.mood!=='随意' && s.mood!=='觅食' && !plan.tags.includes(s.mood))return;
       if(!plan.city){
         for(const d of plan.days){
@@ -181,19 +184,27 @@ const Weekend = ((rail,explore)=>{
         if(s.mood==='觅食'&&!plan.days.some(d=>d.food.length))return;
       }
       plan.want=marks.some(m=>m.wantToGo);plan.visited=marks.some(m=>m.visited);
-      const target=days*(s.span===0?150:300);
+      // Beyond three hours of actual visits per day, leave room for meals and wandering.
+      const target=days*(s.span===0?150:s.slow&&days===2?180:s.slow&&days===3?210:300);
       const efficiency=plan.play/(plan.play+plan.transit);
       const coverage=cap(plan.play/target,0,1);
       plan.rating=efficiency*48+coverage*35+(plan.want?22:marks.some(m=>m.favorite)?8:0)-
         (plan.visited?16:0)-Math.max(0,plan.arrive-1200)/15-Math.max(0,465-plan.depart)/15;
       if(plan.city&&plan.city.a.fromStation!==plan.city.b.toStation)plan.rating-=5;
+      if(s.slow&&plan.city&&days>1){
+        const {tier,ride,penalties}=plan.city.pace;
+        plan.rating+=(days===2?[26,7,-4,-18,-30]:[14,6,-4,-18,-30])[tier]-
+          Math.max(0,ride-60)/12-penalties.length*2;
+        if(days===2)plan.rating-=Math.max(0,plan.transit-360)/20+
+          plan.city.plan.reduce((n,d)=>n+Math.max(0,d.stops.length-1),0)*1.5;
+      }
       if(plan.city && plan.city.cost.daily.some(d=>d.spare<45))plan.rating-=4;
       if(plan.city && plan.city.cost.daily.some((d,i)=>dow(add(s.date,i))===1 && plan.city.plan[i].stops.some(j=>/博物|美术|科技馆/.test(plan.city.stops[j].name))))plan.monday=true;
       if(!plan.city && plan.days.some((d,i)=>d.museum&&dow(add(s.date,i))===1))plan.monday=true;
       if(plan.monday){plan.rating-=15;plan.risk='行程遇周一，先核查闭馆日 · '+plan.risk}
       results.push(plan);
     };
-    if(s.scope!=='坐火车'){
+    if(s.scope!=='坐火车'&&!s.easy){
       if(days===1)dinnerPlans(data,s,mark,accept);
       for(const r of items){
         const day=localDay(r,data.lookup,s);
@@ -261,6 +272,10 @@ const Weekend = ((rail,explore)=>{
     }
     const fresh=p=>!keys(p).some(id=>seen.has(id));
     take(first,'首选');
+    if(first.city?.slow&&first.city.plan.length===2){
+      const nearby=plans.filter(p=>fresh(p)&&p.city?.pace.ideal&&!p.monday);
+      take(nearby.find(p=>p.art!==first.art)||nearby[0],'另一座近城');
+    }
     if(!first.indoor)take(plans.find(p=>p.indoor&&fresh(p)&&!p.monday),'室内备选');
     const other=plans.find(p=>!!p.city!==!!first.city&&fresh(p)&&p.transit<=p.play&&!p.monday);
     take(other,first.city?'留在杭州':'坐车换座城');
@@ -283,6 +298,37 @@ const Weekend = ((rail,explore)=>{
       return words.every(w=>text.includes(w));
     });
   }
-  return {bases,sets,single,defaults,build,add,dow,today,soon,nextDate,weekendDate,validDate,localDay,commute,stationTimes,duration,trains,waypoints,picks,search,calendar};
+  // Only identifiers and planning inputs travel with a link. Resolve all text and points locally.
+  function tripHash(record){
+    const {id,date,settings:s,dinnerId}=record;
+    const q=new URLSearchParams({trip:id,date,n:s.span,o:s.origin,start:s.start,mode:s.mode,slow:s.slow?'1':'0'});
+    if(dinnerId)q.set('meal',dinnerId);
+    if(id.startsWith('rail-')){
+      q.set('home',s.home);
+      for(const k of ['go','back','from','to'])q.set(k,record[k]);
+    }
+    return '#weekend?'+q;
+  }
+  function readTrip(hash){
+    if(!hash.startsWith('#weekend?')||hash.length>800)return;
+    const q=new URLSearchParams(hash.slice(9));
+    const id=q.get('trip'),date=q.get('date'),start=q.get('start'),mode=q.get('mode'),dinnerId=q.get('meal');
+    const span=Number(q.get('n')),origin=Number(q.get('o')),home=Number(q.get('home'));
+    if(!id||!/^[a-zA-Z0-9_+-]{1,220}$/.test(id)||!validDate(date)||!q.has('n')||!q.has('o')||
+      ![0,1,2,3].includes(span)||!Number.isInteger(origin)||!bases[origin]||!['drive','transit'].includes(mode)||
+      !/^([01]\d|2[0-3]):[0-5]\d$/.test(start)||![0,15,30,45,60,90].includes(home)||
+      (dinnerId&&!/^[a-zA-Z0-9_-]{1,100}$/.test(dinnerId)))return;
+    const settings={...defaults(),date,autoDate:false,span,origin,home,start,mode,slow:q.get('slow')==='1',
+      end:'23:59',localMax:480,limit:999,scope:id.startsWith('rail-')?'坐火车':'留杭州'};
+    const rec={id,date,settings,dinnerId};
+    if(id.startsWith('rail-')){
+      for(const k of ['go','back','from','to']){
+        if(!q.get(k)||q.get(k).length>12)return;
+        rec[k]=q.get(k);
+      }
+    }
+    return rec;
+  }
+  return {bases,sets,single,defaults,build,add,dow,today,soon,nextDate,weekendDate,validDate,localDay,commute,stationTimes,duration,trains,waypoints,picks,search,calendar,tripHash,readTrip};
 })(typeof module==='undefined'?Rail:require('./rail.js'),typeof module==='undefined'?Explore:require('./explore.js'));
 if(typeof module!=='undefined')module.exports=Weekend;

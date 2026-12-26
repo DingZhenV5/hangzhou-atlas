@@ -42,6 +42,17 @@ for (const p of [...rail.origins, ...rail.cities.flatMap(c=>[c,...c.stops])]) {
 }
 const clock = /^([01]\d|2[0-3]):[0-5]\d$/;
 for (const c of rail.cities) {
+  if(c.weekend){
+    const {days,why,stay}=c.weekend;
+    if(!stay?.area||!stay.tip||!Number.isInteger(days[0]?.toStayMin)||days[0].toStayMin<1||
+      (stay.anchor!==null&&!days.some(d=>d.stops.includes(stay.anchor))))
+      throw new Error('缺少住宿区域或接驳时间 '+c.name);
+    if(!why||days.length!==2||days.some(d=>!d.text||d.hours<2||d.hours>4.5||!d.stops.length||
+      d.stops.length>2||d.stops.some(j=>!Number.isInteger(j)||!c.stops[j])||
+      !Number.isFinite(d.accessMin)||d.accessMin<=0||!Number.isFinite(d.betweenMin)||d.betweenMin<0||
+      !(d.transferHours>=1))||new Set(days.flatMap(d=>d.stops)).size!==days.flatMap(d=>d.stops).length)
+      throw new Error('两天慢游路线缺少站点或时间异常 '+c.name);
+  }
   if (c.days.some(d=>![d.accessMin,d.betweenMin].every(n=>Number.isFinite(n)&&n>=0)) ||
       (c.minDays===1 && (c.days[0].visitMin?.length!==c.days[0].stops.length ||
       c.days[0].visitMin.reduce((a,b)=>a+b,0)!==c.days[0].hours*60)))

@@ -1425,7 +1425,7 @@ async function main() {
     const initialCity=location.hash.match(/^#city\/([a-z0-9-]+)(?:\?|$)/)?.[1];
     if(location.hash==='#rail'||initialCity)setView('rail');
     else { renderFilters();renderList(); }
-    if(location.hash==='#weekend')WeekendUI.open();
+    if(location.hash==='#weekend'||location.hash.startsWith('#weekend?'))WeekendUI.open();
     await initMap();
     requestAnimationFrame(() => state.map?.resize());
     setTimeout(() => state.map?.resize(), 250);

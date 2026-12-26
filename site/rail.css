@@ -88,6 +88,10 @@
 @media(max-width:400px){.sidebar .list-head{gap:6px;padding-inline:10px;flex-wrap:wrap;height:auto;min-height:42px}.city-row .rail-card{padding-inline:10px}}
 .rail-policy{font-size:12px;color:#426164;line-height:1.6}
 .rail-policy summary{cursor:pointer;color:#165773;font-weight:600}
+.rail-pace,.rail-pace label{display:flex;gap:6px;align-items:center;justify-content:space-between;color:#185971;font-size:13px}
+.rail-pace label{cursor:pointer;font-weight:600}
+#rail-controls #rail-slow{width:16px;height:16px;margin:0;accent-color:#185971}
+.rail-main b{font-size:14px}
 .rail-policy label{display:block;margin-top:8px}
 .rail-policy select,.rail-longer{padding:6px 9px;border:1px solid #b8d2ce;background:#fff;border-radius:8px;color:#185971}
 .rail-longer{margin-top:12px}
