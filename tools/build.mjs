@@ -2,13 +2,15 @@ import { cp, mkdir, rm, readFile, readdir, stat, writeFile } from 'node:fs/promi
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import Explore from '../site/explore.js';
+import Rail from '../site/rail.js';
 import {checkLeg} from './walking.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist');
 const site = path.join(root, 'site');
 const data = path.join(root, 'data');
-const names = ['index.html', 'styles.css', 'explore.js', 'walking.js', 'amap-trip.js', 'outings.js', 'app.js', 'westlake.svg', 'scenery.svg', 'user-state.js', 'runtime-config.js', 'logo.png', 'vendor'];
+const names = ['index.html', 'styles.css', 'explore.js', 'walking.js', 'amap-trip.js', 'outings.js', 'rail.js', 'rail.css', 'app.js', 'westlake.svg', 'scenery.svg', 'user-state.js', 'runtime-config.js', 'logo.png', 'vendor'];
+names.push('weekend.js','weekend-ui.js','weekend.css');
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 for (const name of names) await cp(path.join(site, name), path.join(out, name), { recursive: true });
@@ -27,6 +29,39 @@ const routes = JSON.parse(await readFile(path.join(data, 'routes.json'), 'utf8')
 const places = JSON.parse(await readFile(path.join(data, 'places.json'), 'utf8'));
 const food = JSON.parse(await readFile(path.join(data, 'food.json'), 'utf8'));
 const walking = JSON.parse(await readFile(path.join(data, 'walking.json'), 'utf8'));
+const rail = JSON.parse(await readFile(path.join(data, 'rail.json'), 'utf8'));
+const origins = new Set(rail.origins.map(p=>p.name.slice(0,-1)));
+const sampleDate = rail.cities[0]?.go.date;
+if (!sampleDate || rail.coordinateSystem !== 'GCJ-02') throw new Error('游玩圈缺少日期或坐标系异常');
+const railPois = new Set();
+for (const p of [...rail.origins, ...rail.cities.flatMap(c=>[c,...c.stops])]) {
+  const [lng,lat]=p.coord;
+  if (!p.amapId || railPois.has(p.amapId) || !Number.isFinite(lng) || !Number.isFinite(lat) ||
+      Math.abs(lng)>180 || Math.abs(lat)>90) throw new Error('游玩圈地点重复或坐标无效 '+p.name);
+  railPois.add(p.amapId);
+}
+const clock = /^([01]\d|2[0-3]):[0-5]\d$/;
+for (const c of rail.cities) {
+  if (c.days.some(d=>![d.accessMin,d.betweenMin].every(n=>Number.isFinite(n)&&n>=0)) ||
+      (c.minDays===1 && (c.days[0].visitMin?.length!==c.days[0].stops.length ||
+      c.days[0].visitMin.reduce((a,b)=>a+b,0)!==c.days[0].hours*60)))
+    throw new Error('接驳时间或一日游各站时长不完整 '+c.name);
+  if ([c.culture,c.nature].some(t=>!t?.text || !Number.isInteger(t.index) || !c.stops[t.index]) ||
+      c.culture.index===c.nature.index || c.sources.some(s=>!s.url.startsWith('https://')) ||
+      (c.threeDayOrder && c.threeDayOrder.slice().sort().join()!=='0,1,2'))
+    throw new Error('城市主题、资料来源或行程顺序异常 '+c.name);
+  if (!c.reason || !c.meal || !c.foods || !c.transfer || !c.sources.length || ![1,2,3].includes(c.minDays) ||
+      c.days.length!==3 || c.days.some(d=>!d.text || !(d.hours>0) || !(d.transferHours>=1) || !d.stops.length ||
+      d.stops.some(i=>!Number.isInteger(i) || !c.stops[i]))) throw new Error('城市行程缺失或站点错误 '+c.name);
+  for (const leg of [c.go,c.back]) {
+    if (leg.date!==sampleDate || !leg.url || !leg.trips.length) throw new Error('铁路时刻样本缺失或日期不一致 '+c.name);
+    for (const t of leg.trips) {
+      const [origin,dest] = leg===c.go ? [t.fromStation,t.toStation] : [t.toStation,t.fromStation];
+      if (!origins.has(origin) || dest!==c.station || !t.no || !clock.test(t.start) || !clock.test(t.end) ||
+          t.min<=0 || Rail.minutes(t.end)-Rail.minutes(t.start)!==t.min) throw new Error('车次或时刻异常 '+c.name+' '+t.no);
+    }
+  }
+}
 const byId = new Map([...places,...food].map(p=>[p.id,p]));
 for (const [pair,leg] of Object.entries(walking.legs)) {
   const [from,to] = pair.split('|');
@@ -35,7 +70,11 @@ for (const [pair,leg] of Object.entries(walking.legs)) {
 if (routes.length < 10 || places.length < 50) throw new Error('地图数据量低于预期');
 if (routes.filter((r) => r.type === '徒步').length < 5 || routes.filter((r) => r.type === '逛玩').length < 3) throw new Error('路线类型数量不足');
 if (routes.some((r) => !['徒步', '逛玩'].includes(r.type))) throw new Error('存在未知路线类型');
-const ids = [...routes, ...places, ...food].map((item) => item.id);
+const ids = [...routes, ...places, ...food, ...rail.cities].map((item) => item.id);
+for (const c of rail.cities) {
+  if(!/^[a-z0-9][a-z0-9-]{0,119}$/.test(Rail.cityMarkId(c.id)) || ids.includes(Rail.cityMarkId(c.id)))
+    throw new Error('城市个人记录编号重复或无法同步 '+c.id);
+}
 if (new Set(ids).size !== ids.length) throw new Error('地点或路线 ID 重复');
 const poiIds = [...places.map(p => p.amapId), ...food.map(p => p.poiId)].filter(Boolean);
 if (new Set(poiIds).size !== poiIds.length) throw new Error('存在重复的高德 POI 编号，请合并同一地点的来源');
@@ -105,4 +144,4 @@ async function checkNoSecrets(dir) {
   }
 }
 await checkNoSecrets(out);
-console.log(`构建完成：${routes.length} 条路线，${places.length} 个地点，${food.length} 家美食 → ${out}`);
+console.log(`构建完成：${routes.length} 条路线，${places.length} 个地点，${food.length} 家美食，${rail.cities.length} 座周边城市 → ${out}`);

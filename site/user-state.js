@@ -325,9 +325,9 @@
     async importData(value) {
       if (!value || value.version !== 1 || !value.marks || typeof value.marks !== 'object') throw new Error('备份文件格式不正确。');
       const imported = {};
-      for (const [key, value] of Object.entries(value.marks)) {
+      for (const [key, rawMark] of Object.entries(value.marks)) {
         const [type, ...parts] = key.split(':');
-        const mark = cleanMark(value);
+        const mark = cleanMark(rawMark);
         if (validType(type) && parts.join(':') && mark && hasState(mark)) imported[key] = mark;
       }
       for (const [key, mark] of Object.entries(imported)) {

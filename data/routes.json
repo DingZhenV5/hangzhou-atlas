@@ -10253,5 +10253,135 @@
       "back": "鱼街用餐后从南景路乘车回镇区，自驾记得安排取车。",
       "label": "千岛鱼街"
     }
+  },
+  {
+    "id": "banshan-ridge",
+    "name": "半山·从虎山湖畔到望宸阁",
+    "order": 66,
+    "region": "拱墅半山",
+    "duration": "约 3–4 小时",
+    "difficulty": "中等",
+    "season": "春秋",
+    "type": "徒步",
+    "distance": "2.3 公里",
+    "distanceLabel": "站间直线合计",
+    "summary": "从虎山公园往西，串起龙山、望宸阁和望山亭。",
+    "experience": "前段贴山脚走，后段沿标识登高，挑晴天看城北。",
+    "reason": "把三园环线拆成一段东西穿行，累了可在龙山提前结束。",
+    "tip": "仅走开放步道。站间里程不含游览和折返，雨雪天气先核实路况。",
+    "stops": [
+      "hz-b023b0a4f9",
+      "hz-b023b14ok3",
+      "hz-b0ffiimuwq",
+      "hz-b0fffdhq4z"
+    ],
+    "path": [
+      [
+        120.203252,
+        30.360151
+      ],
+      [
+        120.200081,
+        30.357844
+      ],
+      [
+        120.185838,
+        30.35905
+      ],
+      [
+        120.185142,
+        30.354204
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "站点参考，非实走轨迹",
+    "status": "建议用时含游览",
+    "sources": [
+      {
+        "label": "拱墅区政府｜半山三园",
+        "url": "https://www.gongshu.gov.cn/art/2025/4/9/art_1229789753_59084459.html",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "浙江在线｜半山登山线路",
+        "url": "https://zjtyol.zjol.com.cn/zjrd/202402/t20240218_26655404.shtml",
+        "checked_at": "2026-12-26"
+      }
+    ],
+    "checkedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-26"
+    },
+    "outdoor": {
+      "theme": "山林徒步",
+      "metro": false,
+      "access": "到虎山公园南侧，从公园内找龙山方向指示。",
+      "back": "从望山亭按路牌下到半山公园出口，另安排返程。",
+      "label": "半山望宸"
+    }
+  },
+  {
+    "id": "east-tianmu",
+    "name": "东天目山·东门入峡看瀑",
+    "order": 67,
+    "region": "临安东天目",
+    "duration": "约 2–3 小时",
+    "difficulty": "入门",
+    "season": "春秋",
+    "type": "徒步",
+    "distance": "0.2 公里",
+    "distanceLabel": "站间直线合计",
+    "summary": "从东门游客中心进东瀑大峡谷，沿开放段往返。",
+    "experience": "看岩壁间溪水的落差，按实际水量和开放情况调整折返点。",
+    "reason": "和西天目的古树线分开，适合只留半天看峡谷。",
+    "tip": "图上 187 米仅为东门游客中心到峡谷入口的步行段，不含峡谷内游览和折返。仅走开放步道，雨雪天气先核实路况。",
+    "stops": [
+      "hz-b0fff07pgl",
+      "hz-b0fff342im"
+    ],
+    "path": [
+      [
+        119.52255,
+        30.326114
+      ],
+      [
+        119.521508,
+        30.327509
+      ]
+    ],
+    "coordinateSystem": "GCJ-02",
+    "lineAccuracy": "overview_only",
+    "lineLabel": "站点参考，非实走轨迹",
+    "status": "建议用时含游览",
+    "sources": [
+      {
+        "label": "杭州网｜东天目四景区",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6221310.htm",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "杭州本地宝｜东、西天目",
+        "url": "https://hz.bendibao.com/tour/2020520/86706.shtm",
+        "checked_at": "2026-12-26"
+      }
+    ],
+    "checkedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "amapRatingSummary": {
+      "average": null,
+      "count": 0,
+      "checkedAt": "2026-12-26"
+    },
+    "outdoor": {
+      "theme": "山林徒步",
+      "metro": false,
+      "access": "前往东天目山东门游客中心，确认东瀑段开放。",
+      "back": "按景区指引返回东门，提前约好返程车辆。",
+      "label": "东瀑峡谷"
+    }
   }
 ]

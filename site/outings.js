@@ -172,7 +172,7 @@ const Outings = (() => {
   }
 
   function results() {
-    const rows = Explore.nearby([{coord:center.coord,coordinateSystem:'GCJ-02'}],allPlaces(),range);
+    const rows = Explore.nearby([{coord:center.coord,coordinateSystem:'GCJ-02'}],allPlaces().filter(p=>browseVisible('place',p.id)),range);
     return rows.filter(({place:p})=>filter==='全部' || (filter==='游玩' ? !p.isFood : p.isFood && p.category===filter));
   }
 

@@ -1,6 +1,26 @@
 const $ = (selector) => document.querySelector(selector);
 const html = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const UserState = window.HZAtlasUserState;
+const cityMarkId = Rail.cityMarkId;
+const hideVisitedKey='hz-atlas.hideVisited.v1';
+let hideVisited=false;
+try { hideVisited=localStorage.getItem(hideVisitedKey)==='1'; } catch {}
+function browseVisible(kind,id){
+  return state.myMode || !hideVisited || !UserState.getMark(kind,id).visited;
+}
+function bindVisitPreference(){
+  const inputs=document.querySelectorAll('[data-hide-visited]');
+  for(const input of inputs){
+    input.checked=hideVisited;
+    input.onchange=()=>{
+      hideVisited=input.checked;
+      inputs.forEach(el=>el.checked=hideVisited);
+      try {localStorage.setItem(hideVisitedKey,hideVisited?'1':'0');}
+      catch {showToast('当前浏览器无法保存设置，本次浏览仍生效。');}
+      if(!state.myMode){ renderList();refreshMap(); }
+    };
+  }
+}
 const state = { inView:false, outskirts:location.hash === '#outskirts', outdoorFilter:'全部', hours: 0, places: [], food: [], foodFilter: '全部', foodSubtype: '全部', foodList: '全部', dpTag: '', dpArea: '', view: 'play', routes: [], tab: 'routes', routeType: '全部', placeTags: new Set(), district: '全部', difficultyMin: 1, difficultyMax: 5, query: '', selected: null, map: null, provider: '', myMode: false, myFilter: 'visited' };
 const allPlaces = () => [...state.places, ...state.food];
 const placeIndex = new Map();
@@ -48,7 +68,7 @@ const markerGroup = (place) => {
 };
 const inMap = place => !state.inView || !state.map || state.map.contains(place.coord);
 const selectedPlaces = (withTags = true) => state.places.filter((place) =>
-  inMap(place) && (!withTags || !state.placeTags.size || [...state.placeTags].some((tag) => place.tags?.includes(tag)))
+  browseVisible('place',place.id) && inMap(place) && (!withTags || !state.placeTags.size || [...state.placeTags].some((tag) => place.tags?.includes(tag)))
   && (state.district === '全部' || place.district === state.district)
   && (!state.query.trim() || matchQuery(place, state.query.trim().toLocaleLowerCase())));
 const selectedPlaceIds = () => new Set(selectedPlaces().map((place) => place.id));
@@ -68,15 +88,16 @@ const selectedRoutes = () => {
   if (state.tab === 'routes') {
     const districtPlaceIds = state.district === '全部' && !state.inView ? null :
       new Set(state.places.filter(p=>inMap(p) && (state.district==='全部' || p.district===state.district)).map(p=>p.id));
-    return state.routes.filter((route) => matchesOutdoor(route) && (!state.hours || Explore.hours(route)<=state.hours)
+    return state.routes.filter((route) => browseVisible('route',route.id) && matchesOutdoor(route) && (!state.hours || Explore.hours(route)<=state.hours)
       && matchQuery(route,state.query.trim().toLocaleLowerCase()) && (state.routeType === '全部' || route.type === state.routeType) && routeDifficultyLevel(route) >= state.difficultyMin && routeDifficultyLevel(route) <= state.difficultyMax && (!districtPlaceIds || route.stops.some((id) => districtPlaceIds.has(id))));
   }
   const ids = selectedPlaceIds();
-  return state.routes.filter((route) => route.stops.some((id) => ids.has(id)));
+  return state.routes.filter((route) => browseVisible('route',route.id) && route.stops.some((id) => ids.has(id)));
 };
 function refreshMap(keepCamera = false) {
   if (state.selected) { drawSelection(); return; }
   $('.app-shell').classList.toggle('eating',state.view==='food');
+  if (Circle.active()) return Circle.map(keepCamera);
   const context = state.myMode ? '我的杭州' : state.view === 'food' ? '美食地图' : state.outskirts ? '周末郊游' : state.tab==='places' ? '游玩地点' : '探索地图';
   $('#map-context').textContent = (state.district==='全部' || state.myMode ? '杭州' : state.district) + ' · ' + context;
   $('#visible-only').hidden=state.myMode;
@@ -86,10 +107,11 @@ function refreshMap(keepCamera = false) {
     const ids = new Set(UserState.getAllMarks().filter((mark) => mark[state.myFilter]).map((mark) => `${mark.entityType}:${mark.entityId}`));
     const routes = state.routes.filter((route) => ids.has(`route:${route.id}`));
     const places = allPlaces().filter((place) => place.coord && ids.has(`place:${place.id}`));
-    state.map?.setVisible(new Set(places.map((place) => place.id)), new Set(routes.map((route) => route.id)));
+    const cities=Circle.personal().filter(c=>ids.has('place:'+cityMarkId(c.id)));
+    state.map?.setVisible(new Set(places.map((place) => place.id)), new Set(routes.map((route) => route.id)),cities);
     if (keepCamera) return;
-    if (places.length) state.map?.focusPlaces(places);
-    else if (routes.length) state.map?.focusPlaces(routes.flatMap((route) => route.stops.map((id) => placeById().get(id))).filter(Boolean));
+    const pins=[...places,...cities,...routes.flatMap(r=>r.stops.map(id=>placeById().get(id))).filter(Boolean)];
+    if (pins.length) state.map?.focusPlaces(pins);
     else state.map?.reset();
     return;
   }
@@ -105,7 +127,7 @@ function refreshMap(keepCamera = false) {
   // Independent destinations belong on the overview even without a route stop.
   const routeFilter = state.tab === 'routes' && (state.outskirts || state.hours || state.query.trim() || state.routeType !== '全部' || state.difficultyMin > 1 || state.difficultyMax < 5);
   const places = state.tab === 'routes' ? state.places.filter((place) =>
-    inMap(place) && (!routeFilter || routeStopIds.has(place.id)) &&
+    browseVisible('place',place.id) && inMap(place) && (!routeFilter || routeStopIds.has(place.id)) &&
     (state.district === '全部' || place.district === state.district)) : selectedPlaces();
   state.map?.setVisible(new Set(places.map((place) => place.id)), new Set(routes.map((route) => route.id)));
   if (keepCamera || state.inView) return;
@@ -126,7 +148,7 @@ function sourceMarkup(sources) {
 }
 
 function syncBrowseLink() {
-  const hash = state.view === 'play' && state.outskirts ? '#outskirts' : '';
+  const hash = Circle.active() ? '#rail' : state.view === 'play' && state.outskirts ? '#outskirts' : '';
   history.replaceState(null, '', location.pathname + location.search + hash);
 }
 function setTab(tab) {
@@ -185,7 +207,7 @@ function renderFilters() {
     $('#food-list-filters').querySelectorAll('[data-food-list]').forEach((button) => { const active = button.dataset.foodList === state.foodList; button.classList.toggle('active', active); button.setAttribute('aria-pressed', String(active)); });
     return;
   }
-  const featuredTags = ['古街古镇', '古村落', '独立景区', '西湖十景', '博物馆', '旅游休闲街区', '老字号', '商场', '游玩', '自然风景', '历史街区', '古迹', '文创空间', '遗址公园'];
+  const featuredTags = ['徒步', '古街古镇', '古村落', '独立景区', '西湖十景', '博物馆', '旅游休闲街区', '老字号', '商场', '游玩', '自然风景', '历史街区', '古迹', '文创空间', '遗址公园'];
   const filters = featuredTags.filter((tag) => state.places.some((place) => place.tags?.includes(tag)));
   $('#filters').innerHTML = `<button class="filter ${state.placeTags.size ? '' : 'active'}" type="button" data-filter="全部" aria-pressed="${!state.placeTags.size}">全部</button>${filters.map((filter) => `<button class="filter ${state.placeTags.has(filter) ? 'active' : ''}" type="button" data-filter="${html(filter)}" aria-pressed="${state.placeTags.has(filter)}">${html(filter)}</button>`).join('')}`;
   $('#route-types').innerHTML = ['全部', '徒步', '逛玩'].map((type) => `<button class="filter ${type === state.routeType ? 'active' : ''}" type="button" data-route-type="${html(type)}" aria-pressed="${type === state.routeType}">${html(type === '全部' ? '全部路线' : type)}</button>`).join('');
@@ -249,7 +271,7 @@ function matchQuery(item, query) {
 }
 
 const selectedFood = () => state.food.filter((item) =>
-  inMap(item) && (state.foodFilter === '全部' || item.category === state.foodFilter)
+  browseVisible('place',item.id) && inMap(item) && (state.foodFilter === '全部' || item.category === state.foodFilter)
   && (!state.dpArea || item.foodAreas?.includes(state.dpArea))
   && (!state.dpTag || item.dianping?.filters.includes(state.dpTag))
   && (state.foodSubtype === '全部' || item.foodSubtype === state.foodSubtype)
@@ -308,18 +330,23 @@ function setView(view) {
   if (state.selected) closeDetail();
   if (state.myMode) toggleMyMode();
   if (state.view !== view) expandForBrowsing();
+  if (view==='rail' || state.view==='rail') state.inView=false;
   state.view = view;
+  $('.app-shell').classList.toggle('rail-view',view==='rail');
+  const label=view==='rail'?'查看全部城市':'回到杭州城区';
+  $('#reset-map').title=label;
+  $('#reset-map').setAttribute('aria-label',label);
   syncBrowseLink();
   $('.sidebar-scroll').scrollTop=0;
   state.district = '全部'; state.query = ''; state.foodFilter = '全部'; state.foodSubtype = '全部'; state.foodList = '全部'; state.dpArea = state.dpTag = '';
   $('#search').value = '';
   const food = view === 'food';
-  for (const [id, active] of [['#view-play', !food], ['#view-food', food]]) { $(id).classList.toggle('active', active); $(id).setAttribute('aria-pressed', String(active)); }
+  for (const [id, active] of [['#view-play', view==='play'], ['#view-rail',view==='rail'], ['#view-food', food]]) { $(id).classList.toggle('active', active); $(id).setAttribute('aria-pressed', String(active)); }
   $('.sidebar').classList.toggle('food-view', food);
   setFilterPanel(false);
   $('.sidebar-footer').textContent = food ? '门店信息可能变化 · 出发前请核对' : '地点更新至 2026.12 · 路线线形仅供浏览';
 
-  $('#mobile-list-toggle').firstChild.textContent = food ? '查看美食 ' : '查看路线与地点 ';
+  $('#mobile-list-toggle').firstChild.textContent = view==='rail' ? '查看城市 ' : food ? '查看美食 ' : '查看路线与地点 ';
   renderFilters(); renderList(); refreshMap();
 }
 
@@ -349,7 +376,7 @@ function secondaryFilters() {
   } else if (state.tab === 'places') {
     for (const tag of state.placeTags) add(tag,()=>state.placeTags.delete(tag));
   } else {
-    if (state.hours) add(state.hours === 4 ? '半天内' : '3 小时内',()=>{ state.hours=0; $('#time-filter').value='0'; });
+    if (state.hours) add(state.hours === 8 ? '一天内' : state.hours === 4 ? '半天内' : '3 小时内',()=>{ state.hours=0; $('#time-filter').value='0'; });
     if (state.routeType !== '全部') add(state.routeType,()=>state.routeType='全部');
     if (state.difficultyMin>1 || state.difficultyMax<5) add($('#difficulty-value').textContent,()=>{state.difficultyMin=1;state.difficultyMax=5;});
   }
@@ -368,6 +395,7 @@ function renderFilterStatus(count) {
   $('#clear-filters').hidden = !(quick || applied.length || state.query.trim() || state.inView);
 }
 function renderList() {
+  if(Circle.active())return Circle.render();
   const query = state.query.trim().toLocaleLowerCase();
   const rank = item => {
     const name = item.name.toLocaleLowerCase();
@@ -380,10 +408,11 @@ function renderList() {
     const items = [
       ...state.routes.map((item) => ({ kind: 'route', item })),
       ...allPlaces().map((item) => ({ kind: 'place', item }))
-    ].filter(({ kind, item }) => UserState.getMark(kind, item.id)[filter] && matchQuery(item, query));
-    $('#list-title').textContent = ({ visited: '去过的路线与地点', wantToGo: '想去的路线与地点', favorite: '收藏的路线与地点' })[filter];
+    ].filter(({ kind, item }) => UserState.getMark(kind, item.id)[filter]);
+    items.unshift(...Circle.personal().filter(c=>UserState.getMark('place',cityMarkId(c.id))[filter]).map(item=>({kind:'city',item})));
+    $('#list-title').textContent = ({ visited: '去过', wantToGo: '想去', favorite: '收藏' })[filter];
     $('#result-count').textContent = `${items.length} 条记录`;
-    $('#item-list').innerHTML = items.length ? items.map(({ kind, item }) => myItemRow(kind, item)).join('') : '<div class="empty-state">这里还没有记录。浏览路线和地点时，可以点按“收藏”“想去”或“去过”。</div>';
+    $('#item-list').innerHTML = items.length ? items.map(({ kind, item }) => myItemRow(kind, item)).join('') : '<div class="empty-state">这里还没有记录。浏览城市、路线或地点时，可以点按“收藏”“想去”或“去过”。</div>';
     return;
   }
   if (state.view === 'food') {
@@ -398,7 +427,7 @@ function renderList() {
   const matches = routeSearchPlaces();
   const items = ranked(routes ? [...selectedRoutes(), ...matches] : selectedPlaces());
   renderFilterStatus(items.length);
-  renderScenes(state.outskirts ? Explore.outdoorScenes(items) : Explore.scenes);
+  renderScenes((state.outskirts ? Explore.outdoorScenes(items) : Explore.scenes).filter(([id])=>browseVisible('route',id)));
   $('#list-title').textContent = state.outskirts ? '郊游路线' : matches.length ? '路线与同名地点' : routes ? '精选路线' : '游玩地点';
   $('#result-count').textContent = `${items.length} 个结果`;
   $('#item-list').innerHTML = items.length ? items.map(item => item.stops ? routeCard(item) : placeCard(item)).join('') : '<div class="empty-state">没有找到匹配内容。试试其他关键词或筛选条件。</div>';
@@ -450,9 +479,11 @@ function placeCard(place) {
 }
 
 function renderMarkActions(kind, id, detail = false) {
+  const city=kind==='city';
+  if(city){kind='place';id=cityMarkId(id);}
   const mark = UserState.getMark(kind, id);
   const controls = ['favorite','wantToGo','visited'];
-  return `<div class="${detail ? 'detail-mark-actions' : 'mark-actions'}" aria-label="个人状态">${controls.map(key => `<button type="button" class="mark-action" data-mark-action="${key}" data-mark-type="${kind}" data-mark-id="${html(id)}" aria-pressed="${mark[key]}">${markContent(key, mark[key])}</button>`).join('')}${Outings.action(kind,id)}</div>`;
+  return `<div class="${detail ? 'detail-mark-actions' : 'mark-actions'}" aria-label="个人状态">${controls.map(key => `<button type="button" class="mark-action" data-mark-action="${key}" data-mark-type="${kind}" data-mark-id="${html(id)}" aria-pressed="${mark[key]}">${markContent(key, mark[key])}</button>`).join('')}${city ? '' : Outings.action(kind,id)}</div>`;
 }
 function markContent(key, active) {
   const label = {favorite: active ? '已收藏' : '收藏',wantToGo:'想去',visited:'去过'};
@@ -460,6 +491,7 @@ function markContent(key, active) {
 }
 
 function myItemRow(kind, item) {
+  if(kind==='city')return '<div class="my-item"><div class="my-item-label"><span>城市</span><b>杭州游玩圈 · 三日参考</b></div>'+Circle.card(item)+'</div>';
   const card = kind === 'route' ? routeCard(item) : item.isFood ? foodCard(item) : placeCard(item);
   const label = kind === 'route' ? '路线' : item.isFood ? '美食' : '地点';
   return `<div class="my-item"><div class="my-item-label"><span>${label}</span><b>${html(item.region || item.district || '')}</b></div>${card}</div>`;
@@ -494,9 +526,11 @@ function toggleMyMode() {
   }
   state.inView=false;
   state.myMode = !state.myMode;
+  $('.app-shell').classList.toggle('rail-view',Circle.active());
+  syncBrowseLink();
   $('.sidebar').classList.toggle('my-mode', state.myMode);
   $('#my-hangzhou-button span').textContent = state.myMode ? '返回地图' : '我的杭州';
-  for (const [id,active] of [['my-hangzhou-button', state.myMode], ['view-play', !state.myMode && state.view === 'play'], ['view-food', !state.myMode && state.view === 'food']]) {
+  for (const [id,active] of [['my-hangzhou-button', state.myMode], ['view-play', !state.myMode && state.view === 'play'], ['view-rail', Circle.active()], ['view-food', !state.myMode && state.view === 'food']]) {
     $('#'+id).classList.toggle('active',active);
     $('#'+id).setAttribute('aria-pressed',String(active));
   }
@@ -594,7 +628,7 @@ function renderRouteDetail(route) {
 }
 
 function renderPlaceDetail(place) {
-  const routes = state.routes.filter((route) => route.stops.includes(place.id));
+  const routes = state.routes.filter((route) => browseVisible('route',route.id) && route.stops.includes(place.id));
   const routeLinks = routes.length ? routes.map((route) => `<button type="button" data-route-link="${html(route.id)}">${html(route.name)} ↗</button>`).join('') : '暂无关联路线';
   const ratingText = place.amapRating ? `${html(place.amapRating.score)}/5` : '暂无评分';
   $('#detail-content').innerHTML = `<div class="detail-inner">
@@ -626,7 +660,7 @@ let meal = '全部';
 function surroundings(item) {
   const origins = item.stops ? item.stops.map(id => placeById().get(id)) : [item];
   const targets = item.isFood ? state.places : state.food.filter(p => meal === '全部' || p.category === meal);
-  return Explore.nearby(origins, targets, radius);
+  return Explore.nearby(origins, targets.filter(p=>browseVisible('place',p.id)), radius);
 }
 function distanceText(d) {
   return d < 1000 ? Math.round(d) + ' 米' : (d/1000).toFixed(2) + ' 公里';
@@ -656,15 +690,17 @@ function updateNearby(item) {
   state.map?.select(item, results.map(row=>row.place), radius);
 }
 function drawSelection() {
+  if(state.selected.kind==='city')return Circle.draw(selectedItem());
   if (Outings.panel(state.selected.kind)) Outings.drawMap(state.selected.kind);
   else updateNearby(selectedItem());
 }
 function selectedItem() {
+  if(state.selected?.kind==='city')return Circle.find(state.selected.id);
   if (Outings.panel(state.selected?.kind)) return Outings.item(state.selected.kind);
   return state.selected?.kind === 'route' ? state.routes.find(r=>r.id===state.selected.id) : placeById().get(state.selected?.id);
 }
 function select(kind, id, options = {}) {
-  const item = Outings.panel(kind) ? Outings.item(kind) : kind === 'route' ? state.routes.find(r => r.id === id) : placeById().get(id);
+  const item = kind==='city'?Circle.find(id):Outings.panel(kind) ? Outings.item(kind) : kind === 'route' ? state.routes.find(r => r.id === id) : placeById().get(id);
   if (!item) return;
   if (options.scene) trail.length = 0;
   else if (state.selected && state.selected.id !== id && !options.back) {
@@ -675,7 +711,8 @@ function select(kind, id, options = {}) {
   if (!state.selected) previousView={camera:state.map?.camera(), height:$('.sidebar').getBoundingClientRect().height, scroll:$('.sidebar-scroll').scrollTop};
   if (!state.selected || options.scene) { meal='全部'; radius=1000; }
   state.selected = {kind,id};
-  if (Outings.panel(kind)) Outings.render(kind);
+  if(kind==='city') Circle.detail(item);
+  else if (Outings.panel(kind)) Outings.render(kind);
   else if (kind === 'route') renderRouteDetail(item); else if (item.isFood) renderFoodDetail(item); else renderPlaceDetail(item);
   const previous = trail.at(-1);
   if (previous) $('.detail-inner').insertAdjacentHTML('afterbegin',`<button type="button" class="back-to">‹ 返回${html(previous.name)}</button>`);
@@ -690,7 +727,7 @@ function select(kind, id, options = {}) {
   $('#detail').scrollTop = options.scroll || 0;
   if (options.updateHash !== false) {
     const hash = Outings.panel(kind) ? (kind==='trip'?'#trip':location.pathname + location.search) : `#${kind}/${encodeURIComponent(id)}`;
-    history.replaceState(null,'',hash);
+    history.replaceState(null,'',kind==='city' ? hash+'?'+Circle.params() : hash);
   }
 }
 function goBack() {
@@ -787,6 +824,7 @@ function setupExplore() {
     renderList(); refreshMap();
   });
   $('#clear-filters').addEventListener('click',()=>{
+    if(Circle.active())return Circle.reset();
     state.outdoorFilter='全部'; state.inView=false; state.hours=0; $('#time-filter').value='0'; state.routeType='全部';
     state.difficultyMin=1; state.difficultyMax=5; state.placeTags.clear();
     setView(state.view);
@@ -828,6 +866,7 @@ function setupEvents() {
     renderFilters(); renderList(); refreshMap();
   });
   document.addEventListener('keydown', event => {
+    if ($('#week').open) return;
     if (event.key === 'Escape' && !state.selected && !state.myMode && !$('#filter-panel').hidden) {
       setFilterPanel(false);
       $('#filter-toggle').focus({preventScroll:true});
@@ -908,7 +947,7 @@ function setupEvents() {
   };
   window.addEventListener('resize', syncDetailPlacement);
   window.visualViewport?.addEventListener('resize', syncDetailPlacement);
-  $('#reset-map').addEventListener('click', () => { if (state.selected) closeDetail(); state.map?.reset(); });
+  $('#reset-map').addEventListener('click', () => { if (state.selected) closeDetail(); if(Circle.active()||state.myMode)refreshMap();else state.map?.reset(); });
   $('#my-hangzhou-button').addEventListener('click', (event) => { event.stopPropagation(); toggleMyMode(); });
   $('#my-toolbar').addEventListener('click', (event) => {
     const filter = event.target.closest('[data-my-filter]');
@@ -997,7 +1036,15 @@ function setupEvents() {
   sheetHandle.addEventListener('pointercancel', endSheetDrag);
   sheetHandle.addEventListener('click', () => { if (ignoreSheetClick) return; toggleMobileSheet(); });
   $('.brand').addEventListener('click', () => { if (isSheetViewport()) toggleMobileSheet(); });
-  document.addEventListener('keydown', (event) => { if (event.key === '/' && !state.selected && !state.myMode && document.activeElement?.tagName !== 'INPUT') { event.preventDefault(); $('#search').focus(); if (isSheetViewport()) setMobileSheetHeight(mobileViewportHeight() * 0.72); } if (event.key === 'Escape' && state.selected && !$('#sync-dialog').open) goBack(); });
+  document.addEventListener('keydown', (event) => {
+    if ($('#week').open) return;
+    if (event.key === '/' && !state.selected && !state.myMode && document.activeElement?.tagName !== 'INPUT') {
+      event.preventDefault();
+      $(Circle.active()?'#rail-query':'#search').focus();
+      if (isSheetViewport()) setMobileSheetHeight(mobileViewportHeight() * 0.72);
+    }
+    if (event.key === 'Escape' && state.selected && !$('#sync-dialog').open) goBack();
+  });
 }
 
 const authMode = { create: false };
@@ -1028,6 +1075,10 @@ function updateMarkFromControl(button) {
   const enabled = button.getAttribute('aria-pressed') !== 'true';
   if (state.myMode && enabled) state.myFilter = status;
   UserState.setStatus(button.dataset.markType, button.dataset.markId, status, enabled);
+  if(!state.myMode && hideVisited && enabled && status==='visited'){
+    if(state.selected)closeDetail();
+    showToast('已隐藏，可在「我的杭州 → 去过」中查看。');
+  }
 }
 
 let toastTimer;
@@ -1047,7 +1098,7 @@ function refreshPersonalUI() {
     button.setAttribute('aria-pressed', String(active));
     button.innerHTML = markContent(button.dataset.markAction,active);
   });
-  if (state.myMode && !state.selected) refreshMap();
+  if ((state.myMode || hideVisited) && !state.selected) refreshMap(!state.myMode && !Circle.active());
 }
 
 
@@ -1082,10 +1133,29 @@ function mapLayers(adapter) {
     return walk.paths.map(path=>adapter.line({...route,path,track:walk.track},active));
   }
   const lines = new Map(state.routes.map(r => [r.id, routeLines(r,false)]));
+  let railPoints = null, rangeLayer = null;
+  function clearRange(){
+    if(rangeLayer)adapter.remove(rangeLayer);
+    rangeLayer=null;
+  }
   let pins = [], selectedOverlays = [], visible = [], focus = [], selected = null;
   const updatePins = () => {
     pins.forEach(adapter.remove);
     pins = [];
+    if (railPoints) {
+      for (const {p,content} of Circle.labels(railPoints,adapter.zoomLevel())) {
+        const click=()=> {
+          if(p.group)return adapter.center(p.coord,Math.min(12,adapter.zoomLevel()+2));
+          if(p.home && !p.num && !state.selected) return Circle.map(false);
+          if(p.num || p.home) {
+            Circle.focus(p);
+            showToast(p.name);
+          } else select('city',p.id,{scene:true});
+        };
+        pins.push(adapter.pin(p.coord,content,click,p.home?285:260,p.name));
+      }
+      return;
+    }
     const zoom = adapter.zoomLevel();
     const scale = 256 * 2**zoom / 360;
     const anchors = focus.map((p,i)=>({place:p,coord:p.coord,number:selected.stops?i+1:'',active:true}));
@@ -1109,7 +1179,7 @@ function mapLayers(adapter) {
         ? region : g.points.every(p=>p.district===place.district) && place.district);
       const name = area || (place.centerName || place.name).replace(/[(（].*$/,'').replace('历史文化街区','').slice(0,10);
       const width = name.length*12+14;
-      const label = (area || (count===1 && (active || zoom>=15))) &&
+      const label = (area || (count===1 && (active || place.isCity || zoom>=15))) &&
         !labels.some(h=>{const [x,y]=gap(h);return x<(width+h.width)/2+4 && Math.abs(y)<25;}) &&
         !groups.some(h=>{const [x,y]=gap(h);return h!==g && x<width/2+14 && y>4 && y<49;});
       if (label) labels.push({coord,width});
@@ -1117,7 +1187,7 @@ function mapLayers(adapter) {
         <span class="pin-body"><b>${count>1?count:active?number:''}</b></span>
         ${label?`<span class="pin-name">${html(name)}</span>`:''}</div>`;
       const click = () => place.isOrigin ? Outings.aim() : count>1 ? adapter.center(coord,Math.min(18,Math.floor(zoom)+2))
-        : select('place',place.id);
+        : select(place.isCity?'city':'place',place.id);
       pins.push(adapter.pin(coord,content,click,active?300:count>1?150:100,title));
     }
   };
@@ -1163,10 +1233,22 @@ function mapLayers(adapter) {
   return {
     centerCoord:adapter.centerCoord, contains:adapter.contains, camera:adapter.camera, restore:adapter.restore,
     preview,
-    setVisible(placeIds,routeIds) {
+    rail(points, keep=false, detail=false, reach=null) {
+      removeSelected();
+      clearRange();
+      if(reach)rangeLayer=adapter.circle(reach.origin,reach.radius,true);
+      for(const parts of lines.values())parts.forEach(line=>adapter.show(line,false));
+      visible=[];
+      railPoints=points;
+      updatePins();
+      if(!keep && points.length)adapter.fit(reach?.bounds||points.map(p=>p.coord),detail?15:10);
+    },
+    setVisible(placeIds,routeIds,cities=[]) {
+      clearRange();
+      railPoints=null;
       preview();
       for (const [id,parts] of lines) parts.forEach(line=>adapter.show(line,routeIds.has(id)));
-      visible = allPlaces().filter(p=>placeIds.has(p.id));
+      visible = allPlaces().filter(p=>placeIds.has(p.id)).concat(cities);
       updatePins();
     },
     focusPlaces(places) { adapter.fit(places.map(p=>p.coord),places.length===1?16:15); },
@@ -1196,6 +1278,7 @@ function mapLayers(adapter) {
   };
 }
 function fitPadding() {
+  if(Circle.active())return {x:isSheetViewport()?44:70,top:65,bottom:42};
   // Leave room for the title, zoom buttons, labels, scene dock and attribution.
   return isSheetViewport() ? {x:65,top:68,bottom:61} : {x:82,top:79,bottom:195};
 }
@@ -1219,7 +1302,7 @@ function createLeafletMap() {
     resize:()=>map.invalidateSize({pan:true,animate:false}),
     show:(layer,visible)=>visible?layer.addTo(map):map.removeLayer(layer),
     remove:layer=>map.removeLayer(layer),
-    circle:(c,radius)=>L.circle(convert(c),{radius,color:'#236391',weight:1.6,dashArray:'6 5',fillOpacity:.055,interactive:false}).addTo(map),
+    circle:(c,radius,rail)=>L.circle(convert(c),{radius,color:rail?'#08776e':'#236391',weight:rail?2:1.6,dashArray:'6 5',fillOpacity:rail ? .12 : .055,interactive:false}).addTo(map),
     line:(r,active)=>{
       const path=r.path.map(convert);
       const style={lineJoin:'round',lineCap:'round',dashArray:r.track?'6 4':null};
@@ -1264,8 +1347,9 @@ async function createAmapMap(config) {
     },
     resize:()=>map.resize(),show:(layer,visible)=>layer.setMap(visible?map:null),
     remove:layer=>map.remove(layer),
-    circle:(center,radius)=>{
-      const circle=new AMap.Circle({center,radius,strokeColor:'#236391',strokeWeight:2,strokeOpacity:.8,strokeStyle:'dashed',fillColor:'#236391',fillOpacity:.09,bubble:true});
+    circle:(center,radius,rail)=>{
+      const color=rail?'#08776e':'#236391';
+      const circle=new AMap.Circle({center,radius,strokeColor:color,strokeWeight:2,strokeOpacity:.8,strokeStyle:'dashed',fillColor:color,fillOpacity:rail ? .13 : .09,bubble:true});
       map.add(circle);
       return circle;
     },
@@ -1304,14 +1388,16 @@ async function initMap() {
 
 async function main() {
   setupEvents();
+  bindVisitPreference();
   UserState.subscribe(refreshPersonalUI);
   renderMyToolbar();
   window.addEventListener('online', () => { if (UserState.getSession()) void UserState.sync(); });
   window.addEventListener('atlas-sync-error', () => showToast('已保存在本机，云同步稍后重试。'));
   try {
-    const [placesResponse, routesResponse, foodResponse, walking] = await Promise.all([
+    const [placesResponse, routesResponse, foodResponse, walking, rail] = await Promise.all([
       fetch('./data/places.json'), fetch('./data/routes.json'), fetch('./data/food.json'),
-      fetch('./data/walking.json').then(r=>r.json()).catch(()=>({legs:{}}))
+      fetch('./data/walking.json').then(r=>r.json()).catch(()=>({legs:{}})),
+      fetch('./data/rail.json').then(r=>r.json()).catch(()=>null)
     ]);
     state.walking = walking;
     Walking.load(walking);
@@ -1323,6 +1409,9 @@ async function main() {
     });
     allPlaces().forEach(p=>placeIndex.set(p.id,p));
     Outings.init();
+    Circle.bind(rail);
+    WeekendUI.init(rail);
+    $('#rail-date').textContent=rail?.cities[0]?.go.date || '';
     $('#food-count').textContent=state.food.length;
     state.routes.sort((a,b)=>Number(!Explore.scenes.some(s=>s[0]===a.id))-Number(!Explore.scenes.some(s=>s[0]===b.id)));
     const foodSubtypes = [...new Set(state.food.map((item) => item.foodSubtype).filter(t=>t && t!=='待核实'))];
@@ -1333,11 +1422,15 @@ async function main() {
     $('#route-tab-count').textContent = state.routes.length;
     $('#outskirts-count').textContent = state.routes.filter(route=>route.outdoor).length;
     $('#place-tab-count').textContent = state.places.length;
-    renderFilters(); renderList();
+    const initialCity=location.hash.match(/^#city\/([a-z0-9-]+)(?:\?|$)/)?.[1];
+    if(location.hash==='#rail'||initialCity)setView('rail');
+    else { renderFilters();renderList(); }
+    if(location.hash==='#weekend')WeekendUI.open();
     await initMap();
     requestAnimationFrame(() => state.map?.resize());
     setTimeout(() => state.map?.resize(), 250);
     refreshMap();
+    if(initialCity && Circle.active())select('city',initialCity);
     if (!state.selected && location.hash === '#trip') select('trip','trip');
     const match = !state.selected && location.hash.match(/^#(route|place)\/(.+)$/);
     if (match) {
@@ -1351,7 +1444,9 @@ async function main() {
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(() => {
         state.map?.resize();
-        if (Outings.panel(state.selected?.kind)) Outings.drawMap(state.selected.kind);
+        if (Circle.active() || state.selected?.kind==='city') {
+          Circle.resize();
+        } else if (Outings.panel(state.selected?.kind)) Outings.drawMap(state.selected.kind);
         else if (state.selected) state.map?.select(selectedItem(), surroundings(selectedItem()).map(row=>row.place), radius);
         else if (state.inView) {renderList();refreshMap(true);}
       },120);

@@ -11026,5 +11026,430 @@
         "checked_at": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "hz-b023b0a4f9",
+    "name": "虎山公园",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "森林公园"
+    ],
+    "district": "拱墅区",
+    "stay": "30–50",
+    "see": "山脚湖面与树荫",
+    "description": "从湖边热身，按公园标识向龙山方向走。",
+    "why": "想少走台阶，可把湖边当作终点。",
+    "coord": [
+      120.203252,
+      30.360151
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B0A4F9",
+    "address": "虎山路(近广济路)",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "拱墅区政府｜半山三园",
+        "url": "https://www.gongshu.gov.cn/art/2025/4/9/art_1229789753_59084459.html",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "浙江在线｜半山登山线路",
+        "url": "https://zjtyol.zjol.com.cn/zjrd/202402/t20240218_26655404.shtml",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜虎山公园",
+        "url": "https://www.amap.com/place/B023B0A4F9",
+        "checked_at": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b14ok3",
+    "name": "龙山公园",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "森林公园"
+    ],
+    "district": "拱墅区",
+    "stay": "30–60",
+    "see": "半山南麓林道",
+    "description": "在三园相连的步道间辨认方向，再决定是否上山。",
+    "why": "在这里折返就能把行程缩成山脚散步。",
+    "coord": [
+      120.200081,
+      30.357844
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B14OK3",
+    "address": "半山街道依山路与龙山路交叉口西北80米",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "拱墅区政府｜半山三园",
+        "url": "https://www.gongshu.gov.cn/art/2025/4/9/art_1229789753_59084459.html",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "浙江在线｜半山登山线路",
+        "url": "https://zjtyol.zjol.com.cn/zjrd/202402/t20240218_26655404.shtml",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜龙山公园",
+        "url": "https://www.amap.com/place/B023B14OK3",
+        "checked_at": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffiimuwq",
+    "name": "半山望宸阁",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "森林公园"
+    ],
+    "district": "拱墅区",
+    "stay": "20–40",
+    "see": "山脊楼阁与城北视野",
+    "description": "顺园内标识抵达楼阁周边，登阁以当日开放为准。",
+    "why": "天气通透时能从高处看城北楼群。",
+    "coord": [
+      120.185838,
+      30.35905
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFIIMUWQ",
+    "address": "半山路北杭州半山国家森林公园(西南角)",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "拱墅区政府｜半山三园",
+        "url": "https://www.gongshu.gov.cn/art/2025/4/9/art_1229789753_59084459.html",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "浙江在线｜半山登山线路",
+        "url": "https://zjtyol.zjol.com.cn/zjrd/202402/t20240218_26655404.shtml",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜望宸阁",
+        "url": "https://www.amap.com/place/B0FFIIMUWQ",
+        "checked_at": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fffdhq4z",
+    "name": "半山望山亭",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "森林公园"
+    ],
+    "district": "拱墅区",
+    "stay": "15–30",
+    "see": "下山途中的林间亭子",
+    "description": "从山脊往半山公园方向下撤，可在亭边稍歇。",
+    "why": "走到这里留意下山出口和回程方向。",
+    "coord": [
+      120.185142,
+      30.354204
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFFDHQ4Z",
+    "address": "半山路以北杭州半山国家森林公园内(西南角)",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "拱墅区政府｜半山三园",
+        "url": "https://www.gongshu.gov.cn/art/2025/4/9/art_1229789753_59084459.html",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "浙江在线｜半山登山线路",
+        "url": "https://zjtyol.zjol.com.cn/zjrd/202402/t20240218_26655404.shtml",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜杭州半山国家森林公园-望山亭",
+        "url": "https://www.amap.com/place/B0FFFDHQ4Z",
+        "checked_at": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fff07pgl",
+    "name": "东天目山东门游客中心",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "溪谷"
+    ],
+    "district": "临安区",
+    "stay": "10–20",
+    "see": "东瀑线行前问询",
+    "description": "先问清开放路段、接驳安排与最晚返回时间。",
+    "why": "从东门走峡谷比直接定位山顶更方便。",
+    "coord": [
+      119.52255,
+      30.326114
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFF07PGL",
+    "address": "东天目山景区内(东南角)",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜东天目四景区",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6221310.htm",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "杭州本地宝｜东、西天目",
+        "url": "https://hz.bendibao.com/tour/2020520/86706.shtm",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜东天目山景区东门游客中心",
+        "url": "https://www.amap.com/place/B0FFF07PGL",
+        "checked_at": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0fff342im",
+    "name": "东瀑大峡谷",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "溪谷"
+    ],
+    "district": "临安区",
+    "stay": "80–150",
+    "see": "东天目山溪谷落差",
+    "description": "沿开放栈道往里走，水量随季节变化，遇关闭就折返。",
+    "why": "想看瀑布和岩壁时可优先选东线。",
+    "coord": [
+      119.521508,
+      30.327509
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFF342IM",
+    "address": "梅家村(近浪白线)东天目山景区(东南角)",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜东天目四景区",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6221310.htm",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "杭州本地宝｜东、西天目",
+        "url": "https://hz.bendibao.com/tour/2020520/86706.shtm",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜东瀑大峡谷",
+        "url": "https://www.amap.com/place/B0FFF342IM",
+        "checked_at": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "hz-b0ffgokt1v",
+    "name": "东天目山昭明寺",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "溪谷"
+    ],
+    "district": "临安区",
+    "stay": "40–80",
+    "see": "山林寺院",
+    "description": "按寺院开放安排安静参访，先向游客中心确认到达方式。",
+    "why": "与峡谷各有侧重，可单独安排半天。",
+    "coord": [
+      119.51556,
+      30.329515
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B0FFGOKT1V",
+    "address": "梅家村(近浪白线)东天目山景区内(南侧)",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州网｜东天目四景区",
+        "url": "https://ywhz.hangzhou.com.cn/hssj/content/content_6221310.htm",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "杭州本地宝｜东、西天目",
+        "url": "https://hz.bendibao.com/tour/2020520/86706.shtm",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜昭明寺",
+        "url": "https://www.amap.com/place/B0FFGOKT1V",
+        "checked_at": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b02681",
+    "name": "午潮山国家森林公园",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "森林公园"
+    ],
+    "district": "西湖区",
+    "stay": "120–210",
+    "see": "小和山一带森林",
+    "description": "先确认开放入口，沿有指示的林间步道走一段，按体力折返。",
+    "why": "喜欢林下散步、想离开西湖人流时可选。",
+    "coord": [
+      120.034109,
+      30.20576
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B02681",
+    "address": "白龙路",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "携程｜午潮山森林公园",
+        "url": "https://you.ctrip.com/sight/hangzhou14/116818.html",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜午潮山国家森林公园",
+        "url": "https://www.amap.com/place/B023B02681",
+        "checked_at": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b05rk7",
+    "name": "桐庐白云源景区",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "溪谷"
+    ],
+    "district": "桐庐县",
+    "stay": "120–210",
+    "see": "龙门瀑布与溪潭",
+    "description": "沿开放游步道看溪潭和瀑布，行前核对景区接驳。",
+    "why": "适合把半天时间单独留给桐庐山谷。",
+    "coord": [
+      119.724344,
+      29.706863
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B05RK7",
+    "address": "富春江镇芦茨村",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "杭州旅行｜白云源",
+        "url": "https://hangzhou.travel/places/baiyunyuan",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "携程｜桐庐白云源",
+        "url": "https://you.ctrip.com/sight/tonglu688/49221.html",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜白云源景区",
+        "url": "https://www.amap.com/place/B023B05RK7",
+        "checked_at": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "hz-b023b07i4c",
+    "name": "神龙川风景旅游度假区",
+    "category": "自然风景",
+    "tags": [
+      "自然风景",
+      "徒步",
+      "溪谷"
+    ],
+    "district": "临安区",
+    "stay": "100–180",
+    "see": "竹林、药草与溪谷",
+    "description": "在太湖源一带沿景区步道找药草园和溪流，行前确认开放。",
+    "why": "林下观植物和看水可以放在同一趟。",
+    "coord": [
+      119.550118,
+      30.366979
+    ],
+    "coordinateSystem": "GCJ-02",
+    "coordinatePrecision": "poi",
+    "amapId": "B023B07I4C",
+    "address": "太湖源镇横渡村神龙川景区",
+    "checkedAt": "2026-12-26",
+    "coordinateCheckedAt": "2026-12-26",
+    "recommendIndex": 4,
+    "sources": [
+      {
+        "label": "神龙川景区介绍",
+        "url": "https://www.xingquanvalleyresort.cn/jingdian_detail-10052.htm",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "临安山核桃平台｜神龙川",
+        "url": "https://lasht.uat.gtc315.cn/CMS/News?cate=LYFG",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "label": "高德地图｜神龙川风景旅游度假区",
+        "url": "https://www.amap.com/place/B023B07I4C",
+        "checked_at": "2026-12-26"
+      }
+    ]
   }
 ]

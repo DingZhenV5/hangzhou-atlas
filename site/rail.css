@@ -1,0 +1,97 @@
+.sidebar .view-switcher{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-inline:5px}
+.sidebar .view-switcher .view-button{gap:4px;font-size:14px}
+#rail-controls,.rail-view .sidebar .browse-controls,.rail-view .outing-tools,.rail-view #visible-only,.rail-view .map-legend,.rail-view #scenes{display:none!important}
+.rail-view .sidebar{--accent:#1e6178}
+.rail-view #rail-controls{display:grid!important;gap:10px;padding:14px 17px 10px;background:linear-gradient(#fff,#f1f7f7);border-bottom:1px solid #dbe5e6}
+.rail-view .map-topbar .map-context{display:flex;color:#154b60}
+.rail-view #reset-map{margin-left:auto}
+#rail-controls input,.rail-selects select,.rail-choice button{min-width:0;width:100%;color:#244a52;font:inherit;font-size:13px;line-height:1.3;border-radius:9px;padding:8px 3px;background:white;border:1px solid #d8e5e6}
+#rail-controls input{padding:10px 12px;font-size:15px}
+.rail-choice,.rail-selects,.rail-main,.rail-actions,.rail-ticket,.rail-spots{display:flex;align-items:center;gap:6px}
+.rail-choice b{font-size:13px;color:#34535a;flex:none;margin-right:4px}
+.rail-choice button{flex:1;white-space:nowrap}
+.rail-limits[hidden],#rail-extra[hidden],#rail-range:empty{display:none}
+#rail-range{color:#09695e;margin-top:-5px}
+#rail-extra{padding-left:38px}
+.rail-limits button{font-variant-numeric:tabular-nums}
+.rail-choice button[aria-pressed=true],.rail-actions button{background:#185971;color:white;border-color:#185971;font-weight:650}
+.rail-selects select{flex:1;padding-inline:5px}
+#rail-controls small,.rail-hint,.rail-card small,.rail-detail small{font-size:12px;color:#596e73}
+.rail-card{width:100%;display:grid;text-align:left;padding:16px 4px;gap:9px;background:white;border:none;border-bottom:1px solid var(--line);color:#183c45}
+.rail-card:hover,.rail-card:focus-visible{background:#f4fafb}
+.rail-main{gap:12px}
+.rail-main svg{width:84px;height:42px;border-radius:9px;background:#eef7f4}
+.rail-main strong{font-size:21px}
+.rail-main em,.rail-card b small,.rail-ticket small{display:block;font-size:12px;font-style:normal;font-weight:500;margin-top:4px}
+.rail-main b{text-align:right;margin-left:auto;color:#195c76;font-size:17px;white-space:nowrap}
+.rail-reason,.rail-detail p{font-size:14px;line-height:1.65;color:#354e50}
+.rail-sample{font-size:12px;color:#266277}
+.rail-tickets{border-radius:16px;background:#edf6f8;padding:0 14px}
+.rail-ticket{display:grid;grid-template-columns:1fr 1fr 1.4fr 1fr;font-size:13px;text-align:center;color:#205a72;padding:13px 0}
+.rail-ticket+.rail-ticket{border-top:1px dashed #afc7cd}
+.rail-ticket b{font-size:19px;font-variant-numeric:tabular-nums}
+.rail-ticket span:first-child{text-align:left}
+.rail-detail .rail-hint,.rail-detail details p{font-size:12px;color:#526c72}
+.rail-detail summary{font-size:13px;color:#1d647c;cursor:pointer}
+.rail-actions{margin:15px 0 20px;gap:10px}
+.rail-actions>*{padding:10px;border-radius:10px;flex:1;text-align:center;font-size:14px;text-decoration:none;border:1px solid #c3d8dd}
+.rail-actions a{color:#195c76}
+.rail-spots{flex-wrap:wrap}
+.rail-spots button{font-size:13px;background:#ecf4f5;color:#185971;padding:8px;border:0;border-radius:8px}
+.rail-spots button:hover{background:#d6e8ec}
+.rail-day{border-top:1px solid var(--line);margin-top:14px}
+.rail-day h3{font-size:17px;margin:16px 0 10px}
+.rail-day small{font-weight:500;margin-left:6px}
+.rail-day strong{color:#99451d;font-size:14px}
+.rail-pin{position:absolute;left:15px;top:15px;transform:translate(-50%,-50%);white-space:nowrap;width:max-content;font:bold 13px/1.3 system-ui;color:white;background:#165773;box-shadow:0 2px 7px #223f5050;border:2px solid white;padding:5px 8px;border-radius:16px;cursor:pointer}
+.rail-pin.home{background:#b34e24}
+.rail-pin.group{background:#08685f;box-shadow:0 0 0 4px #21827032,0 2px 8px #23474050;min-width:34px;text-align:center}
+.rail-stem{position:absolute;top:15px;left:15px;height:2px;background:#15516b;transform-origin:0 0;pointer-events:none}
+.rail-stem:after{content:"";position:absolute;width:6px;height:6px;border:1px solid white;background:#15516b;top:-3px;left:-4px;border-radius:50%}
+.rail-main svg{overflow:hidden}
+.rail-pin.spot{background:#0c6d60;min-width:30px;text-align:center}
+.rail-pin:hover{background:#083449}
+@media(max-width:900px){
+ .rail-view #rail-controls{padding:9px 13px;gap:7px}
+ .rail-view .map-topbar .map-context{white-space:nowrap;font-size:12px}
+ .rail-pin{padding:4px;font-size:11px}
+ .rail-choice button{font-size:12px}
+ .rail-main{gap:7px}
+}
+@media(max-width:420px),(min-width:901px) and (max-width:1150px){
+ .sidebar .view-switcher .view-button{font-size:13px;gap:3px}
+ .view-switcher .ui-icon{width:16px}
+ .rail-selects select{font-size:12px;padding-inline:0}
+}
+@media(max-width:355px){
+ .sidebar .view-switcher .ui-icon,.rail-main svg{display:none}
+ .rail-choice{gap:3px}
+ .rail-choice b{font-size:12px}
+}
+.rail-themes{display:grid;gap:3px;font-size:13px;line-height:1.5;color:#36576b}
+.rail-themes span:nth-child(2){color:#126854}
+.rail-themes span:last-child,.rail-highlights strong{color:#995022}
+.rail-highlights{margin:14px 0;padding:14px;background:#f3f7f6;border-radius:14px;font-size:14px}
+.rail-highlights div+div{margin-top:13px}
+.rail-highlights button{color:#155876;background:none;padding:0;border:none;text-align:left;font-size:14px}
+.rail-highlights div:nth-child(2) button{color:#126854}
+.rail-highlights small{margin-left:8px;white-space:nowrap}
+.rail-highlights p{margin:4px 0 0;font-size:13px}
+.visit-pref{display:flex;gap:5px;align-items:center;color:#305d56;font-size:12px;min-height:36px;white-space:nowrap;cursor:pointer}
+.visit-pref input{width:15px;height:15px;accent-color:#126854;margin:0}
+.list-head .visit-pref{margin-left:auto}
+.list-head #clear-filters{margin-left:0;white-space:nowrap;font-size:12px}
+.my-mode .list-head .visit-pref{display:none}
+.city-row .rail-card{padding:13px 14px 11px;border-bottom:none}
+.city-row .mark-actions{justify-content:space-around}
+.city-row .mark-action{flex:1;justify-content:center}
+@media(max-width:400px){.sidebar .list-head{gap:6px;padding-inline:10px;flex-wrap:wrap;height:auto;min-height:42px}.city-row .rail-card{padding-inline:10px}}
+.rail-policy{font-size:12px;color:#426164;line-height:1.6}
+.rail-policy summary{cursor:pointer;color:#165773;font-weight:600}
+.rail-policy label{display:block;margin-top:8px}
+.rail-policy select,.rail-longer{padding:6px 9px;border:1px solid #b8d2ce;background:#fff;border-radius:8px;color:#185971}
+.rail-longer{margin-top:12px}
+.rail-time{font-size:13px;font-weight:600;color:#205753}
+.rail-budget{background:#eff5ed;padding:12px;border-radius:12px;margin:12px 0;color:#194a40;font-size:14px}
+.rail-budget p{margin:4px 0;font-size:13px}
+.rail-budget span{font-size:12px}
